@@ -1,0 +1,119 @@
+\documentclass[12pt,a4paper,twoside,openany]{book}
+
+% ================== THÔNG TIN TÀI LIỆU ==================
+\newcommand{\TenTaiLieu}{TÀI LIỆU ÔN TẬP THI TỐT NGHIỆP THPT}
+\newcommand{\TenChuyenDe}{NĂM 2027}
+\newcommand{\TenTruong}{CƠ SỞ DẠY THÊM HOÀN NGỌC}
+\newcommand{\ToBoMon}{}
+\newcommand{\LuuHanh}{Lưu hành nội bộ}
+
+\input{preambleCD_tinh_toan.tex}
+\BanHocSinh % cấu hình tài liệu về bản dành cho học sinh = không có đáp số, ẩn nguồn, lời giải
+
+% Biên dịch nhanh theo chuyên đề / buổi:
+% \TatCaBuoi        % in toàn bộ tài liệu (mặc định)
+\ChiChuyenDe{1}       % chỉ in Chuyên đề 1
+% Hoặc chọn nhiều chuyên đề / buổi:
+% \TatTatCaBuoi
+% \InBuoi{1}
+% \InBuoi{2}
+% \InBuoi{3}
+% \InBuoi{4}
+% \InBuoi{5}
+% \InBuoi{6}
+% \InBuoi{7}
+\begin{document}
+
+\begin{titlepage}
+\thispagestyle{empty}
+\begin{tikzpicture}[remember picture,overlay]
+  \fill[ChemCyan!7] (current page.north west) rectangle (current page.south east);
+  \fill[ChemCyan] (current page.north west) rectangle ([yshift=-10mm]current page.north east);
+  \fill[ChemBlue] (current page.south west) rectangle ([yshift=7mm]current page.south east);
+\end{tikzpicture}
+\centering
+\vspace*{5.2cm}
+{\large\bfseries \TenTruong\par}
+{\large\bfseries \ToBoMon\par}
+\vspace{2.3cm}
+{\Huge\bfseries\color{ChemBlue}\TenTaiLieu\par}
+\vspace{8mm}
+{\LARGE\bfseries\color{ChemRed}\TenChuyenDe\par}
+\vfill
+{\Large \LuuHanh\par}
+\end{titlepage}
+
+\frontmatter
+\tableofcontents
+\mainmatter
+
+\iftoggle{InBuoiMot}{%
+\chapter{Phương pháp giải bài tập tính toán}
+\chaptertoc
+
+\input{data/tinh_toan_thpt/buoi01b}
+\input{data/tinh_toan_thpt/buoi02b}
+\input{data/tinh_toan_thpt/buoi03b}
+\input{data/tinh_toan_thpt/buoi04b}
+\input{data/tinh_toan_thpt/buoi05b}
+\input{data/tinh_toan_thpt/buoi06b}
+}{}
+
+\iftoggle{InBuoiHai}{%
+\chapter{Năng lượng và tốc độ phản ứng}
+\chaptertoc
+
+\input{data/tinh_toan_thpt/test_01}
+\input{data/tinh_toan_thpt/test_02}
+\input{data/tinh_toan_thpt/test_03}
+}{}
+
+%\iftoggle{InBuoiBa}{%
+%\chapter{Acid -- Base -- pH -- Oxide -- Muối}
+%\chaptertoc
+%
+%\input{data/cd03_01}
+%\input{data/cd03_02}
+%\input{data/cd03_03}
+%\input{data/cd03_04}
+%\input{data/cd03_05}
+%\input{data/cd03_06}
+%\input{data/cd03_07}
+%\input{data/baitap_lt_buoi3}
+%}{}
+%
+%\iftoggle{InBuoiBon}{%
+%\chapter{Phân bón hóa học}
+%\chaptertoc
+%
+%\input{data/cd04_01}
+%\input{data/cd04_02}
+%\input{data/baitap_lt_buoi4}
+%}{}
+%
+%\iftoggle{InBuoiNam}{%
+%\chapter{Kim loại và tài nguyên khoáng sản}
+%\chaptertoc
+%
+%\input{data/cd05_01}
+%\input{data/cd05_02}
+%\input{data/cd05_03}
+%\input{data/cd05_04}
+%\input{data/cd05_05}
+%\input{data/cd05_06}
+%\input{data/cd05_07}
+%\input{data/cd05_08}
+%\input{data/baitap_lt_buoi5}
+%}{}
+%
+%\iftoggle{InBuoiSau}{%
+%\chapter{Carbon, hydrocarbon và nhiên liệu}
+%\chaptertoc
+%
+%\input{data/cd06_01}
+%\input{data/cd06_02}
+%\input{data/cd06_03}
+%\input{data/cd06_04}
+%}{}
+
+\end{document}

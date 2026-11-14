@@ -1,0 +1,487 @@
+% =============================================================
+% PREAMBLE - TAI LIEU ON THI VAO 10 CHUYEN HOA
+% LuaLaTeX recommended
+% Visual language adapted from the supplied Mathematics sample,
+% simplified for Chemistry and backward-design teaching materials.
+% =============================================================
+
+% ---------- Vietnamese + fonts & math ----------
+\usepackage[vietnamese]{babel}
+\usepackage{fontspec}
+\usepackage{amsmath,mathtools}
+\allowdisplaybreaks
+\usepackage{xfrac}
+\usepackage{cancel}
+\usepackage{unicode-math}
+\IfFontExistsTF{TeX Gyre Termes}{
+  \setmainfont{TeX Gyre Termes}
+}{
+  \setmainfont{Latin Modern Roman}
+}
+\IfFontExistsTF{TeX Gyre Termes Math}{
+  \setmathfont{TeX Gyre Termes Math}
+}{
+  \setmathfont{Latin Modern Math}
+}
+
+% ---------- Page + typography ----------
+\usepackage[a4paper,left=1.65cm,right=1.45cm,top=1.70cm,bottom=1.55cm,
+            headsep=5mm,footskip=8mm]{geometry}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{2.2pt plus 0.5pt minus 0.3pt}
+\linespread{1.03}
+\usepackage{microtype}
+\usepackage{setspace}
+\usepackage{ragged2e}
+
+% ---------- Chemistry packages (kept from the user's Chemistry setup) ----------
+\usepackage{chemfig}
+\setchemfig{atom sep=18pt}
+\newcommand{\cfig}{\chemfig}
+\usepackage{xymtexpdf}
+\usepackage[version=4]{mhchem}
+\usepackage{chemmacros}
+\RenewChemPhase\gas{k}
+
+% ---------- SI units (adapted from the user's Chemistry setup) ----------
+\usepackage{siunitx} % toàn bộ các số có đơn vị sử dụng gói này, toàn bộ đơn vị biểu diễn bằng gói này
+\sisetup{
+  retain-explicit-plus,
+  output-decimal-marker={,},
+  exponent-product={\cdot},
+  range-phrase=\text{--},
+  list-units=single,
+  list-final-separator=\text{ và },
+  per-mode=symbol
+}
+
+%%% Dưới đây là viết tắt các đơn vị thường dùng
+\DeclareSIUnit\mola{\mole\per\liter}
+\DeclareSIUnit\Mola{M}
+\DeclareSIUnit\rates{\mole\per\liter\per\second}
+\DeclareSIUnit\ratem{mol\,L^{-1}\,phút^{-1}}
+\DeclareSIUnit\rateh{mol\,L^{-1}\,giờ^{-1}}
+\DeclareSIUnit\rconstsec{\liter\per\mole\per\second}
+\DeclareSIUnit\dcm{\gram\per\cubic\centi\metre}
+\DeclareSIUnit\dml{\gram\per\milli\liter}
+\DeclareSIUnit\ddm{\kg\per\cubic\deci\metre}
+\DeclareSIUnit\dl{\kg\per\liter}
+\DeclareSIUnit\dcbm{\ton\per\cbm}
+\DeclareSIUnit\cpm{\joule\per\kelvin\per\mole}
+\DeclareSIUnit\cps{\joule\per\kelvin\per\gram}
+\DeclareSIUnit\dc{\degreeCelsius}
+\DeclareSIUnit\pm{\pico\metre}
+\DeclareSIUnit\nm{\nano\metre}
+\DeclareSIUnit\hou{giờ}
+\DeclareSIUnit\minu{phút}
+\DeclareSIUnit\day{ngày}
+\DeclareSIUnit\yea{năm}
+\DeclareSIUnit\amu{u}
+\DeclareSIUnit\kjm{\kilo\joule\per\mole}
+\DeclareSIUnit\kv{\kelvin}
+\DeclareSIUnit\ml{\milli\liter}
+\DeclareSIUnit\pc{\percent}
+\DeclareSIUnit\atm{atm}
+\DeclareSIUnit\barunit{bar}
+\DeclareSIUnit\mmHg{mmHg}
+\DeclareSIUnit\ev{\electronvolt}
+\DeclareSIUnit\mps{\metre\per\second}
+\DeclareSIUnit\kpa{\kilo\pascal}
+\DeclareSIUnit\ton{tấn}
+\DeclareSIUnit\hectare{ha}
+\DeclareSIUnit\cbm{\cubic\metre}
+\DeclareSIUnit\L{\liter}
+%%%%%%%%%%%%%% Hết phần viết tắt đơn vị %%%%%%%%%%%%%
+
+
+% Convenience chemistry notation
+\newcommand{\dd}{\text{dd}}
+\newcommand{\kt}{\text{kết tủa}}
+\newcommand{\du}{\text{dư}}
+\newcommand{\HieuSuat}{H}
+\newcommand{\Cpercent}{C\%}
+\newcommand{\CM}{C_{\mathrm{M}}}
+
+% ---------- Tables, lists, graphics ----------
+\usepackage{graphicx}
+\usepackage{booktabs,longtable,multirow,makecell,array,tabularx}
+\renewcommand{\arraystretch}{1.18}
+\setlength{\tabcolsep}{5pt}
+\newcolumntype{Y}{>{\RaggedRight\arraybackslash}X}
+\newcolumntype{C}[1]{>{\Centering\arraybackslash}p{#1}}
+
+% Bảng số mol/khối lượng đặt thẳng cột dưới phương trình hóa học.
+% Tham số 1 là số cột; vì vậy không bị cố định ở phản ứng 2, 3 hay nhiều chất.
+% Ví dụ phản ứng A + B -> C + D dùng 7 cột; phản ứng dài có thể dùng 9, 11, 13,... cột.
+% Số dòng không hạn chế - dùng trình bày cho cả phương pháp tính theo số mol và 
+% phương pháp tam suất (tính theo mối quan hệ tỉ lệ khối lượng - khối lượng, khối lượng - thể tích, khối lượng - năng lượng,...)
+% Cấu trúc: \bangmol{<số cột>}{<các dòng, trình bày như tabular, số dòng không hạn chế, lưu ý cú pháp>}
+\newcommand{\bangmol}[2]{%
+  \par\smallskip
+  \begin{center}
+  \begingroup
+  \renewcommand{\arraystretch}{1.15}%
+  \ifnum#1>11\relax
+    \footnotesize\setlength{\tabcolsep}{1.8pt}%
+  \else\ifnum#1>9\relax
+    \small\setlength{\tabcolsep}{2.5pt}%
+  \else
+    \setlength{\tabcolsep}{3.5pt}%
+  \fi\fi
+  \begin{tabular}{@{}*{#1}{>{$}c<{$}}@{}}
+  #2
+  \end{tabular}
+  \endgroup
+  \end{center}
+  \smallskip
+}
+
+\usepackage[inline]{enumitem}
+\setlist{nosep,leftmargin=*}
+\setlist[enumerate,1]{label=\alph*),ref=\alph*)}
+\usepackage{tasks}
+\settasks{
+  label=\alph*),
+  label-width=18pt,
+  label-offset=4pt,
+  item-indent=24pt,
+  column-sep=1em,
+  after-item-skip=1pt
+}
+
+% ---------- Color + drawing ----------
+\usepackage{xcolor}
+\definecolor{ChemCyan}{HTML}{0097A7}
+\definecolor{ChemBlue}{HTML}{0D47A1}
+\definecolor{ChemRed}{HTML}{B71C1C}
+\definecolor{ChemOrange}{HTML}{EF6C00}
+\definecolor{ChemGreen}{HTML}{2E7D32}
+\definecolor{ChemViolet}{HTML}{6A1B9A}
+\definecolor{ChemGray}{HTML}{455A64}
+\definecolor{ChemLight}{HTML}{F5F8FA}
+% Thiết lập hệ màu bộ định dạng mới theo chuẩn Chem để tối ưu in ấn (Trắng - Đen - Xám)
+\colorlet{ChemFrame}{ChemCyan}             % Viền màu xanh đậm (in ra sẽ là viền xám đậm/đen rõ nét)
+\colorlet{ChemTitleBg}{ChemCyan!22}        % Nền title chính (Xám nhạt vừa khi in)
+\colorlet{ChemSubtitleBg}{ChemCyan!8}     % Nền subtitle (Xám rất nhạt, phân cấp rõ ràng với title)
+\colorlet{ChemTextBold}{blue}             % Chữ đen tuyệt đối giúp nổi bật 100% khi in ra giấy
+\usepackage{tikz}
+\usetikzlibrary{calc,positioning,arrows.meta,shapes.geometric,shadows.blur}
+\usepackage[most]{tcolorbox}
+\usepackage{fontawesome5}
+
+% ---------- Links / TOC ----------
+\usepackage[hidelinks,unicode]{hyperref}
+\usepackage{bookmark}
+\usepackage{etoc}
+
+% ---------- Header / footer, simplified from Mathematics sample ----------
+\usepackage{fancyhdr}
+\usepackage{lastpage}
+\setlength{\headheight}{14pt}
+\pagestyle{fancy}
+%\fancyhfemptyonclearpage %để trang trống không có header và footer
+\usepackage{emptypage}
+\fancyhf{}
+\renewcommand{\headrulewidth}{0.55pt}
+%\renewcommand{\headrule}{\hbox to\headwidth{\color{ChemCyan}\leaders\hrule height \headrulewidth\filbreak}}
+\renewcommand{\footrulewidth}{0pt}
+\fancyhead[LE]{\small\color{ChemViolet}\nouppercase{\leftmark}}
+\fancyhead[RO]{\small\color{ChemViolet}\nouppercase{\rightmark}}
+\fancyhead[LO,RE]{\small\color{ChemGray}Tài liệu ôn tập thi TN THPT}
+\fancyfoot[C]{\small\color{ChemCyan}\faFlask\, \small\color{ChemGray}\thepage/\pageref{LastPage}}
+%\fancyfoot[LE,RO]{\small\color{ChemCyan}Trung tâm dạy học ngoài giờ Nhân Trí Sơn}
+%\fancyfoot[LO,RE]{\small\color{ChemGreen}ThS. Lê Hoàn Ngọc}
+\fancyheadoffset{0pt}
+
+% thin decorative rules
+%\AddToHook{shipout/background}{%
+%\begin{tikzpicture}[remember picture,overlay]
+%  \draw[ChemCyan,line width=.55pt]
+%    ([yshift=-1.25cm, xshift=1.62cm]current page.north west) --
+%    ([yshift=-1.25cm, xshift=-1.42cm]current page.north east);
+%  \draw[ChemViolet!60,line width=.45pt]
+%    ([yshift=1.05cm]current page.south west) --
+%    ([yshift=1.05cm]current page.south east);
+%\end{tikzpicture}%
+%}
+
+% ---------- Watermark ----------
+\usepackage[pages=all, color=gray!30, scale=4, angle=45, opacity=0.5]{background}
+
+% Cấu hình nội dung của watermark
+\backgroundsetup{
+  contents={
+  \parbox{10cm}{% 10cm là chiều rộng tối đa của khối chữ, bạn có thể tăng giảm
+      \centering
+      Cơ sở dạy thêm Hoàn Ngọc \\ 
+      0907591658} % Nội dung chữ bạn muốn hiển thị
+	}
+}
+
+
+
+% ---------- Chapter / section styling ----------
+\usepackage[explicit]{titlesec}
+\titleformat{\chapter}[display]
+  {\normalfont\bfseries\color{ChemBlue}}
+  {\begin{tikzpicture}[baseline=(n.base)]
+     \node[fill=ChemCyan,text=white,rounded corners=3pt,
+           inner xsep=8pt,inner ysep=4pt,font=\Large\bfseries] (n)
+           {CHUYÊN ĐỀ \thechapter};
+   \end{tikzpicture}}
+  {6pt}
+  {\Huge #1}
+\titlespacing*{\chapter}{0pt}{-8pt}{12pt}
+
+\titleformat{\section}
+  {\Large\bfseries\color{ChemRed}}
+  {\thesection.}{.5em}{#1}
+\titlespacing*{\section}{0pt}{11pt}{5pt}
+
+\titleformat{\subsection}
+  {\large\bfseries\color{ChemBlue}}
+  {\thesubsection.}{.5em}{#1}
+\titlespacing*{\subsection}{0pt}{8pt}{4pt}
+
+% ---------- Tùy chọn ẩn/hiện nội dung ----------
+% Có thể đổi true/false ngay trong main.tex sau dòng \input{preamble}.
+\newif\ifHienLoiGiaiVD
+\newif\ifHienNguon
+\newif\ifHienDapSo
+\newif\ifHienLoiGiaiBT
+
+% Mặc định giữ hành vi hiện tại của bản học sinh:
+\HienLoiGiaiVDtrue
+\HienNguontrue
+\HienDapSotrue
+\HienLoiGiaiBTfalse
+
+% Hai cấu hình nhanh nếu cần:
+\newcommand{\BanHocSinh}{%
+  \HienLoiGiaiVDtrue
+  \HienNguonfalse
+  \HienDapSofalse
+  \HienLoiGiaiBTfalse
+}
+\newcommand{\BanGiaoVien}{%
+  \HienLoiGiaiVDtrue
+  \HienNguontrue
+  \HienDapSotrue
+  \HienLoiGiaiBTtrue
+}
+
+% ---------- Tùy chọn biên dịch từng chuyên đề / buổi ----------
+% Mặc định in tất cả. Có thể dùng \ChiChuyenDe{1} hoặc \ChiBuoi{1} trong main.tex
+% để chỉ biên dịch một phần; hoặc \TatTatCaChuyenDe rồi dùng các lệnh
+% \BatChuyenDe{...} / \InBuoi{...} để biên dịch nhiều phần được chọn.
+\newtoggle{InBuoiMot}
+\newtoggle{InBuoiHai}
+\newtoggle{InBuoiBa}
+\newtoggle{InBuoiBon}
+\newtoggle{InBuoiNam}
+\newtoggle{InBuoiSau}
+\newtoggle{InBuoiBay}
+
+\newtoggle{InChuyenDeMot}
+\newtoggle{InChuyenDeHai}
+\newtoggle{InChuyenDeBa}
+\newtoggle{InChuyenDeBon}
+\newtoggle{InChuyenDeNam}
+\newtoggle{InChuyenDeSau}
+\newtoggle{InChuyenDeBay}
+
+\newcommand{\TatCaChuyenDe}{%
+  \toggletrue{InBuoiMot}\toggletrue{InChuyenDeMot}%
+  \toggletrue{InBuoiHai}\toggletrue{InChuyenDeHai}%
+  \toggletrue{InBuoiBa}\toggletrue{InChuyenDeBa}%
+  \toggletrue{InBuoiBon}\toggletrue{InChuyenDeBon}%
+  \toggletrue{InBuoiNam}\toggletrue{InChuyenDeNam}%
+  \toggletrue{InBuoiSau}\toggletrue{InChuyenDeSau}%
+  \toggletrue{InBuoiBay}\toggletrue{InChuyenDeBay}%
+}
+\newcommand{\TatTatCaChuyenDe}{%
+  \togglefalse{InBuoiMot}\togglefalse{InChuyenDeMot}%
+  \togglefalse{InBuoiHai}\togglefalse{InChuyenDeHai}%
+  \togglefalse{InBuoiBa}\togglefalse{InChuyenDeBa}%
+  \togglefalse{InBuoiBon}\togglefalse{InChuyenDeBon}%
+  \togglefalse{InBuoiNam}\togglefalse{InChuyenDeNam}%
+  \togglefalse{InBuoiSau}\togglefalse{InChuyenDeSau}%
+  \togglefalse{InBuoiBay}\togglefalse{InChuyenDeBay}%
+}
+\newcommand{\BatChuyenDe}[1]{%
+  \ifcase#1\relax
+  \or\toggletrue{InBuoiMot}\toggletrue{InChuyenDeMot}%
+  \or\toggletrue{InBuoiHai}\toggletrue{InChuyenDeHai}%
+  \or\toggletrue{InBuoiBa}\toggletrue{InChuyenDeBa}%
+  \or\toggletrue{InBuoiBon}\toggletrue{InChuyenDeBon}%
+  \or\toggletrue{InBuoiNam}\toggletrue{InChuyenDeNam}%
+  \or\toggletrue{InBuoiSau}\toggletrue{InChuyenDeSau}%
+  \or\toggletrue{InBuoiBay}\toggletrue{InChuyenDeBay}%
+  \else\PackageWarning{tai-lieu-on-chuyen}{Chuyen de/Buoi #1 chua duoc khai bao}%
+  \fi
+}
+\newcommand{\ChiChuyenDe}[1]{\TatTatCaChuyenDe\BatChuyenDe{#1}}
+
+% Các bí danh tương thích cho cú pháp Buổi
+\newcommand{\TatCaBuoi}{\TatCaChuyenDe}
+\newcommand{\TatTatCaBuoi}{\TatTatCaChuyenDe}
+\newcommand{\BatBuoi}[1]{\BatChuyenDe{#1}}
+\newcommand{\InBuoi}[1]{\BatChuyenDe{#1}}
+\newcommand{\ChiBuoi}[1]{\ChiChuyenDe{#1}}
+
+\TatCaChuyenDe
+
+% ---------- Môi trường trình bày nội dung ----------
+% Thiết kế ngược vẫn được dùng ở tầng biên soạn, nhưng tên gọi trong tài liệu
+% giữ theo phong cách sách học: Ví dụ -> Ghi nhớ -> Bài tập tự luyện.
+
+\newcounter{vidu}[section]
+\renewcommand{\thevidu}{\arabic{vidu}}
+
+\newcommand{\huongdan}[1]{\tcbsubtitle{Hướng dẫn} #1} % để tạo hướng dẫn trong bài tập ví dụ đối với những bài tập phức tạp, cần tính nhiều bước, mang tính định hướng, giúp học sinh định hình tư duy và hướng giải bài tập
+
+\newcommand{\baigiai}[1]{\tcbsubtitle{Lời giải}\tcblower \vspace{12pt} #1} % để tạo vùng lời giải cho bài tập ví dụ. Các bài tập ví dụ đều có sẵn lời giải
+
+\newtcolorbox[use counter=vidu]{vidu}[1][]{
+  skin=bicolor,           % Kích hoạt chế độ chia 2 vùng màu nền (Upper / Lower)
+  breakable,
+  colframe=ChemFrame,
+  colback=yellow!20,      % Màu nền phần đề bài phía trên
+  colbacklower=green!15,  % Màu nền phần hướng dẫn/lời giải phía dưới 
+  before skip=6pt, after skip=6pt,
+  % --- Cấu hình Tiêu đề chính ---
+  attach boxed title to top center={yshift=-2.5mm},
+  colbacktitle=ChemTitleBg,
+  coltitle=ChemTextBold,                 
+  fonttitle=\bfseries,
+  title={VÍ DỤ \thevidu},
+  %after upper={\hd{Hướng dẫn}},
+  middle=-6pt,
+  boxed title style={
+    arc=1.5mm, 
+    boxrule=0.65pt, 
+    colframe=ChemFrame
+  },
+  % --- Cấu hình Subtitle (Phụ đề) ---
+  subtitle style={
+    %before skip=10mm,
+    colback=ChemTitleBg,    % Màu nền thanh subtitle (khớp màu với tiêu đề chính)
+    coltitle=ChemTextBold,  % Màu chữ trên subtitle
+    boxrule=0.4pt,
+    colframe=ChemFrame,
+    bottom=3pt
+  },
+  #1
+}
+
+\newtcolorbox{loigiaibox}[1][]{
+  enhanced,breakable,sharp corners,
+  colback=ChemCyan!1.5,
+  colframe=ChemCyan!52!black,
+  boxrule=.32pt,
+  left=2.4mm,right=2.4mm,top=1.2mm,bottom=1.4mm,
+  before skip=1pt,after skip=5pt,
+  title={Lời giải},
+  fonttitle=\bfseries\color{ChemBlue},
+  coltitle=ChemBlue,
+  colbacktitle=ChemCyan!1.5,
+  titlerule=0pt,
+  #1
+}
+
+\NewDocumentEnvironment{loigiai}{+b}{%
+  \ifHienLoiGiaiVD
+    \begin{loigiaibox}
+    #1
+    \end{loigiaibox}
+  \fi
+}{}
+
+\newtcolorbox{casiobox}[1][]{
+  enhanced,breakable,arc=1.5pt,
+  colback=ChemViolet!3,colframe=ChemViolet!72!black,boxrule=.6pt,
+  left=2mm,right=2mm,top=1.5mm,bottom=1.5mm,
+  title={SỬ DỤNG MÁY TÍNH CASIO},fonttitle=\bfseries,
+  coltitle=white,colbacktitle=ChemViolet!82!black,#1
+}
+
+% ---------- Hỗ trợ file con và đề kiểm tra độc lập (exam) ----------
+\usepackage{docmute}
+\newif\ifprintanswers
+\newenvironment{questions}{\begin{enumerate}[label=\textbf{Câu \arabic*.},leftmargin=*]}{\end{enumerate}}
+\newcommand{\question}[1][]{\item\ifstrempty{#1}{}{[\textbf{#1 điểm}] }}
+\newenvironment{solution}{\par\smallskip\noindent\textbf{\color{ChemBlue}Lời giải:}\par}{\par\smallskip}
+
+\newtcolorbox{ghinho}[2][]{
+  enhanced,breakable,arc=1.5pt,
+  colback=ChemGreen!3,colframe=ChemGreen!67!black,boxrule=.6pt,
+  left=2mm,right=2mm,top=1.5mm,bottom=1.5mm,
+  title={#2},fonttitle=\bfseries,
+  coltitle=white,colbacktitle=ChemGreen!80!black,#1
+}
+
+\newcounter{tuluyen}[chapter]
+\renewcommand{\thetuluyen}{\arabic{tuluyen}}
+\newenvironment{tuluyen}{%
+  \refstepcounter{tuluyen}%
+  \par\medskip\noindent
+  \textbf{\color{ChemBlue}Bài \thetuluyen.}\enspace
+  \ignorespaces
+}{%
+  \par\smallskip
+}
+
+% Lời giải bài tập được lưu trong mã nguồn và điều khiển bằng toggle, dùng cho bài tập tự luyện và bài tập luyện tập cuối chuyên đề
+\NewDocumentEnvironment{loigiaiBT}{+b}{%
+  \ifHienLoiGiaiBT
+    \begin{loigiaibox}
+    #1
+    \end{loigiaibox}
+  \fi
+}{}
+
+\newcommand{\dapso}[1]{% đáp số cho bài tập tự luyện và bài tập luyện tập, đặt toggle
+  \ifHienDapSo
+    \par\smallskip{\footnotesize\color{ChemGray}\textbf{Đáp số:} #1}\par
+  \fi
+}
+
+\newtcolorbox{notechem}[1][]{
+  enhanced,breakable,frame hidden,
+  borderline west={2pt}{0pt}{ChemCyan},
+  colback=ChemCyan!4,left=3mm,right=2mm,top=1mm,bottom=1mm,
+  #1
+}
+
+% ---------- Source / skill tags ----------
+% để trích nguồn bài tập từ đâu, khi cần tìm lại bài gốc cho nhanh (không cần thiết tất cả phải có)
+\newcommand{\source}[1]{%
+  \ifHienNguon
+    \par\smallskip{\footnotesize\color{ChemGray}\textit{Nguồn/kiểu bài: #1}}
+  \fi
+}
+\newcommand{\skill}[1]{\tcbox[on line,boxsep=.5pt,left=2pt,right=2pt,top=1pt,bottom=1pt,
+  colback=ChemCyan!8,colframe=ChemCyan!45!black]{\scriptsize\bfseries #1}}
+
+% ---------- CASIO key notation ----------
+\newcommand{\key}[1]{\tcbox[on line,boxsep=.2pt,left=2pt,right=2pt,top=.6pt,bottom=.6pt,
+  colback=black!4,colframe=black!55,arc=1pt]{\sffamily\scriptsize #1}}
+\newcommand{\casioseq}[1]{\texttt{#1}}
+
+
+% ---------- Useful Chemistry display helpers ----------
+\newcommand{\rxn}[1]{\[\ce{#1}\]}
+\newcommand{\given}[1]{\textbf{Dữ kiện:} #1}
+\newcommand{\ask}[1]{\textbf{Yêu cầu:} #1}
+\newcommand{\result}[1]{\hfill\textbf{Kết quả: }#1}
+
+% ---------- A compact chapter-local TOC ----------
+\newcommand{\chaptertoc}{%
+  \begin{tcolorbox}[colback=black!1,colframe=black!18,boxrule=.4pt,
+    title={Nội dung chuyên đề},fonttitle=\bfseries,coltitle=ChemBlue,
+    colbacktitle=black!2]
+  \etocsettocstyle{}{}
+  \etocsetnexttocdepth{section}
+  \localtableofcontents
+  \end{tcolorbox}
+}

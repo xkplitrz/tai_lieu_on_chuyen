@@ -1,0 +1,213 @@
+\section{Năng lượng và điện hóa}
+\subsection*{Năng lượng: enthalpy là một ``tiêu chuẩn'' theo mol}
+Với bài năng lượng, đại lượng quan trọng nhất là \emph{enthalpy của phản ứng}, vì nó chính là một \textbf{tiêu chuẩn} (hướng B) mà ta đã dùng từ buổi 1: ``cứ mỗi hệ số phản ứng thì tỏa hoặc thu bấy nhiêu \si{\kilo\joule}''. Phần còn lại giống các buổi trước: một chuỗi nhân, chia các hệ số.
+
+\begin{ghinho}{Công thức năng lượng cần nhớ}
+\textbf{Từ nhiệt tạo thành chuẩn:} $\Delta_r H^\circ = \sum \Delta_f H^\circ (\text{sản phẩm}) - \sum \Delta_f H^\circ (\text{chất đầu})$, mỗi số hạng nhân với hệ số phương trình. \par
+\textbf{Từ năng lượng liên kết:} $\Delta_r H^\circ = \sum E_b (\text{chất đầu}) - \sum E_b (\text{sản phẩm})$. \par
+\textbf{Dấu:} $\Delta_r H < 0$ tỏa nhiệt, $\Delta_r H > 0$ thu nhiệt. \par
+\textbf{Nhiệt lượng cho $n$ mol chất:} $Q = n \cdot |\Delta_r H| / (\text{hệ số của chất trong phương trình})$. \par
+\textbf{Hiệu suất nhiệt:} nhiệt \emph{cần dùng} $= $ nhiệt \emph{cần cấp} $\div H$; nhiệt \emph{thu được} $= $ nhiệt \emph{tỏa ra} $\times H$ (cùng quy tắc xuôi/ngược của buổi 2). \par
+\textbf{Nhiệt lượng kế:} $Q = C \cdot \Delta T$ (hoặc $m \cdot c \cdot \Delta T$).
+\end{ghinho}
+
+\begin{vidu}
+Cho $\Delta_f H^\circ$ (\si{\kilo\joule\per\mole}): \ce{MgCO3(s)}: $-1096{,}0$; \ce{MgO(s)}: $-602{,}0$; \ce{CO2(g)}: $-393{,}5$. Tính $\Delta_r H^\circ$ của $\ce{MgCO3(s) -> MgO(s) + CO2(g)}$.
+%\source{Gold M6.}
+%\dapso{$+\SI{100.5}{\kilo\joule}$.}
+
+\baigiai{
+\textbf{Có:} $\Delta_f H^\circ$ của ba chất; phương trình có hệ số bằng $1$.
+
+\textbf{Cần:} $\Delta_r H^\circ = \sum \Delta_f H^\circ(\text{sp}) - \sum \Delta_f H^\circ(\text{cđ})$.
+
+\textbf{Tìm:}
+\[ \Delta_r H^\circ = (-602,0) + (-393,5) - (-1096,0) = \SI{+100.5}{\kilo\joule} \]
+\textbf{Kiểm:} phân hủy muối carbonate thu nhiệt nên dấu dương là hợp lí.
+}
+\end{vidu}
+
+\begin{vidu}
+Oxi hóa \ce{NH3} có xúc tác Pt ở \SI{900}{\celsius}: $\ce{4NH3(g) + 5O2(g) -> 4NO(g) + 6H2O(l)}$. Cho $\Delta_f H^\circ_{298}$ (\si{\kilo\joule\per\mole}): \ce{NH3(g)}: $-46{,}1$; \ce{NO(g)}: $+90{,}3$; \ce{H2O(l)}: $-285{,}8$. Oxi hóa \SI{1}{\mole} \ce{NH3} theo phản ứng trên ở điều kiện chuẩn tỏa ra bao nhiêu \si{\kilo\joule}? (Làm tròn đến hàng đơn vị.)
+%\source{Đề thi thử, stt 10.}
+%\dapso{\SI{292}{\kilo\joule}.}
+
+\baigiai{
+\textbf{Có:} $\Delta_f H^\circ$ của \ce{NH3}, \ce{NO}, \ce{H2O}; $\Delta_f H^\circ(\ce{O2}) = 0$.
+
+\textbf{Cần:} nhiệt tỏa ra ứng với \SI{1}{\mole} \ce{NH3}. Phương trình viết cho $4$ mol \ce{NH3}, nên tính $\Delta_r H^\circ$ cho cả phương trình rồi \emph{chia 4} (tiêu chuẩn theo mol \ce{NH3}).
+
+\textbf{Tìm:}
+\[ \Delta_r H^\circ = 4(90,3) + 6(-285,8) - 4(-46,1) = \SI{-1169.2}{\kilo\joule} \]
+\[ Q = \dfrac{1169,2}{4} = \SI{292.3}{\kilo\joule} \approx \SI{292}{\kilo\joule} \]
+}
+\end{vidu}
+
+\begin{vidu}
+Ammonia được tổng hợp theo $\ce{N2(g) + 3H2(g) <=> 2NH3(g)}$. Năng lượng liên kết (\si{\kilo\joule\per\mole}): $\text{N}\equiv\text{N}$ $946$; $\text{N--H}$ $389$; $\text{H--H}$ $436$. Tính $\Delta_r H^\circ$ của phản ứng (\si{\kilo\joule}).
+%\source{Đề thi thử, stt 49.}
+%\dapso{$-\SI{80}{\kilo\joule}$.}
+
+\baigiai{
+\textbf{Có:} $E_b$ của ba loại liên kết.
+
+\textbf{Cần:} $\Delta_r H^\circ = \sum E_b(\text{cđ}) - \sum E_b(\text{sp})$. Đếm liên kết: chất đầu có $1\,\text{N}\equiv\text{N}$ và $3\,\text{H--H}$; sản phẩm có $2 \cdot 3 = 6\,\text{N--H}$ (mỗi \ce{NH3} có $3$ liên kết N--H).
+
+\textbf{Tìm:}
+\[ \Delta_r H^\circ = 946 + 3 \cdot 436 - 6 \cdot 389 = \SI{-80}{\kilo\joule} \]
+}
+\end{vidu}
+
+\begin{vidu}
+Thành phần chính của khí thiên nhiên là methane. Đốt cháy hoàn toàn \SI{1}{\mole} \ce{CH4} tỏa ra \SI{890.3}{\kilo\joule}. Một hộ gia đình dùng khí thiên nhiên để đun nấu, trung bình mỗi ngày cần \SI{10000}{\kilo\joule} nhiệt, hiệu suất sử dụng nhiệt là \SI{80}{\pc}. Tính khối lượng \ce{CH4} (\si{\kilo\gram}) gia đình tiêu thụ trong 30 ngày. (Làm tròn đến hàng phần trăm.)
+%\source{Đề thi thử, stt 38.}
+%\dapso{\SI{6.74}{\kilo\gram}.}
+
+\baigiai{
+\textbf{Có:} $\SI{890.3}{\kilo\joule\per\mole}$; \SI{10000}{\kilo\joule}/ngày; $H = \SI{80}{\pc}$; 30 ngày.
+
+\textbf{Cần:} $m_{\ce{CH4}}$. Chuỗi \emph{ngược} từ nhiệt cần đến \ce{CH4}: nhiệt cần $\xrightarrow{\div H}$ nhiệt phải đốt $\xrightarrow{\div 890,3}$ $n_{\ce{CH4}}$ $\xrightarrow{\cdot 16}$ $m$.
+
+\textbf{Tìm:}
+\[ Q_{\text{đốt}} = \dfrac{30 \cdot 10000}{0,80} = \SI{375000}{\kilo\joule}, \qquad n = \dfrac{375000}{890,3} = \SI{421.2}{\mole} \]
+\[ m = 421,2 \cdot 16 = \SI{6739}{\gram} \approx \SI{6.74}{\kilo\gram} \]
+}
+\end{vidu}
+
+\begin{vidu}
+Sản xuất \SI{1000}{\cubic\metre} \ce{H2} (\SI{25}{\celsius}, \SI{1}{bar}, $V_m = \SI{24.79}{\liter\per\mole}$) từ $\ce{CH4 + H2O <=> CO + 3H2}$, $\Delta_r H = +\SI{206}{\kilo\joule}$. Nhiệt lấy từ phản ứng đốt cháy $\ce{CH4 + 2O2 -> CO2 + 2H2O}$, $\Delta_r H = -\SI{802}{\kilo\joule}$, hiệu suất truyền nhiệt \SI{75}{\pc}. Tính thể tích \ce{CH4} cần đốt (\si{\cubic\metre}). (Làm tròn đến hàng phần mười.)
+%\source{Gold S16.}
+%\dapso{\SI{114.2}{\cubic\metre}.}
+
+\baigiai{
+\textbf{Có:} $V_{\ce{H2}} = \SI{1000}{\cubic\metre}$; $V_m = \SI{0.02479}{\cubic\metre\per\mole}$; $+206$ \si{\kilo\joule} cho phản ứng sinh $3$ mol \ce{H2}; $-802$ \si{\kilo\joule} cho $1$ mol \ce{CH4} đốt; $H = \SI{75}{\pc}$.
+
+\textbf{Cần:} $V_{\ce{CH4}}$ đốt. Chuỗi ngược từ \ce{H2} về nguồn nhiệt: $V_{\ce{H2}} \to n_{\ce{H2}} \to Q_{\text{cần}} \to Q_{\text{đốt}}\ (\div H) \to n_{\ce{CH4}} \to V$. Dùng $V_m = \SI{24.79}{\liter\per\mole}$ (không phải $22{,}4$).
+
+\textbf{Tìm:}
+\begin{align*}
+	n_{\ce{H2}} &= \dfrac{1000}{0,02479} = \SI{40339}{\mole}, \qquad Q_{\text{cần}} = \dfrac{40339}{3} \cdot 206 = \SI{2.770e6}{\kilo\joule} \\
+	n_{\ce{CH4}} &= \dfrac{2,770 \cdot 10^6}{802 \cdot 0,75} = \SI{4605}{\mole}, \qquad V = 4605 \cdot 0,02479 = \SI{114.2}{\cubic\metre}
+\end{align*}
+\textbf{Kiểm:} phải đốt nhiều hơn mức hợp thức $\dfrac{1000}{3}\cdot\dfrac{206}{802} = \SI{85.6}{\cubic\metre}$ vì truyền nhiệt không trọn vẹn.
+}
+\end{vidu}
+
+\begin{vidu}
+Nhóm học sinh xác định $\Delta_r H$ của $\ce{Mg(s) + 2HCl(aq) -> MgCl2(aq) + H2(g)}$ bằng nhiệt lượng kế: cho \SI{1000}{\gram} nước vào bình cách nhiệt, thêm \SI{20}{\gram} dung dịch HCl \SI{14.6}{\pc}, rồi cho \SI{0.5}{\gram} bột Mg vào, ghi nhiệt độ cao nhất. Trung bình 3 lần, nhiệt độ tăng $\Delta T = \SI{2.2}{\celsius}$. Nhiệt lượng cần để nâng nhiệt độ của hệ thêm \SI{1}{\celsius} là \SI{4205}{\joule}. Tính $\Delta_r H$ ứng với \SI{1}{\mole} Mg (\si{\kilo\joule}; làm tròn đến hàng đơn vị).
+%\source{Đề thi thử, stt 5; đã đổi thành hỏi giá trị.}
+%\dapso{$-\SI{444}{\kilo\joule}$.}
+
+\baigiai{
+\textbf{Có:} $C = \SI{4205}{\joule\per\celsius}$; $\Delta T = \SI{2.2}{\celsius}$; $m_{\ce{Mg}} = \SI{0.5}{\gram}$; \SI{20}{\gram} HCl \SI{14.6}{\pc}.
+
+\textbf{Cần:} $\Delta_r H$ cho \SI{1}{\mole} Mg. Chuỗi: nhiệt hệ thu $Q = C\Delta T$ $\to$ chia $n_{\ce{Mg}}$ ra nhiệt cho $1$ mol; dấu âm vì tỏa nhiệt. Kiểm tra chất thiếu: $n_{\ce{Mg}} = \dfrac{0,5}{24} = \SI{0.0208}{\mole}$; $n_{\ce{HCl}} = \dfrac{20 \cdot 0,146}{36,5} = \SI{0.08}{\mole} > 2 n_{\ce{Mg}}$, nên Mg hết.
+
+\textbf{Tìm:}
+\[ Q = 4205 \cdot 2,2 = \SI{9251}{\joule} = \SI{9.251}{\kilo\joule}, \qquad \Delta_r H = -\dfrac{9,251}{1/48} = \SI{-444}{\kilo\joule\per\mole} \]
+}
+\end{vidu}
+
+\subsection*{Điện hóa: ``tiêu chuẩn'' là mol electron}
+Trong bài điện hóa, đại lượng chung là \textbf{số mol electron} $n_e$ (như tiền tệ chung): mol electron trao đổi liên hệ với khối lượng qua phương trình bán phản ứng, với điện lượng qua hằng số Faraday, và với năng lượng qua $\Delta G = -nFE$.
+
+\begin{ghinho}{Công thức điện hóa cần nhớ}
+\textbf{Sức điện động chuẩn:} $E^\circ_{\text{pin}} = E^\circ_{\text{cathode}} - E^\circ_{\text{anode}}$ (cathode: cặp có $E^\circ$ lớn hơn). \par
+\textbf{Năng lượng tự do:} $\Delta_r G^\circ = -n F E^\circ_{\text{pin}}$, với $F = \SI{96485}{\coulomb\per\mole}$, $n$ là số electron trao đổi theo phương trình; $E>0 \Leftrightarrow \Delta G<0$ (phản ứng tự diễn ra). \par
+\textbf{Định luật Faraday:} $n_e = \dfrac{I \cdot t}{F}$; khối lượng chất sinh ra $m = \dfrac{A \cdot I \cdot t}{n \cdot F}$; hiệu suất điện phân nhân vào $m$ thực tế. \par
+\textbf{Đơn vị:} $I$ (\si{\ampere}), $t$ (\si{\second}); \si{\kilo\joule} khác \si{\joule}, đổi trước khi so với \si{\kilo\joule\per\mole}.
+\end{ghinho}
+
+\begin{vidu}
+Cho $E^\circ$ (V): \ce{Fe^2+/Fe}: $-0{,}440$; \ce{Cu^2+/Cu}: $+0{,}340$; \ce{Zn^2+/Zn}: $-0{,}763$; \ce{Ag+/Ag}: $+0{,}799$; \ce{Pb^2+/Pb}: $-0{,}126$. Tìm sức điện động chuẩn lớn nhất của pin Galvani lập từ hai cặp trên. (Làm tròn đến hàng phần trăm.)
+%\source{Gold M4.}
+%\dapso{\SI{1.56}{\volt}.}
+
+\baigiai{
+\textbf{Cần:} $E^\circ_{\text{pin}} = E^\circ_{\text{cathode}} - E^\circ_{\text{anode}}$ lớn nhất khi cathode có $E^\circ$ lớn nhất, anode có $E^\circ$ nhỏ nhất: cặp \ce{Ag+/Ag} và \ce{Zn^2+/Zn}.
+
+\textbf{Tìm:} $E^\circ_{\max} = 0,799 - (-0,763) = \SI{1.562}{\volt} \approx \SI{1.56}{\volt}$.
+}
+\end{vidu}
+
+\begin{vidu}
+Cho $E^\circ_{\ce{Zn^2+/Zn}} = -0{,}763$ V; $E^\circ_{\ce{Fe^2+/Fe}} = -0{,}440$ V. Tính $\Delta_r G^\circ_{298}$ (\si{\kilo\joule}) của phản ứng trong pin Zn--Fe. (Làm tròn đến hàng phần mười.)
+%\source{Gold S7.}
+%\dapso{$-\SI{62.3}{\kilo\joule}$.}
+
+\baigiai{
+\textbf{Cần:} $\Delta_r G^\circ = -nFE^\circ$. Chuỗi: $E^\circ_{\text{pin}} \to n \to \Delta G\ (\si{\joule}) \to \si{\kilo\joule}$.
+
+\textbf{Tìm:} cathode là Fe ($E^\circ$ lớn hơn), anode là Zn: $\ce{Zn + Fe^2+ -> Zn^2+ + Fe}$, $n = 2$.
+\[ E^\circ_{\text{pin}} = -0,440 - (-0,763) = \SI{+0.323}{\volt} \]
+\[ \Delta_r G^\circ = -2 \cdot 96485 \cdot 0,323 = \SI{-62329}{\joule} \approx \SI{-62.3}{\kilo\joule} \]
+\textbf{Kiểm:} $E > 0$ thì $\Delta G < 0$.
+}
+\end{vidu}
+
+\begin{vidu}
+Để mạ bạc lên một huy chương sắt có tổng diện tích bề mặt \SI{20}{\centi\metre\squared} với lớp mạ dày \SI{0.1}{\milli\metre}, người ta điện phân dung dịch \ce{AgNO3}, cực âm là huy chương, cực dương là thanh bạc. Dòng điện không đổi \SI{2}{\ampere}, hiệu suất điện phân \SI{90}{\pc}, khối lượng riêng của Ag là \SI{10.50}{\gram\per\cubic\centi\metre}. Tính thời gian điện phân tối thiểu (phút). (Dùng $F = \SI{96485}{\coulomb\per\mole}$; làm tròn đến hàng phần mười.)
+%\source{Đề thi thử, stt 24.}
+%\dapso{\SI{17.4}{\minute}.}
+
+\baigiai{
+\textbf{Có:} $S = \SI{20}{\centi\metre\squared}$; $d = \SI{0.1}{\milli\metre} = \SI{0.01}{\centi\metre}$; $D = \SI{10.50}{\gram\per\cubic\centi\metre}$; $I = \SI{2}{\ampere}$; $H = \SI{90}{\pc}$.
+
+\textbf{Cần:} $t$ (phút). Chuỗi ngược từ khối lượng Ag cần phủ về thời gian: $S \cdot d \to V \xrightarrow{\cdot D} m \to$ Faraday (có $H$) $\to t$.
+
+\textbf{Tìm:}
+\[ m_{\ce{Ag}} = 20 \cdot 0,01 \cdot 10,50 = \SI{2.10}{\gram} \]
+\[ m = \dfrac{A I t}{n F} \cdot H \;\Rightarrow\; t = \dfrac{2,10 \cdot 96485}{108 \cdot 2 \cdot 0,90} = \SI{1042.3}{\second} = \SI{17.4}{\minute} \]
+}
+\end{vidu}
+
+\begin{ghinho}{Tóm tắt buổi 5}
+\textbf{Năng lượng:} $\Delta_r H$ là tiêu chuẩn theo hệ số; nhớ chia cho hệ số của chất trong phương trình khi hỏi theo $1$ mol. Hiệu suất nhiệt theo quy tắc xuôi/ngược. \par
+\textbf{Điện hóa:} $n_e$ là đồng tiền chung; $E_{\text{pin}}=E_{\text{cathode}}-E_{\text{anode}}$; $\Delta G=-nFE$; Faraday $m=\dfrac{AIt}{nF}$. \par
+\textbf{Đơn vị:} \si{\joule} và \si{\kilo\joule}, \si{\second} và \si{\minute}, \si{\centi\metre\cubed} và \si{\liter}; $V_m = \SI{24.79}{\liter\per\mole}$ ở \SI{25}{\celsius}, \SI{1}{bar}.
+\end{ghinho}
+
+\section{Luyện năng lượng và điện hóa}
+\subsection*{Năng lượng}
+\begin{tuluyen}
+\textbf{(E1)} Nhiệt tạo thành chuẩn của \ce{Fe2O3(s)}, \ce{Al2O3(s)} và \ce{Fe(s)} lần lượt là $-824{,}2$; $-1675{,}7$ và $0$ \si{\kilo\joule\per\mole}. Tính $\Delta_r H^\circ_{298}$ của phản ứng nhiệt nhôm $\ce{Fe2O3(s) + 2Al(s) -> Al2O3(s) + 2Fe(s)}$.
+%\source{Stt 27.}
+\dapso{$-\SI{851.5}{\kilo\joule}$.}
+\end{tuluyen}
+\begin{tuluyen}
+\textbf{(E2)} Khi đốt cháy hoàn toàn \SI{1.0}{\mole} octane (\ce{C8H18}) tỏa ra \SI{5470}{\kilo\joule}. Một xe máy chạy \SI{100}{\kilo\metre} tiêu thụ \SI{2.0}{\liter} xăng (coi là \ce{C8H18} tinh khiết, $D = \SI{0.70}{\gram\per\milli\liter}$). Tính lượng nhiệt tỏa ra khi đốt lượng xăng đó (\si{\kilo\joule}).
+%\source{Stt 91.}
+\dapso{\SI{67175}{\kilo\joule}.}
+\end{tuluyen}
+\begin{tuluyen}
+\textbf{(E3)} Bình gas chứa propane và butane theo tỉ lệ mol $1:2$. Đốt cháy hoàn toàn \SI{1}{\mole} \ce{C3H8} và \SI{1}{\mole} \ce{C4H10} tỏa ra lần lượt \SI{2220}{\kilo\joule} và \SI{2874}{\kilo\joule}. Mỗi ngày một hộ gia đình cần \SI{10000}{\kilo\joule} nhiệt. Một bình gas \SI{12}{\kilo\gram} dùng được khoảng bao nhiêu ngày? (Làm tròn đến hàng đơn vị.)
+%\source{Stt 30, đã sửa đáp số.}
+\dapso{$60$ ngày.}
+\end{tuluyen}
+\begin{tuluyen}
+\textbf{(E4)} Nung vôi $\ce{CaCO3(s) -> CaO(s) + CO2(g)}$ (1). Nhiệt lấy từ đốt cháy hoàn toàn khí thiên nhiên hóa lỏng (\SI{96}{\pc} \ce{CH4}, \SI{4}{\pc} \ce{C2H6} theo thể tích): $\ce{CH4 + 2O2 -> CO2 + 2H2O(g)}$ (2); $\ce{C2H6 + 7/2 O2 -> 2CO2 + 3H2O(g)}$ (3). \SI{92}{\pc} nhiệt tỏa ra từ (2), (3) cung cấp cho (1). Enthalpy tạo thành chuẩn (\si{\kilo\joule\per\mole}): \ce{CaCO3(s)}: $-1207{,}6$; \ce{CaO(s)}: $-634{,}9$; \ce{CO2(g)}: $-393{,}5$; \ce{CH4(g)}: $-74{,}8$; \ce{C2H6(g)}: $-84{,}7$; \ce{H2O(g)}: $-241{,}8$. Tính khối lượng khí thiên nhiên (tấn) cần để sản xuất \SI{560}{\ton} CaO. (Làm tròn đến hàng phần mười.)
+%\source{Stt 19.}
+\dapso{\SI{39.0}{\ton}.}
+\end{tuluyen}
+\begin{tuluyen}
+\textbf{(E5)} Cho enthalpy tạo thành chuẩn (\si{\kilo\joule\per\mole}): \ce{C8H18(l)}: $-250{,}1$; \ce{CH4(g)}: $-74{,}87$; \ce{CO2(g)}: $-393{,}5$; \ce{H2O(g)}: $-241{,}8$. Giả sử đốt cháy hoàn toàn octane hoặc methane tạo hơi nước và \ce{CO2}. Với cùng một lượng năng lượng thu được, dùng methane thay octane làm giảm lượng \ce{CO2} phát thải bao nhiêu phần trăm? (Làm tròn đến hàng phần mười.)
+%\source{Stt 12, đã đổi thành so sánh octane/methane.}
+\dapso{\SI{20.9}{\pc}.}
+\end{tuluyen}
+\begin{tuluyen}
+\textbf{(E6)} Máy điện dùng pin nhiên liệu \ce{H2} với hiệu suất \SI{70}{\pc} (\SI{70}{\pc} năng lượng phản ứng chuyển thành điện). Phản ứng: $\ce{2H2(g) + O2(g) -> 2H2O(l)}$, $\Delta_f H^\circ(\ce{H2O(l)}) = -\SI{285.84}{\kilo\joule\per\mole}$. Mỗi ngày nhà máy sản xuất \SI{490000}{\kilo\watt\hour}, $\SI{1}{\kilo\watt\hour} = \SI{3.6e6}{\joule}$. Tính khối lượng \ce{H2} tiêu thụ trong một ngày (tấn). (Chỉ làm tròn kết quả cuối cùng đến hàng phần mười.)
+%\source{Stt 23.}
+\dapso{\SI{17.6}{\ton}.}
+\end{tuluyen}
+\begin{tuluyen}
+\textbf{(E7)} Cho \SI{56.56}{\gram} \ce{NH4NO3} vào \SI{1000}{\gram} nước ở \SI{25}{\celsius}. Năng lượng phân li \ce{NH4NO3} thành ion là $+\SI{646}{\kilo\joule\per\mole}$, tổng năng lượng hydrate hóa của hai ion là $-\SI{621}{\kilo\joule\per\mole}$, nhiệt dung riêng dung dịch \SI{4.184}{\joule\per\gram\per\kelvin}. Tính nhiệt độ của dung dịch sau khi hòa tan (\si{\celsius}, làm tròn đến hàng đơn vị).
+%\source{Stt 43.}
+\dapso{\SI{21}{\celsius}.}
+\end{tuluyen}
+
+\subsection*{Điện hóa}
+\begin{tuluyen}
+\textbf{(E8)} Nhôm được sản xuất bằng điện phân nóng chảy \ce{Al2O3} với anode than chì. Khí \ce{O2} sinh ra ở anode tác dụng với carbon ở nhiệt độ cao tạo hỗn hợp khí \ce{CO2}, \ce{CO}, \ce{O2} có tỉ lệ mol $1:1:1$. Để sản xuất \SI{2.7}{\kilo\gram} nhôm, khối lượng than chì bị tiêu hao ở anode là bao nhiêu gam?
+%\source{Stt 29, đã tính lại 360 g (bản gốc ghi 720 hoặc 360).}
+\dapso{\SI{360}{\gram}.}
+\end{tuluyen}

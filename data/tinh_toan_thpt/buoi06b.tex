@@ -1,0 +1,140 @@
+\section{Tổng hợp: chọn hướng và chọn ``đồng tiền''}
+Năm buổi vừa qua dạy các công cụ riêng lẻ. Buổi cuối là lúc \emph{chọn đúng công cụ} khi đọc đề. Câu hỏi quyết định là: \textbf{đồng tiền chung của bài này là gì?}
+
+\begin{ghinho}{Bảng chọn hướng}
+\begin{center}
+\begin{tabular}{lll}
+	\textbf{Dấu hiệu trong đề} & \textbf{Đồng tiền chung} & \textbf{Hướng} \\
+	\midrule
+	phần trăm, độ tinh khiết, khối lượng riêng, độ rượu & $100$ đơn vị của neo & B (tam suất) \\
+	phản ứng một chiều, một chuỗi thẳng & khối lượng theo phương trình & B \\
+	có chất dư/thiếu, hỗn hợp, nhiều chất cùng phản ứng & số mol & A \\
+	cân bằng hóa học & số mol hoặc nồng độ, bảng ba dòng & A \\
+	nhiều sản phẩm song song cho theo tỉ lệ & $100\,\si{\gram}$ sản phẩm & B \\
+	chuẩn độ & mol chất chuẩn, nhân về gốc & A \\
+	nhiệt, năng lượng & $\si{\kilo\joule}$ theo hệ số & B \\
+	điện hóa & mol electron & A \\
+\end{tabular}
+\end{center}
+Và ở mọi bài: \textbf{Có} (dữ kiện kèm đơn vị) $\to$ \textbf{Cần} (đích, hướng, các hệ số trên mũi tên) $\to$ \textbf{Tìm} (tính, đáp số, kiểm tra).
+\end{ghinho}
+
+\section{Cân bằng hóa học nhiều bước}
+Bài cân bằng thêm một ẩn mới: \emph{lượng chất đã phản ứng}. Phương pháp chung là \textbf{bảng ba dòng} (ban đầu, thay đổi, cân bằng).
+\begin{ghinho}{Bảng ba dòng}
+Đặt $x$ là lượng (mol hoặc nồng độ) của một chất đã phản ứng. Chất đầu: ban đầu $a$, thay đổi $-(\text{hệ số}) \cdot x$, cân bằng $a - (\text{hệ số}) \cdot x$. Sản phẩm: ban đầu $0$, thay đổi $+(\text{hệ số}) \cdot x$. Thay vào $K_c$ (mũ bằng hệ số), giải $x$, rồi kiểm tra điều kiện: $x$ không được làm nồng độ chất đầu âm. \par
+Với phản ứng có số mol khí \emph{không đổi} ($\Delta n = 0$) thể tích bình triệt tiêu trong $K_c$, nên dùng thẳng số mol (hoặc khối lượng đổi ra mol).
+\end{ghinho}
+
+\begin{vidu}
+Cho \SI{5.6}{\gram} CO và \SI{5.4}{\gram} \ce{H2O} vào bình kín \SI{10}{\liter}, nung ở \SI{830}{\celsius} đến cân bằng: $\ce{CO(g) + H2O(g) <=> CO2(g) + H2(g)}$, $K_c = 1$. Tính nồng độ \ce{H2O} (\si{\mole\per\liter}) ở trạng thái cân bằng.
+%\source{Đề thi thử, stt 48.}
+%\dapso{\SI{0.018}{\mole\per\liter}.}
+
+\baigiai{
+\textbf{Có:} $m_{\ce{CO}} = \SI{5.6}{\gram}$; $m_{\ce{H2O}} = \SI{5.4}{\gram}$; $V = \SI{10}{\liter}$; $K_c = 1$.
+
+\textbf{Cần:} $[\ce{H2O}]$ cân bằng. Hướng A: đổi sang nồng độ ban đầu, đặt $x$ là nồng độ CO đã phản ứng.
+
+\textbf{Tìm:} $[\ce{CO}]_0 = \dfrac{5,6/28}{10} = \SI{0.02}{\mole\per\liter}$; $[\ce{H2O}]_0 = \dfrac{5,4/18}{10} = \SI{0.03}{\mole\per\liter}$.
+\begin{center}
+\begin{tabular}{lcccc}
+	& \ce{CO} & \ce{H2O} & \ce{CO2} & \ce{H2} \\
+	\midrule
+	Ban đầu & $0,02$ & $0,03$ & $0$ & $0$ \\
+	Thay đổi & $-x$ & $-x$ & $+x$ & $+x$ \\
+	Cân bằng & $0,02-x$ & $0,03-x$ & $x$ & $x$ \\
+\end{tabular}
+\end{center}
+\[ K_c = \dfrac{x \cdot x}{(0,02-x)(0,03-x)} = 1 \;\Rightarrow\; x^2 = 0,0006 - 0,05x + x^2 \;\Rightarrow\; x = \SI{0.012}{\mole\per\liter} \]
+\[ [\ce{H2O}] = 0,03 - 0,012 = \SI{0.018}{\mole\per\liter} \]
+\textbf{Kiểm:} $x < 0,02$ nên không có nồng độ âm; $\dfrac{0,012^2}{0,008 \cdot 0,018} = 1$.
+}
+\end{vidu}
+
+\begin{vidu}
+Trong công nghiệp, \ce{H2} được điều chế bằng phản ứng $\ce{CO(g) + H2O(g) <=> CO2(g) + H2(g)}$. Ở \SI{830}{\celsius}, $K_c = 1$. Cho \SI{28.0}{\kilo\gram} CO và \SI{54.0}{\kilo\gram} hơi nước vào lò phản ứng, giữ ở \SI{830}{\celsius} đến cân bằng. Tính khối lượng \ce{H2} (\si{\kilo\gram}) trong hỗn hợp cân bằng. (Làm tròn đến hàng phần trăm.)
+%\source{Bài soạn mới (câu nhiều bước thứ 15); CẦN ĐỐI CHIẾU nguồn giá trị $K_c$ trước khi dùng.}
+%\dapso{\SI{1.50}{\kilo\gram}.}
+
+\baigiai{
+\textbf{Có:} $m_{\ce{CO}} = \SI{28.0}{\kilo\gram}$; $m_{\ce{H2O}} = \SI{54.0}{\kilo\gram}$; $K_c = 1$, $\Delta n_{\text{khí}} = 0$.
+
+\textbf{Cần:} $m_{\ce{H2}}$ ở cân bằng. Chuỗi: $m \xrightarrow{\div M} n$ (kmol) $\to$ đặt $x$ kmol phản ứng $\to K_c \to x \to n_{\ce{H2}} = x \xrightarrow{\cdot 2} m$. Vì $\Delta n = 0$ nên dùng thẳng kmol, không cần thể tích bình.
+
+\textbf{Tìm:} $n_{\ce{CO}} = \dfrac{28,0}{28} = \SI{1.0}{\kilo\mole}$; $n_{\ce{H2O}} = \dfrac{54,0}{18} = \SI{3.0}{\kilo\mole}$.
+\[ \dfrac{x \cdot x}{(1-x)(3-x)} = 1 \;\Rightarrow\; x^2 = 3 - 4x + x^2 \;\Rightarrow\; x = \SI{0.75}{\kilo\mole} \]
+\[ m_{\ce{H2}} = 0,75 \cdot 2 = \SI{1.50}{\kilo\gram} \]
+\textbf{Kiểm:} $\dfrac{0,75^2}{0,25 \cdot 2,25} = 1$; $x < 1$ nên CO chưa hết ngay lập tức (chuyển hóa CO là $75\,\%$).
+}
+\end{vidu}
+
+\section{Đọc đề dạng Đúng/Sai}
+Một câu Đúng/Sai thường gồm bốn nhận định, mỗi nhận định là \emph{một con số hoặc một so sánh} cần kiểm chứng. Cách làm: (1) tính \textbf{toàn bộ chuỗi một lần}, ghi lại các giá trị trung gian; (2) \emph{rồi} đối chiếu từng nhận định với giá trị tương ứng; (3) chỉ khi một nhận định liên quan đến phép tính nào chưa có thì mới tính thêm. Làm như vậy ta không phải làm lại từ đầu cho mỗi ý.
+
+\begin{vidu}
+Bột đá vôi \ce{CaCO3} dùng để xử lí \ce{SO2} trong khí thải nhà máy điện: $\ce{CaCO3 + SO2 -> CaSO3 + CO2}$ (1); $\ce{2CaSO3 + O2 + 4H2O -> 2CaSO4.2H2O}$ (2). Khí thải có \SI{49.59}{\liter} \ce{SO2} (\SI{25}{\celsius}, \SI{1}{bar}); hiệu suất của (1) và (2) đều là \SI{82}{\pc}. Xét các nhận định:
+\begin{enumerate}[label=\alph*)]
+	\item Số mol \ce{SO2} là \SI{2.00}{\mole}.
+	\item Khối lượng \ce{CaSO3} tạo ra ở (1) là \SI{196.8}{\gram}.
+	\item Hiệu suất của cả quá trình bằng \SI{82}{\pc}.
+	\item Khối lượng thạch cao \ce{CaSO4.2H2O} thu được là \SI{282.08}{\gram}.
+\end{enumerate}
+%\source{Đề thi thử, stt 18, trình bày dạng Đúng/Sai (nhận định d là nhận định gốc của đề, Sai).}
+%\dapso{a) Đúng; b) Đúng; c) Sai; d) Sai.}
+
+\baigiai{
+\textbf{Tính một lần:}
+\begin{align*}
+	n_{\ce{SO2}} &= \dfrac{49,59}{24,79} = \SI{2.00}{\mole} \\
+	n_{\ce{CaSO3}} &= 2,00 \cdot 0,82 = \SI{1.64}{\mole} \;\Rightarrow\; m = 1,64 \cdot 120 = \SI{196.8}{\gram} \\
+	n_{\text{thạch cao}} &= 1,64 \cdot 0,82 = \SI{1.3448}{\mole} \;\Rightarrow\; m = 1,3448 \cdot 172 = \SI{231.3}{\gram} \\
+	H_{\text{toàn bộ}} &= 0,82 \cdot 0,82 = \SI{67.24}{\pc}
+\end{align*}
+\textbf{Đối chiếu:} a) \emph{Đúng}. b) \emph{Đúng}. c) \emph{Sai}, hiệu suất toàn bộ là $0,82^2 = \SI{67.24}{\pc}$ (nhân các hiệu suất). d) \emph{Sai}, \SI{231.3}{\gram}.
+}
+\end{vidu}
+
+\begin{ghinho}{Tóm tắt buổi 6}
+\textbf{Chọn hướng:} hỏi ``đồng tiền chung của bài này là gì'' (mol, $100$ đơn vị, \si{\kilo\joule}, mol electron). \par
+\textbf{Cân bằng:} bảng ba dòng, đặt $x$, kiểm tra điều kiện $x$ hợp lí. \par
+\textbf{Đúng/Sai:} tính chuỗi một lần, ghi giá trị trung gian, rồi đối chiếu từng nhận định.
+\end{ghinho}
+
+\section{Luyện tổng hợp}
+\begin{tuluyen}
+\textbf{(F1)} Hằng số cân bằng $K_c = 4,0$ ở \SI{450}{\celsius} của $\ce{H2(g) + I2(g) <=> 2HI(g)}$. Ban đầu cho $1{,}0$ mol \ce{H2} và $1{,}0$ mol \ce{I2} vào bình kín \SI{1.0}{\liter} giữ ở \SI{450}{\celsius}. Tính nồng độ \ce{HI} ở trạng thái cân bằng (\si{\mole\per\liter}).
+%\source{Stt 64.}
+\dapso{\SI{1.0}{\mole\per\liter}.}
+\end{tuluyen}
+\begin{tuluyen}
+\textbf{(F2)} Cân bằng $\ce{2HI(g) <=> H2(g) + I2(g)}$ có $[\ce{HI}] = 0{,}8$; $[\ce{H2}] = 0{,}1$; $[\ce{I2}] = 0{,}2$ (\si{\mole\per\liter}). Tính $K_c$.
+%\source{Gold M5 (mở rộng).}
+\dapso{$0{,}03125$.}
+\end{tuluyen}
+\begin{tuluyen}
+\textbf{(F3)} Nung nóng một lượng butane (\ce{C4H10}) thu được hỗn hợp khí $X$ gồm \ce{C4H10}, \ce{C4H8}, \ce{C3H6}, \ce{C2H4}, \ce{C2H6}, \ce{CH4} và \ce{H2}. Tỉ khối của $X$ so với \ce{H2} bằng $18{,}125$. Tính hiệu suất phản ứng cracking butane.
+%\source{Stt 89.}
+\dapso{$60\,\%$.}
+\end{tuluyen}
+\begin{tuluyen}
+\textbf{(F4)} Nhà máy sản xuất vôi sống bằng cách nung đá vôi: $\ce{CaCO3(s) -> CaO(s) + CO2(g)}$, $\Delta_r H^\circ_{298} = +\SI{178}{\kilo\joule}$. Để cung cấp nhiệt nung \SI{1}{\ton} đá vôi (chứa \SI{90}{\pc} \ce{CaCO3}, còn lại tạp chất trơ), nhà máy dùng than đá (chứa \SI{95}{\pc} carbon, còn lại tạp chất không cháy), hiệu suất sử dụng nhiệt \SI{80}{\pc}. Nhiệt đốt cháy của carbon là $-\SI{393.5}{\kilo\joule\per\mole}$. Tính khối lượng than đá tối thiểu (\si{\kilo\gram}), chỉ làm tròn kết quả cuối cùng đến hàng đơn vị.
+%\source{Stt 17.}
+\dapso{\SI{64}{\kilo\gram}.}
+\end{tuluyen}
+\begin{tuluyen}
+\textbf{(F5)} Một viên thuốc nặng \SI{1}{\gram} chứa \SI{35}{\pc} \ce{NaHCO3} về khối lượng. Để sản xuất 2 triệu viên thuốc loại này cần bao nhiêu \si{\cubic\metre} \ce{CO2} (\SI{25}{\celsius}, \SI{1}{bar}, $V_m = \SI{24.79}{\liter\per\mole}$)? Hiệu suất của phản ứng $\ce{NaCl + CO2 + NH3 + H2O -> NaHCO3 + NH4Cl}$ là \SI{75}{\pc}. (Làm tròn đến hàng đơn vị.)
+%\source{Stt 33.}
+\dapso{\SI{275}{\cubic\metre}.}
+\end{tuluyen}
+\begin{tuluyen}
+\textbf{(F6)} (Đúng/Sai) Để xác định nồng độ acetic acid trong mẫu giấm, lấy \SI{25.00}{\milli\liter} giấm thêm nước thành \SI{500}{\milli\liter} (dung dịch $X$). Chuẩn độ \SI{25.00}{\milli\liter} $X$ bằng \ce{NaOH} \SI{0.10}{\mole\per\liter}, trung bình \SI{19.80}{\milli\liter}; khối lượng riêng của giấm là \SI{1.050}{\gram\per\milli\liter}. Xét các nhận định:
+\begin{enumerate}[label=\alph*)]
+	\item Số mol \ce{NaOH} dùng khi chuẩn độ là \SI{1.98}{\milli\mole}.
+	\item Nồng độ \ce{CH3COOH} trong $X$ là \SI{0.0396}{\mole\per\liter}.
+	\item Trong \SI{25.00}{\milli\liter} giấm gốc có \SI{39.6}{\milli\mole} \ce{CH3COOH}.
+	\item Nồng độ phần trăm khối lượng \ce{CH3COOH} trong giấm là $4{,}53\,\%$.
+\end{enumerate}
+%\source{Stt 4, trình bày lại dạng Đúng/Sai (nhận định d là nhận định gốc của đề, Sai).}
+\dapso{a) Đúng; b) Sai ($\SI{0.0792}{\mole\per\liter}$); c) Đúng; d) Sai ($\SI{9.05}{\pc}$).}
+\end{tuluyen}

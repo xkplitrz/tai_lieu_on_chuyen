@@ -1,0 +1,197 @@
+\section{Hiệu suất phản ứng}
+\subsection*{Hiệu suất là một hệ số trên mũi tên}
+Ở buổi 1, mỗi bước chuyển giữa hai đại lượng được ghi thành một \emph{hệ số trên mũi tên} ($M$, $D$, phần trăm, hệ số phương trình, \ldots). Hiệu suất cũng chỉ là một hệ số như vậy, nhưng có hai đặc điểm: nó \emph{luôn nhỏ hơn hoặc bằng} $100\,\%$ và nó \emph{đổi phép tính tùy chiều đi}.
+
+\begin{ghinho}{Hiệu suất}
+\[ H = \dfrac{\text{lượng thực tế thu được}}{\text{lượng lí thuyết}} \cdot 100\,\% \]
+\textbf{Chiều xuôi} (từ nguyên liệu tính ra sản phẩm): \emph{nhân} $H$. \par
+\textbf{Chiều ngược} (từ sản phẩm tính lùi về nguyên liệu): \emph{chia} $H$. \par
+\textbf{Nhiều giai đoạn:} hiệu suất toàn bộ $=$ tích các hiệu suất từng giai đoạn. \par
+\textbf{Các hệ số cùng loại:} độ tinh khiết (\SI{98}{\pc} tinh bột), lượng hao hụt (hao hụt \SI{8}{\pc} nghĩa là $H = \SI{92}{\pc}$), lượng dùng dư (dư \SI{3}{\pc} nghĩa là nhân $\num{1.03}$) đều xử lí giống hiệu suất.
+\end{ghinho}
+
+\textbf{Hai hướng giải với hiệu suất.}
+\begin{itemize}
+	\item \textbf{Hướng A (số mol):} lập chuỗi $n_{\text{nguyên liệu}} \to n_{\text{sản phẩm}}$ theo phương trình, nhân hoặc chia $H$ ở bước thích hợp, rồi đổi về đại lượng đề hỏi.
+	\item \textbf{Hướng B (tiêu chuẩn):} dùng tiêu chuẩn theo phương trình, ví dụ ``\SI{180}{\kilo\gram} glucose lên men cho \SI{92}{\kilo\gram} ethanol khi $H = \SI{100}{\pc}$'', tính lượng lí thuyết bằng tam suất, rồi nhân hoặc chia $H$.
+\end{itemize}
+
+\begin{vidu}
+Poly(methyl methacrylate) (PMMA) được tổng hợp từ acetone qua bốn giai đoạn:
+\[ \ce{CH3COCH3 ->[+HCN] (1) ->[+H2SO4] (2) ->[+CH3OH] (3) ->[xt, t^\circ] PMMA} \]
+Hiệu suất của cả quá trình là \SI{92.5}{\pc}. Tính khối lượng acetone (tấn) cần lấy để sản xuất \SI{10}{\ton} PMMA. (Làm tròn đến hàng phần trăm.)
+%\source{Đề thi thử, stt 8.}
+%\dapso{\SI{6.27}{\ton}.}
+
+\baigiai{
+\textbf{Có:} $m_{\text{PMMA}} = \SI{10}{\ton}$; $H = \SI{92.5}{\pc}$; $M_{\ce{CH3COCH3}} = 58$; mắt xích \ce{C5H8O2} có $M = 100$.
+
+\textbf{Cần:} $m_{\text{acetone}}$ (tấn). Đi \emph{ngược} từ sản phẩm về nguyên liệu nên \emph{chia} $H$.
+
+\textbf{Tìm:}
+
+\emph{Hướng B (tiêu chuẩn).} Bảo toàn carbon, \SI{58}{\ton} acetone cho \SI{100}{\ton} PMMA (khi $H = \SI{100}{\pc}$). Lượng lí thuyết:
+\[ m_{\text{lt}} = \dfrac{10 \cdot 58}{100} = \SI{5.8}{\ton} \quad\Rightarrow\quad m_{\text{thực tế}} = \dfrac{5.8}{0.925} = \SI{6.27}{\ton} \]
+\emph{Hướng A (mol).} $n_{\text{mắt xích}} = \dfrac{10}{100} = \SI{0.1}{\mega\mole}$; mỗi mắt xích ứng với một phân tử acetone nên $n_{\text{acetone, lt}} = \SI{0.1}{\mega\mole}$, $m_{\text{lt}} = \num{0.1} \cdot 58 = \SI{5.8}{\ton}$, rồi chia $H$ như trên.
+}
+\end{vidu}
+
+\begin{vidu}
+Cho $m$ \si{\kilo\gram} glucose lên men thành \SI{400}{\liter} rượu vang \SI{10}{\degree}. Biết hiệu suất lên men là \SI{95}{\pc}, ethanol nguyên chất có khối lượng riêng \SI{0.8}{\gram\per\milli\liter}. Tính $m$. (Làm tròn đến hàng phần mười.)
+%\source{Đề thi thử.}
+%\dapso{\SI{65.9}{\kilo\gram}.}
+
+\baigiai{
+\textbf{Có:} $V_{\text{vang}} = \SI{400}{\liter}$; \SI{10}{\degree} nghĩa là \SI{100}{\milli\liter} rượu chứa \SI{10}{\milli\liter} ethanol; $D_{\text{ethanol}} = \SI{0.8}{\kilo\gram\per\liter}$; $H = \SI{95}{\pc}$; $\ce{C6H12O6 -> 2C2H5OH + 2CO2}$.
+
+\textbf{Cần:} $m_{\text{glucose}}$ (\si{\kilo\gram}). Sơ đồ đi \emph{ngược} từ đích về dữ kiện:
+\[ m_{\text{glc}} \xleftarrow{\ \cdot M\ } n_{\text{glc}} \xleftarrow{\ \cdot \frac{1}{2}\ } n_{\text{ethanol}} \xleftarrow{\ \div M\ } m_{\text{ethanol}} \xleftarrow{\ \cdot D\ } V_{\text{ethanol}} \xleftarrow{\ \cdot \frac{10}{100}\ } V_{\text{vang}} \]
+Vì đi ngược nên chia $H$ (nhân $\frac{100}{95}$).
+
+\textbf{Tìm:}
+
+\emph{Hướng A (từng giá trị).}
+\begin{align*}
+	V_{\text{ethanol}} &= 400 \cdot \num{0.1} = \SI{40}{\liter} & m_{\text{ethanol}} &= 40 \cdot \num{0.8} = \SI{32}{\kilo\gram} \\
+	n_{\text{ethanol}} &= \dfrac{32}{46} \,\si{\kilo\mole} & n_{\text{glc}} &= \dfrac{1}{2} \cdot \dfrac{32}{46} \,\si{\kilo\mole}
+\end{align*}
+\[ m_{\text{glc}} = \dfrac{1}{2} \cdot \dfrac{32}{46} \cdot 180 \cdot \dfrac{100}{95} = \SI{65.9}{\kilo\gram} \]
+\emph{Hướng B (tiêu chuẩn).} Theo phương trình, \SI{180}{\kilo\gram} glucose cho $2 \cdot 46 = \SI{92}{\kilo\gram}$ ethanol. Ethanol cần là \SI{32}{\kilo\gram}, nên
+\[ m_{\text{glc}} = \dfrac{32 \cdot 180}{92} \cdot \dfrac{100}{95} = \SI{65.9}{\kilo\gram} \]
+}
+\end{vidu}
+
+\begin{vidu}
+Tinh bột sắn (chứa \SI{98}{\pc} tinh bột nguyên chất) được thủy phân thành glucose bằng enzyme. Một nhà máy cần sản xuất 2 triệu chai dịch truyền glucose \SI{5}{\pc}, mỗi chai \SI{500}{\milli\liter} (\SI{5}{\gram} glucose trong \SI{100}{\milli\liter}). Hiệu suất sản xuất là \SI{95}{\pc}. Tính khối lượng tinh bột sắn cần dùng (tấn), làm tròn ở bước cuối đến hàng đơn vị.
+%\source{Đề thi thử, stt 11.}
+%\dapso{\SI{48}{\ton}.}
+
+\baigiai{
+\textbf{Có:} $2\cdot 10^6$ chai; \SI{500}{\milli\liter}/chai; \SI{5}{\gram} glucose/\SI{100}{\milli\liter}; $H = \SI{95}{\pc}$; độ tinh khiết \SI{98}{\pc}; $\ce{(C6H10O5)_n + nH2O -> nC6H12O6}$.
+
+\textbf{Cần:} $m_{\text{sắn}}$ (tấn). Sơ đồ ngược: glucose $\to$ tinh bột nguyên chất (tiêu chuẩn: \SI{162}{\gram} tinh bột cho \SI{180}{\gram} glucose) $\to$ chia $H$ $\to$ chia độ tinh khiết.
+
+\textbf{Tìm:}
+\begin{align*}
+	m_{\text{glucose}} &= 2\cdot10^6 \cdot \SI{500}{\milli\liter} \cdot \dfrac{\SI{5}{\gram}}{\SI{100}{\milli\liter}} = \SI{5e7}{\gram} = \SI{50}{\ton} \\
+	m_{\text{sắn}} &= 50 \cdot \dfrac{162}{180} \cdot \dfrac{1}{0.95} \cdot \dfrac{1}{0.98} = \SI{48.3}{\ton} \approx \SI{48}{\ton}
+\end{align*}
+Hai hệ số $H$ và độ tinh khiết cùng chiều (đều chia) vì cùng đi ngược về nguyên liệu.
+}
+\end{vidu}
+
+\subsection*{Chất thiếu và tìm hiệu suất}
+Khi đề cho \emph{cả hai chất tham gia} với lượng cụ thể, hiệu suất được tính theo chất \emph{thiếu} (chất có số mol nhỏ hơn sau khi chia hệ số). Việc so sánh số mol này chỉ làm được ở hướng A, đây là tín hiệu để chọn hướng A.
+
+\begin{vidu}
+Thực hiện phản ứng ester hóa giữa \SI{6.0}{\gram} acetic acid và \SI{6.0}{\gram} ethyl alcohol với xúc tác \ce{H2SO4} đặc, thu được \SI{4.4}{\gram} ethyl acetate. Tính hiệu suất của phản ứng.
+%\source{Đề thi thử, stt 39.}
+%\dapso{\SI{50}{\pc}.}
+
+\baigiai{
+\textbf{Có:} $m_{\ce{CH3COOH}} = \SI{6.0}{\gram}$ ($M=60$); $m_{\ce{C2H5OH}} = \SI{6.0}{\gram}$ ($M=46$); $m_{\text{ester thực}} = \SI{4.4}{\gram}$ ($M=88$); $\ce{CH3COOH + C2H5OH <=> CH3COOC2H5 + H2O}$.
+
+\textbf{Cần:} $H$. Hai chất tham gia đều có lượng cụ thể $\Rightarrow$ hướng A: tìm chất thiếu trước.
+
+\textbf{Tìm:}
+\[ n_{\text{acid}} = \dfrac{\num{6.0}}{60} = \SI{0.10}{\mole} < n_{\text{alcohol}} = \dfrac{\num{6.0}}{46} = \SI{0.130}{\mole} \]
+Tỉ lệ $1:1$ nên acid là chất thiếu; $n_{\text{ester, lt}} = \SI{0.10}{\mole}$. Thực tế $n_{\text{ester}} = \dfrac{\num{4.4}}{88} = \SI{0.05}{\mole}$.
+\[ H = \dfrac{\num{0.05}}{\num{0.10}} \cdot 100\,\% = \SI{50}{\pc} \]
+}
+\end{vidu}
+
+\begin{vidu}
+Trong một thí nghiệm tổng hợp aniline từ benzene qua ba giai đoạn ($\ce{C6H6 -> C6H5NO2 -> C6H5NH3Cl -> C6H5NH2}$), từ \SI{10.0}{\milli\liter} benzene ($D = \SI{0.878}{\gram\per\milli\liter}$) thu được \SI{8.50}{\gram} aniline. Biết các chất vô cơ được lấy dư. Tính hiệu suất tổng hợp. (Làm tròn đến hàng phần mười.)
+%\source{Đề thi thử, stt 36.}
+%\dapso{\SI{81.2}{\pc}.}
+
+\baigiai{
+\textbf{Có:} $V_{\ce{C6H6}} = \SI{10.0}{\milli\liter}$; $D = \SI{0.878}{\gram\per\milli\liter}$; $m_{\text{aniline thực}} = \SI{8.50}{\gram}$; $M_{\ce{C6H6}} = 78$; $M_{\ce{C6H5NH2}} = 93$.
+
+\textbf{Cần:} $H$ của cả quá trình. Chuỗi: $V \xrightarrow{\cdot D} m \xrightarrow{\div 78} n \xrightarrow{\cdot 1} n_{\text{aniline}} \xrightarrow{\cdot 93} m_{\text{lt}}$ (bảo toàn vòng benzene, tỉ lệ $1:1$ qua ba giai đoạn).
+
+\textbf{Tìm:}
+\[ m_{\text{lt}} = \num{10.0} \cdot \num{0.878} \cdot \dfrac{93}{78} = \SI{10.47}{\gram} \qquad H = \dfrac{\num{8.50}}{\num{10.47}} \cdot 100\,\% = \SI{81.2}{\pc} \]
+}
+\end{vidu}
+
+\begin{ghinho}{Tóm tắt buổi 2}
+\textbf{Chiều đi quyết định phép tính:} xuôi thì nhân $H$, ngược thì chia $H$. \par
+\textbf{Nhiều giai đoạn:} nhân các hiệu suất; độ tinh khiết, hao hụt, lượng dư là hệ số cùng loại. \par
+\textbf{Hai chất tham gia có lượng cụ thể:} tìm chất thiếu (hướng A) rồi mới tính theo chất thiếu. \par
+\textbf{Tìm $H$:} $H = \dfrac{\text{thực}}{\text{lí thuyết}}$, lượng lí thuyết luôn tính trước từ neo của đề.
+\end{ghinho}
+
+\section{Luyện hiệu suất}
+Khối lượng nguyên tử lấy theo bảng tuần hoàn; thể tích mol khí ở \SI{25}{\celsius}, \SI{1}{bar} là \SI{24.79}{\liter\per\mole}.
+
+\subsection*{Một giai đoạn}
+\begin{tuluyen}
+\textbf{(H1)} Tơ capron được sản xuất từ cyclohexanol qua các giai đoạn: cyclohexanol $\to$ cyclohexanone $\to$ caprolactam $\to$ tơ capron. Biết hiệu suất chuyển hóa từ cyclohexanol đến tơ capron là \SI{60}{\pc}. Từ \SI{2.0}{\ton} cyclohexanol thu được bao nhiêu tấn tơ capron? (Mắt xích capron \ce{-NH-[CH2]5-CO-}, tỉ lệ $1:1$ theo mol; làm tròn đến hàng phần nghìn.)
+%\source{Stt 1, đã đổi thành hỏi giá trị.}
+\dapso{\SI{1.356}{\ton}.}
+\end{tuluyen}
+\begin{tuluyen}
+\textbf{(H2)} Kevlar được tổng hợp trực tiếp từ terephthalic acid và benzene-1,4-diamine bằng phản ứng trùng ngưng. Để sản xuất \SI{10}{\ton} kevlar với hiệu suất cả quá trình \SI{88}{\pc} thì tổng khối lượng terephthalic acid và benzene-1,4-diamine tối thiểu cần dùng là bao nhiêu tấn? (Làm tròn đến hàng đơn vị.)
+%\source{Stt 13.}
+\dapso{\SI{13}{\ton}.}
+\end{tuluyen}
+\begin{tuluyen}
+\textbf{(H3)} Lên men rượu từ \SI{2.7}{\kilo\gram} glucose chứa \SI{10}{\pc} tạp chất trơ, hiệu suất toàn bộ \SI{80}{\pc}. Tính thể tích dung dịch ethanol \SI{46}{\degree} thu được (lít). Ethanol nguyên chất có khối lượng riêng \SI{0.8}{\gram\per\milli\liter}. (Làm tròn đến hàng phần mười.)
+%\source{Stt 77, đã sửa độ rượu.}
+\dapso{\SI{2.7}{\liter}.}
+\end{tuluyen}
+\begin{tuluyen}
+\textbf{(H4)} Magnesium được sản xuất từ quặng carnalite (\ce{KCl.MgCl2.6H2O}) bằng điện phân nóng chảy. Dùng \SI{1}{\ton} quặng carnalite chứa \SI{43}{\pc} \ce{KCl.MgCl2.6H2O} (phần còn lại không chứa magnesium), hiệu suất cả quá trình \SI{75}{\pc}. Tính khối lượng Mg thu được (\si{\kilo\gram}), làm tròn đến hàng phần mười.
+%\source{Stt 22.}
+\dapso{\SI{27.9}{\kilo\gram}.}
+\end{tuluyen}
+
+\subsection*{Nhiều giai đoạn, nhiều hệ số}
+\begin{tuluyen}
+\textbf{(H5)} Quặng pyrite chứa \SI{96}{\pc} \ce{FeS2}. Mỗi ngày nhà máy sản xuất 100 tấn dung dịch \ce{H2SO4} \SI{98}{\pc}. Biết hiệu suất cả quá trình sản xuất \ce{H2SO4} là \SI{90}{\pc}. Tính khối lượng quặng pyrite cần dùng mỗi ngày (tấn). (Làm tròn đến hàng phần trăm.)
+%\source{Stt 47.}
+\dapso{\SI{69.44}{\ton}.}
+\end{tuluyen}
+\begin{tuluyen}
+\textbf{(H6)} Quặng apatite chứa \SI{85}{\pc} \ce{Ca3(PO4)2} (phần còn lại không chứa phosphorus). Từ \SI{1}{\ton} quặng này sản xuất được bao nhiêu kg dung dịch \ce{H3PO4} \SI{85}{\pc} với hiệu suất toàn bộ \SI{80}{\pc}? (Làm tròn đến hàng phần mười.)
+%\source{Stt 72.}
+\dapso{\SI{505.8}{\kilo\gram}.}
+\end{tuluyen}
+\begin{tuluyen}
+\textbf{(H7)} Để sản xuất 1 triệu chiếc chảo gang chứa \SI{95}{\pc} sắt cần dùng tối thiểu $x$ tấn quặng magnetite chứa \SI{80}{\pc} \ce{Fe3O4}. Mỗi chiếc chảo nặng \SI{3.2}{\kilo\gram} và lượng sắt hao hụt trong sản xuất là \SI{8}{\pc}. Tính $x$ (làm tròn đến hàng đơn vị).
+%\source{Stt 40.}
+\dapso{\SI{5704}{\ton}.}
+\end{tuluyen}
+\begin{tuluyen}
+\textbf{(H8)} Bột đá vôi \ce{CaCO3} xử lí \ce{SO2} trong khí thải: $\ce{CaCO3 + SO2 -> CaSO3 + CO2}$ (1); $\ce{2CaSO3 + O2 + 4H2O -> 2CaSO4.2H2O}$ (2). Khí thải chứa \SI{49.59}{\liter} \ce{SO2} (\SI{25}{\celsius}, \SI{1}{bar}). Hiệu suất của (1) và (2) đều là \SI{82}{\pc}. Tính khối lượng thạch cao \ce{CaSO4.2H2O} thu được (\si{\gram}, làm tròn đến hàng phần mười).
+%\source{Stt 18, đã đổi thành hỏi giá trị.}
+\dapso{\SI{231.3}{\gram}.}
+\end{tuluyen}
+\begin{tuluyen}
+\textbf{(H9)} Quặng argentite chứa \SI{86.8}{\pc} \ce{Ag2S} (tạp chất trơ). Tách Ag theo sơ đồ $\ce{Ag2S ->[+NaCN, +O2] Na[Ag(CN)2] ->[+Zn] Ag}$, các phản ứng hoàn toàn, lượng Zn dùng dư \SI{3}{\pc} so với lượng cần thiết. Xử lí \SI{1}{\ton} quặng thì cần bao nhiêu kg Zn? (Chỉ làm tròn kết quả cuối cùng đến hàng đơn vị.)
+%\source{Stt 15; phương trình $\ce{2Na[Ag(CN)2] + Zn -> Na2[Zn(CN)4] + 2Ag}$.}
+\dapso{\SI{234}{\kilo\gram}.}
+\end{tuluyen}
+
+\subsection*{Chất thiếu và tìm hiệu suất}
+\begin{tuluyen}
+\textbf{(H10)} Đun nóng hỗn hợp \SI{8.10}{\gram} \ce{CH3COOH} và \SI{7.80}{\gram} \ce{(CH3)2CH-CH2-CH2OH} với \ce{H2SO4} đặc, thu được $m$ gam ester \ce{CH3COOCH2CH2CH(CH3)2}. Hiệu suất điều chế ester là \SI{63.1}{\pc}. Tính $m$ (không làm tròn bước trung gian; làm tròn đến hàng phần trăm).
+%\source{Stt 37.}
+\dapso{\SI{7.27}{\gram}.}
+\end{tuluyen}
+\begin{tuluyen}
+\textbf{(H11)} Một nhà máy thuốc nhỏ mắt sản xuất thuốc chứa sodium hyaluronate \SI{0.1}{\pc} (khối lượng/thể tích). Từ \SI{1}{\kilo\gram} nguyên liệu thô chứa \SI{2.5}{\pc} sodium hyaluronate nhà máy thu được 2000 lọ, mỗi lọ \SI{10}{\milli\liter}. Tính hiệu suất toàn bộ quá trình.
+%\source{Stt 32; ĐÃ ĐỔI dữ kiện từ 2500 lọ sang 2000 lọ, cần xác nhận.}
+\dapso{\SI{80}{\pc}.}
+\end{tuluyen}
+\begin{tuluyen}
+\textbf{(H12)} Từ \SI{2.0}{\milli\liter} toluene ($d = \SI{0.867}{\gram\per\milli\liter}$) thu được \SI{1.40}{\gram} benzoic acid (\ce{C6H5COOH}) khi oxi hóa bằng \ce{KMnO4}, sau đó acid hóa bằng \ce{HCl} dư. Tính hiệu suất tổng hợp. (Làm tròn đến hàng phần mười.)
+%\source{Gold T1 (ý c).}
+\dapso{\SI{60.9}{\pc}.}
+\end{tuluyen}
+\begin{tuluyen}
+\textbf{(H13)} Từ \SI{1.7}{\ton} \ce{NH3} sản xuất được \SI{10.0}{\ton} dung dịch \ce{HNO3} $a\,\%$ theo phương pháp Ostwald, hiệu suất toàn bộ \SI{80}{\pc}. Tìm $a$.
+%\source{Gold S11 (đề rút gọn).}
+\dapso{$a = \num{50.4}$.}
+\end{tuluyen}

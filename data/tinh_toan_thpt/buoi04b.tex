@@ -1,0 +1,214 @@
+\section{Từ phép đo về mẫu gốc}
+\subsection*{Chuẩn độ và hệ số nhân về mẫu gốc}
+Chuẩn độ cho ta một con số đo được (thể tích dung dịch chuẩn đã dùng), nhưng đề lại hỏi về \emph{mẫu gốc}, thường là phần lớn hơn nhiều so với phần đã chuẩn độ. Vì vậy ngoài chuỗi mol quen thuộc ở hướng A, bài chuẩn độ luôn có thêm một \textbf{hệ số nhân về mẫu gốc}, và đó là chỗ học sinh hay quên nhất.
+
+\begin{ghinho}{Bốn câu hỏi trong bước ``Cần'' của bài chuẩn độ}
+\textbf{1. Cần tìm gì, ở đâu?} Chất nào, trong \emph{mẫu gốc} hay trong phần đã lấy; đơn vị đề hỏi. \par
+\textbf{2. Chất chuẩn đã dùng bao nhiêu?} $n_{\text{chuẩn}} = C \cdot V$ (đổi \si{\milli\liter} sang \si{\liter}, hoặc dùng luôn \si{\milli\mole} khi $V$ tính bằng \si{\milli\liter} và $C$ bằng \si{\mole\per\liter}). \par
+\textbf{3. Tỉ lệ của phản ứng chuẩn độ?} Viết phương trình ion và đọc tỉ lệ (ví dụ \ce{Fe^2+} : \ce{MnO4-} $= 5:1$). \par
+\textbf{4. Phần đo được là bao nhiêu phần của mẫu gốc?} Hệ số nhân về gốc (lấy \SI{10}{\milli\liter} từ \SI{100}{\milli\liter} thì nhân $10$). \par
+Chuẩn độ \emph{ngược}, thêm \textbf{câu 5:} có chất nào được cho dư? Nếu có, $n_{\text{phản ứng}} = n_{\text{đã cho}} - n_{\text{dư}}$.
+\end{ghinho}
+
+\begin{ghinho}{Từ khóa trong đề $\to$ việc cần làm}
+\begin{center}
+\begin{tabular}{ll}
+	\textbf{Cụm từ trong đề} & \textbf{Việc cần làm} \\
+	\midrule
+	``lấy \SI{10}{\milli\liter} từ bình \SI{100}{\milli\liter}'' & nhân $10$ để về dung dịch trong bình \\
+	``pha loãng \SI{25}{\milli\liter} thành \SI{500}{\milli\liter}'' & nhân $20$ để về mẫu gốc \\
+	``chuẩn độ 3 lần, trung bình'' & lấy trung bình thể tích trước khi tính \\
+	``vừa đủ'', ``màu hồng bền'' & điểm tương đương: $n$ theo đúng tỉ lệ \\
+	``dư'', ``chuẩn độ lượng dư'' & chuẩn độ ngược: đã cho $-$ dư $=$ phản ứng \\
+	chất trung gian (\ce{Cl2} $\to$ \ce{I2} $\to$ \ce{S2O3^2-}) & nhân các tỉ lệ nối tiếp, không nhảy bước \\
+\end{tabular}
+\end{center}
+\end{ghinho}
+
+\textbf{Lỗi hay gặp:} dùng tỉ lệ sai (\ce{Fe^2+} : \ce{MnO4-} là $5:1$, còn \ce{H2O2} : \ce{MnO4-} là $5:2$), quên hệ số pha loãng, đổi \si{\milli\liter} sai bậc $10^3$, nhầm điểm dừng với điểm tương đương.
+
+\begin{vidu}
+Hòa tan \SI{2.50}{\gram} muối Mohr \ce{(NH4)2Fe(SO4)2.6H2O} ($M = 392$) vào nước thành \SI{100.0}{\milli\liter}. Lấy \SI{10.0}{\milli\liter}, thêm \ce{H2SO4} loãng dư, chuẩn độ bằng \ce{KMnO4} \SI{0.020}{\mole\per\liter}, tiêu tốn \SI{5.25}{\milli\liter}. Tính phần trăm Fe(II) còn lại (chưa bị oxi hóa) trong mẫu. (Làm tròn đến hàng phần mười.)
+%\source{Gold T4 (ý b).}
+%\dapso{\SI{82.3}{\pc}.}
+
+\baigiai{
+\textbf{Có:} $m = \SI{2.50}{\gram}$ muối ($M=392$); \SI{10.0}{\milli\liter} trong \SI{100.0}{\milli\liter}; $C_{\ce{KMnO4}} = \SI{0.020}{\mole\per\liter}$; $V = \SI{5.25}{\milli\liter}$.
+
+\textbf{Cần:} $a\,\% = \dfrac{n_{\ce{Fe^2+}}\ \text{thực}}{n_{\ce{Fe^2+}}\ \text{lí thuyết}} \cdot 100$.
+\begin{enumerate}[nosep]
+	\item Cần: \ce{Fe^2+} còn lại trong cả \SI{100}{\milli\liter}, so với lượng ban đầu.
+	\item Chuẩn: $n_{\ce{MnO4-}} = 0,020 \cdot 5,25 = \SI{0.105}{\milli\mole}$.
+	\item Tỉ lệ: $\ce{MnO4- + 5Fe^2+ + 8H+ -> Mn^2+ + 5Fe^3+ + 4H2O}$, \ce{Fe^2+} : \ce{MnO4-} $= 5:1$.
+	\item Về gốc: lấy \SI{10.0}{\milli\liter} từ \SI{100.0}{\milli\liter}, nhân $10$.
+\end{enumerate}
+
+\textbf{Tìm:}
+\begin{align*}
+	n_{\ce{Fe^2+}} (10\ \si{\milli\liter}) &= 5 \cdot 0,105 = \SI{0.525}{\milli\mole} \\
+	n_{\ce{Fe^2+}} (100\ \si{\milli\liter}) &= 10 \cdot 0,525 = \SI{5.25}{\milli\mole} \\
+	n_{\text{lí thuyết}} &= \dfrac{2500\ \si{\milli\gram}}{392\ \si{\gram\per\mole}} = \SI{6.378}{\milli\mole}
+\end{align*}
+\[ a = \dfrac{5,25}{6,378} \cdot 100\,\% = \SI{82.3}{\pc} \]
+\textbf{Kiểm:} nhỏ hơn $100\,\%$.
+}
+\end{vidu}
+
+\begin{vidu}
+Để xác định nồng độ acetic acid trong mẫu giấm ăn, một nhóm học sinh lấy \SI{25.00}{\milli\liter} giấm cho vào bình định mức, thêm nước cất đến \SI{500}{\milli\liter} được dung dịch $X$. Chuẩn độ \SI{25.00}{\milli\liter} $X$ bằng \ce{NaOH} \SI{0.10}{\mole\per\liter}; thể tích \ce{NaOH} tiêu tốn trung bình qua 3 lần là \SI{19.80}{\milli\liter}. Khối lượng riêng của giấm là \SI{1.050}{\gram\per\milli\liter}. Tính nồng độ phần trăm khối lượng \ce{CH3COOH} trong giấm. (Làm tròn đến hàng phần trăm.)
+%\source{Đề thi thử, stt 4; đã đổi thành hỏi giá trị.}
+%\dapso{\SI{9.05}{\pc}.}
+
+\baigiai{
+\textbf{Có:} \SI{25.00}{\milli\liter} giấm $\to$ \SI{500}{\milli\liter} ($X$); chuẩn độ \SI{25.00}{\milli\liter} $X$; $V_{\ce{NaOH}} = \SI{19.80}{\milli\liter}$, $C = \SI{0.10}{\mole\per\liter}$; $D_{\text{giấm}} = \SI{1.050}{\gram\per\milli\liter}$.
+
+\textbf{Cần:} $C\%_{\ce{CH3COOH}}$ trong giấm gốc. (1) \ce{CH3COOH} trong \SI{25.00}{\milli\liter} giấm gốc, chia cho khối lượng giấm. (2) $n_{\ce{NaOH}} = 0,10 \cdot 19,80 = \SI{1.98}{\milli\mole}$. (3) Tỉ lệ $1:1$. (4) Về gốc: lấy \SI{25.00}{\milli\liter} từ \SI{500}{\milli\liter}, nhân $20$.
+
+\textbf{Tìm:}
+\begin{align*}
+	n_{\ce{CH3COOH}} (500\ \si{\milli\liter}) &= 20 \cdot 1,98 = \SI{39.6}{\milli\mole} \;\Rightarrow\; m = 39,6 \cdot 60 = \SI{2376}{\milli\gram} = \SI{2.376}{\gram} \\
+	m_{\text{giấm}} &= 25,00 \cdot 1,050 = \SI{26.25}{\gram}
+\end{align*}
+\[ C\% = \dfrac{2.376}{26.25} \cdot 100\,\% = \SI{9.05}{\pc} \]
+\textbf{Kiểm:} giấm ăn thường khoảng \SI{4}{\pc} đến \SI{9}{\pc}; hợp lí.
+}
+\end{vidu}
+
+\begin{vidu}
+Một viên vitamin C có nhãn \SI{500}{\milli\gram} ascorbic acid (\ce{C6H8O6}, $M = 176$). Hòa tan một viên vào nước thành \SI{250.0}{\milli\liter}. Lấy \SI{25.00}{\milli\liter} chuẩn độ bằng iodine \SI{0.0200}{\mole\per\liter} ($\ce{C6H8O6 + I2 -> C6H6O6 + 2HI}$), chỉ thị hồ tinh bột; thể tích iodine trung bình \SI{13.60}{\milli\liter}. Tính khối lượng ascorbic acid thực tế trong viên và phần trăm so với nhãn. (Làm tròn đến hàng phần mười.)
+%\source{Soạn theo phương pháp chuẩn độ iodine.}
+%\dapso{\SI{478.7}{\milli\gram}; \SI{95.7}{\pc}.}
+
+\baigiai{
+\textbf{Có:} nhãn \SI{500}{\milli\gram}; \SI{25.00}{\milli\liter} trong \SI{250.0}{\milli\liter}; $C_{\ce{I2}} = \SI{0.0200}{\mole\per\liter}$; $V = \SI{13.60}{\milli\liter}$.
+
+\textbf{Cần:} $m_{\text{ascorbic}}$ trong cả viên. (1) Cả viên (\SI{250.0}{\milli\liter}). (2) $n_{\ce{I2}} = 0,0200 \cdot 13,60 = \SI{0.272}{\milli\mole}$. (3) Tỉ lệ $1:1$. (4) Về gốc: nhân $10$.
+
+\textbf{Tìm:}
+\[ m = 0,272 \cdot 10 \cdot 176 = \SI{478.7}{\milli\gram} \qquad \dfrac{478,7}{500} \cdot 100\,\% = \SI{95.7}{\pc} \]
+\textbf{Kiểm:} không vượt nhãn; viên mất ít vitamin C do bảo quản là hợp lí.
+}
+\end{vidu}
+
+\begin{vidu}
+Một viên thuốc kháng acid nặng \SI{0.800}{\gram}, thành phần chính là \ce{CaCO3}. Cho viên vào \SI{50.0}{\milli\liter} dung dịch HCl \SI{0.200}{\mole\per\liter}, đun nhẹ cho phản ứng xong; lượng HCl dư chuẩn độ bằng NaOH \SI{0.100}{\mole\per\liter}, hết \SI{21.5}{\milli\liter}. Tính phần trăm khối lượng \ce{CaCO3} trong viên (giả sử các chất khác không phản ứng; làm tròn đến hàng phần trăm).
+%\source{Soạn theo chuẩn độ ngược.}
+%\dapso{\SI{49.06}{\pc}.}
+
+\baigiai{
+\textbf{Có:} $m = \SI{0.800}{\gram}$; $\ce{HCl}$: \SI{50.0}{\milli\liter}, \SI{0.200}{\mole\per\liter}; NaOH: \SI{21.5}{\milli\liter}, \SI{0.100}{\mole\per\liter}.
+
+\textbf{Cần:} $\%m_{\ce{CaCO3}}$. (1) \ce{CaCO3} trong viên. (2) Chuẩn: $n_{\ce{NaOH}} = 0,100 \cdot 21,5 = \SI{2.15}{\milli\mole}$ chính là HCl \emph{dư}. (3) $\ce{HCl} : \ce{NaOH} = 1:1$; $\ce{CaCO3} : \ce{HCl} = 1:2$. (4) Không cần nhân về gốc. \textbf{(5)} HCl được cho dư, nên lấy ``đã cho $-$ dư''.
+
+\textbf{Tìm:}
+\begin{align*}
+	n_{\ce{HCl}} \text{ đã cho} &= 0,200 \cdot 50,0 = \SI{10.0}{\milli\mole} \\
+	n_{\ce{HCl}} \text{ phản ứng} &= 10,0 - 2,15 = \SI{7.85}{\milli\mole} \\
+	n_{\ce{CaCO3}} &= \dfrac{7,85}{2} = \SI{3.925}{\milli\mole} \;\Rightarrow\; m = 3,925 \cdot 100 = \SI{392.5}{\milli\gram}
+\end{align*}
+\[ \%m_{\ce{CaCO3}} = \dfrac{392.5}{800} \cdot 100\,\% = \SI{49.06}{\pc} \]
+\textbf{Kiểm:} nhỏ hơn $100\,\%$; HCl vẫn còn dư sau khi cho viên vào (cần thiết để chuẩn độ ngược).
+}
+\end{vidu}
+
+\begin{vidu}
+Dung dịch \ce{KMnO4} (khoảng \SI{0.02}{\mole\per\liter}) được chuẩn hóa bằng sodium oxalate: hòa tan \SI{0.1340}{\gram} \ce{Na2C2O4} ($M = 134.0$), chuẩn độ ($\ce{2MnO4- + 5C2O4^2- + 16H+ -> 2Mn^2+ + 10CO2 + 8H2O}$) hết \SI{19.80}{\milli\liter}. Sau đó lấy \SI{10.0}{\milli\liter} nước oxy già y tế pha loãng thành \SI{100.0}{\milli\liter}; lấy \SI{10.0}{\milli\liter} dung dịch pha loãng, thêm \ce{H2SO4}, chuẩn độ bằng \ce{KMnO4} vừa chuẩn hóa, hết \SI{16.80}{\milli\liter} ($\ce{2MnO4- + 5H2O2 + 6H+ -> 2Mn^2+ + 5O2 + 8H2O}$). Tính nồng độ \ce{H2O2} (g/\SI{100}{\milli\liter}) trong nước oxy già. (Làm tròn đến hàng phần trăm.)
+%\source{Soạn theo chuẩn hóa KMnO4 bằng sodium oxalate.}
+%\dapso{\SI{2.88}{\gram} trong \SI{100}{\milli\liter}.}
+
+\baigiai{
+\textbf{Cần:} \ce{H2O2} trong nước oxy già gốc. Vì nồng độ \ce{KMnO4} chưa biết nên phải \textbf{chuẩn hóa trước} (giai đoạn 1), rồi mới dùng nó để đo (giai đoạn 2). Hai giai đoạn đều có tỉ lệ $2:5$ nhưng \emph{khác chất}: đừng nhầm.
+
+\textbf{Tìm:}
+
+\emph{Giai đoạn 1 (chuẩn hóa).}
+\[ n_{\ce{Na2C2O4}} = \dfrac{134,0 \cdot 10^{-3}\cdot 1000}{134,0} = \SI{1.000}{\milli\mole} \;\Rightarrow\; n_{\ce{MnO4-}} = \dfrac{2}{5} \cdot 1,000 = \SI{0.400}{\milli\mole} \]
+\[ C_{\ce{KMnO4}} = \dfrac{0,400}{19,80} = \SI{0.02020}{\mole\per\liter} \]
+\emph{Giai đoạn 2 (đo mẫu).}
+\begin{align*}
+	n_{\ce{MnO4-}} &= 0,02020 \cdot 16,80 = \SI{0.3394}{\milli\mole} \\
+	n_{\ce{H2O2}} (10\ \si{\milli\liter}\ \text{pha loãng}) &= \dfrac{5}{2} \cdot 0,3394 = \SI{0.8485}{\milli\mole} \\
+	n_{\ce{H2O2}} (10\ \si{\milli\liter}\ \text{gốc}) &= 10 \cdot 0,8485 = \SI{8.485}{\milli\mole}
+\end{align*}
+\[ m_{\ce{H2O2}} = 8,485 \cdot 34,0 = \SI{288.5}{\milli\gram} \text{ trong } \SI{10.0}{\milli\liter} \;\Rightarrow\; \SI{2.88}{\gram}/\SI{100}{\milli\liter} \]
+\textbf{Kiểm:} nước oxy già y tế thường khoảng $3\,\%$; hợp lí.
+}
+\end{vidu}
+
+\begin{vidu}
+NaOH rắn để lâu trong không khí hấp thụ \ce{CO2} nên lẫn \ce{Na2CO3}. Hòa tan \SI{1.000}{\gram} mẫu (chỉ gồm NaOH và \ce{Na2CO3}) thành \SI{100.0}{\milli\liter}. Lấy \SI{10.00}{\milli\liter}, thêm phenolphthalein, chuẩn độ bằng HCl \SI{0.1000}{\mole\per\liter} đến khi mất màu hồng (xảy ra $\ce{NaOH + HCl -> NaCl + H2O}$ và $\ce{Na2CO3 + HCl -> NaHCO3 + NaCl}$), hết \SI{22.36}{\milli\liter}. Thêm methyl orange vào dung dịch đó, chuẩn độ tiếp ($\ce{NaHCO3 + HCl -> NaCl + CO2 + H2O}$) đến khi chuyển màu, hết thêm \SI{1.60}{\milli\liter}. Tính phần trăm khối lượng NaOH trong mẫu. (Làm tròn đến hàng phần trăm.)
+%\source{Soạn; chuẩn độ hai điểm tương đương, ngoài chương trình nhưng có thể thi.}
+%\dapso{\SI{83.04}{\pc}.}
+
+\baigiai{
+\textbf{Cần:} NaOH trong $1{,}000$ g. Hai giai đoạn: $V_1 = \SI{22.36}{\milli\liter}$ (phenolphthalein) dùng cho cả NaOH và nửa đầu của \ce{Na2CO3}; $V_2 = \SI{1.60}{\milli\liter}$ (methyl orange) chỉ dùng cho \ce{NaHCO3} sinh ra từ \ce{Na2CO3}. Về gốc: nhân $10$.
+
+\textbf{Tìm:}
+\begin{align*}
+	n_{\ce{Na2CO3}} (10\ \si{\milli\liter}) &= 0,1000 \cdot 1,60 = \SI{0.160}{\milli\mole} \\
+	n_{\ce{NaOH}} + n_{\ce{Na2CO3}} &= 0,1000 \cdot 22,36 = \SI{2.236}{\milli\mole} \;\Rightarrow\; n_{\ce{NaOH}} = 2,236 - 0,160 = \SI{2.076}{\milli\mole}
+\end{align*}
+Nhân $10$: $n_{\ce{NaOH}} = \SI{20.76}{\milli\mole}$, $n_{\ce{Na2CO3}} = \SI{1.60}{\milli\mole}$.
+\[ m_{\ce{NaOH}} = 20,76 \cdot 40 = \SI{830.4}{\milli\gram} \qquad \%m_{\ce{NaOH}} = \dfrac{830,4}{1000} \cdot 100\,\% = \SI{83.04}{\pc} \]
+\textbf{Kiểm:} $m_{\ce{Na2CO3}} = 1,60 \cdot 106 = \SI{169.6}{\milli\gram}$; $830,4 + 169,6 = \SI{1000}{\milli\gram}$ khớp khối lượng mẫu. Luôn có $V_1 > V_2$; nếu ngược lại thì đề sai.
+}
+\end{vidu}
+
+\begin{ghinho}{Tóm tắt buổi 4}
+\textbf{Bốn câu hỏi:} cần tìm gì ở đâu $\to$ chất chuẩn đã dùng $\to$ tỉ lệ phản ứng $\to$ hệ số nhân về mẫu gốc. \par
+\textbf{Chuẩn độ ngược:} thêm câu 5, lượng phản ứng $=$ đã cho $-$ dư. \par
+\textbf{Nhiều giai đoạn:} chuẩn hóa dung dịch chuẩn trước, tỉ lệ nối tiếp qua chất trung gian. \par
+\textbf{Hai điểm tương đương:} mỗi giai đoạn một phương trình, trừ để tách hai chất.
+\end{ghinho}
+
+\section{Luyện chuẩn độ}
+\begin{tuluyen}
+\textbf{(D1)} Chỉ số acid (AV) là số mg KOH trung hòa acid béo tự do trong \SI{1}{\gram} chất béo. Cân \SI{10.0}{\gram} một mẫu dầu ăn, hòa tan trong hỗn hợp ethanol--diethyl ether, chuẩn độ bằng KOH \SI{0.0500}{\mole\per\liter} đến khi chỉ thị đổi màu, hết \SI{2.40}{\milli\liter}. Tính AV của mẫu. (Làm tròn đến hàng phần trăm.)
+%\source{Soạn; liên hệ với bài chỉ số acid ở buổi 3.}
+\dapso{$0{,}67$ mg/g.}
+\end{tuluyen}
+\begin{tuluyen}
+\textbf{(D2)} Xác định oxygen hòa tan (DO) bằng phương pháp Winkler: lấy \SI{100.0}{\milli\liter} nước sông, cố định oxygen bằng \ce{MnSO4} trong môi trường kiềm, rồi acid hóa với KI; lượng iodine sinh ra thỏa mãn 1 mol \ce{O2} ứng với 2 mol \ce{I2}. Chuẩn độ iodine bằng \ce{Na2S2O3} \SI{0.0100}{\mole\per\liter} ($\ce{I2 + 2S2O3^2- -> 2I- + S4O6^2-}$), hết \SI{4.10}{\milli\liter}. Tính DO (mg \ce{O2}/L; làm tròn đến hàng phần trăm).
+%\source{Soạn theo phương pháp Winkler.}
+\dapso{\SI{3.28}{\milli\gram\per\liter}.}
+\end{tuluyen}
+\begin{tuluyen}
+\textbf{(D3)} Lấy \SI{10.0}{\milli\liter} nước Javel, pha loãng thành \SI{100.0}{\milli\liter}. Lấy \SI{10.0}{\milli\liter} dung dịch pha loãng, thêm KI và acid dư ($\ce{ClO- + 2I- + 2H+ -> Cl- + I2 + H2O}$). Chuẩn độ \ce{I2} sinh ra bằng \ce{Na2S2O3} \SI{0.100}{\mole\per\liter}, hết \SI{14.9}{\milli\liter}. Tính nồng độ \ce{NaClO} (g/\SI{100}{\milli\liter}) trong nước Javel. (Làm tròn đến hàng phần trăm.)
+%\source{Soạn theo chuẩn độ iodine--thiosulfate.}
+\dapso{\SI{5.55}{\gram}/\SI{100}{\milli\liter}.}
+\end{tuluyen}
+\begin{tuluyen}
+\textbf{(D4)} Dư lượng chlorine trong thực phẩm không vượt quá \SI{1}{\milli\gram\per\liter}. Chuẩn độ \SI{100}{\milli\liter} dung dịch mẫu A bằng \ce{Na2S2O3} \SI{0.01}{\mole\per\liter} theo $\ce{Cl2 + 2KI -> 2KCl + I2}$ và $\ce{I2 + 2Na2S2O3 -> 2NaI + Na2S4O6}$, thể tích \ce{Na2S2O3} trung bình sau 3 lần là \SI{2.8}{\milli\liter}. Tính dư lượng chlorine trong mẫu A (\si{\milli\gram\per\liter}; làm tròn đến hàng phần trăm).
+%\source{Stt 34.}
+\dapso{\SI{9.94}{\milli\gram\per\liter}.}
+\end{tuluyen}
+\begin{tuluyen}
+\textbf{(D5)} Lấy \SI{25.00}{\milli\liter} dung dịch A (chứa muối Fe(II)) thêm nước cất đủ \SI{100}{\milli\liter} được dung dịch X. Lấy \SI{10.00}{\milli\liter} X, thêm khoảng \SI{5}{\milli\liter} \ce{H2SO4} \SI{2}{\mole\per\liter}, chuẩn độ bằng \ce{KMnO4} \SI{0.02}{\mole\per\liter} ($\ce{MnO4- + 5Fe^2+ + 8H+ -> Mn^2+ + 5Fe^3+ + 4H2O}$). Thể tích \ce{KMnO4} của 3 lần chuẩn độ: \SI{20.50}{\milli\liter}; \SI{20.55}{\milli\liter}; \SI{20.55}{\milli\liter}. Tính hàm lượng \ce{Fe^2+} (\si{\gram\per\liter}) trong dung dịch A. (Làm tròn đến hàng phần mười.)
+%\source{Stt 35.}
+\dapso{\SI{46.0}{\gram\per\liter}.}
+\end{tuluyen}
+\begin{tuluyen}
+\textbf{(D6)} Chuẩn độ \SI{10.00}{\milli\liter} dung dịch \ce{FeSO4} chưa biết nồng độ bằng \ce{KMnO4} \SI{0.02}{\mole\per\liter} trong môi trường \ce{H2SO4} loãng; thể tích \ce{KMnO4} trung bình sau 3 lần là \SI{12.50}{\milli\liter}. Tính nồng độ mol/L của dung dịch \ce{FeSO4}.
+%\source{Stt 60.}
+\dapso{\SI{0.125}{\mole\per\liter}.}
+\end{tuluyen}
+\begin{tuluyen}
+\textbf{(D7)} Một học sinh kiểm tra nước oxy già y tế có bị phân hủy khi mở nắp. Lần 1 (mới mở nắp): lấy \SI{5.00}{\milli\liter} nước oxy già pha thành \SI{100.0}{\milli\liter}; lấy \SI{10.0}{\milli\liter}, thêm \ce{H2SO4}, chuẩn độ bằng \ce{KMnO4} \SI{0.0200}{\mole\per\liter}, hết \SI{8.85}{\milli\liter}. Lần 2 (sau 6 tháng, làm tương tự): hết \SI{7.30}{\milli\liter}. Tính (a) nồng độ \ce{H2O2} lúc đầu (g/\SI{100}{\milli\liter}); (b) phần trăm \ce{H2O2} đã bị phân hủy.
+%\source{Soạn; cùng dạng với gold T2 (bộ giữ kín).}
+\dapso{(a) \SI{3.01}{\gram}/\SI{100}{\milli\liter}; (b) \SI{17.5}{\pc}.}
+\end{tuluyen}
+\begin{tuluyen}
+\textbf{(D8)} Lấy \SI{25.0}{\milli\liter} nước cam vừa ép, chuẩn độ bằng iodine \SI{0.0050}{\mole\per\liter} ($\ce{C6H8O6 + I2 -> C6H6O6 + 2HI}$), hết \SI{11.8}{\milli\liter}. Để hở nắp \SI{24}{\hour}, lấy \SI{25.0}{\milli\liter} chuẩn độ tương tự, hết \SI{9.7}{\milli\liter}. Tính (a) hàm lượng vitamin C (mg/\SI{100}{\milli\liter}, $M=176$) lúc vừa ép; (b) phần trăm vitamin C bị mất sau \SI{24}{\hour}.
+%\source{Soạn theo chuẩn độ iodine.}
+\dapso{(a) \SI{41.5}{\milli\gram}/\SI{100}{\milli\liter}; (b) \SI{17.8}{\pc}.}
+\end{tuluyen}
+\begin{tuluyen}
+\textbf{(D9)} Viên aspirin nặng \SI{0.620}{\gram}, nhãn \SI{500}{\milli\gram} acetylsalicylic acid (\ce{C9H8O4}, $M = 180$). Nghiền viên, thêm \SI{25.00}{\milli\liter} NaOH \SI{0.500}{\mole\per\liter} (dư), đun nhẹ để thủy phân hoàn toàn (mỗi mol aspirin phản ứng với 2 mol NaOH). Lượng NaOH dư chuẩn độ bằng HCl \SI{0.500}{\mole\per\liter}, hết \SI{14.00}{\milli\liter}. Tính khối lượng aspirin trong viên và phần trăm khối lượng viên. (Giả sử tạp chất không phản ứng; làm tròn đến hàng phần mười.)
+%\source{Soạn theo chuẩn độ ngược, tỉ lệ 1:2.}
+\dapso{\SI{495.0}{\milli\gram}; \SI{79.8}{\pc}.}
+\end{tuluyen}
+\begin{tuluyen}
+\textbf{(D10)} Dùng \ce{H2SO4} \SI{98}{\pc} hấp thụ hoàn toàn \ce{SO3} để tạo oleum \ce{H2SO4.nSO3}. Lấy \SI{5.0}{\gram} oleum pha loãng thành \SI{1000}{\milli\liter} dung dịch $X$ (chỉ chứa \ce{H2SO4}). Chuẩn độ \SI{10.0}{\milli\liter} $X$ bằng NaOH \SI{0.1}{\mole\per\liter}, thể tích NaOH trung bình qua 3 lần là \SI{11.73}{\milli\liter}. Để sản xuất \SI{15}{\ton} oleum này cần bao nhiêu tấn dung dịch \ce{H2SO4} \SI{98}{\pc}? (Làm tròn đến hàng phần trăm.)
+%\source{Stt 26; ĐÃ TÍNH LẠI, đáp số 4,62 tấn (bản gốc 11,9 tấn không có cơ sở), cần xác nhận với đề gốc.}
+\dapso{\SI{4.62}{\ton}.}
+\end{tuluyen}

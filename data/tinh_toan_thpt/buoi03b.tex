@@ -1,0 +1,149 @@
+\section{Nhiều chất, nhiều giai đoạn}
+\subsection*{Hai kĩ thuật cho bài dài}
+Ở buổi 1 và 2, mỗi bài chỉ có một chuỗi thẳng từ neo đến đích. Bài dài hơn thường rơi vào một trong hai dạng:
+\begin{itemize}
+	\item \textbf{Các phần song song:} một nguyên liệu tạo ra nhiều sản phẩm cùng lúc (hoặc một hỗn hợp có nhiều thành phần), đề cho \emph{tỉ lệ phần trăm} của từng phần. Lúc này chọn một \textbf{tiêu chuẩn chung} (hướng B), ví dụ \SI{100}{\gram} sản phẩm hoặc \SI{100}{\gram} mẫu, tính lượng nguyên liệu cho tiêu chuẩn đó, rồi nhân tỉ lệ với đề.
+	\item \textbf{Hỗn hợp có ràng buộc:} đề cho vài điều kiện (tổng khối lượng, số mol bằng nhau, bảo toàn nguyên tố), cần tìm lượng từng chất. Lúc này \textbf{đặt ẩn theo số mol} (hướng A) và lập phương trình từ mỗi ràng buộc.
+\end{itemize}
+
+\begin{ghinho}{Chọn tiêu chuẩn cho các phần song song}
+Tiêu chuẩn phải là \emph{đại lượng chung của mọi phần}. Nếu đề cho tỉ lệ sản phẩm (\SI{49}{\pc}, \SI{21}{\pc}, \SI{30}{\pc}) thì lấy tổng sản phẩm \SI{100}{\gram}; nếu đề cho thành phần mẫu (\SI{11}{\pc}, \SI{84}{\pc}, \SI{5}{\pc}) thì lấy \SI{100}{\gram} mẫu. Tiêu chuẩn như một đồng tiền chung: quy mọi phần về nó trước, rồi mới cộng lại.
+\end{ghinho}
+
+\begin{vidu}
+Methylamine được tổng hợp công nghiệp từ methanol và ammonia; phản ứng đồng thời tạo dimethylamine và trimethylamine:
+\[ \ce{CH3OH + NH3 -> CH3NH2 + H2O} \]
+\[ \ce{2CH3OH + NH3 -> (CH3)2NH + 2H2O} \]
+\[ \ce{3CH3OH + NH3 -> (CH3)3N + 3H2O} \]
+Tỉ lệ khối lượng các amine trong sản phẩm: methylamine \SI{49}{\pc}, dimethylamine \SI{21}{\pc}, trimethylamine \SI{30}{\pc}. Methanol được chuyển hóa \SI{95}{\pc}. Tính khối lượng methylamine (tấn) thu được từ \SI{50}{\ton} methanol. (Làm tròn đến hàng phần mười.)
+%\source{Đề thi thử, câu 3.}
+%\dapso{\SI{18.0}{\ton}.}
+
+\baigiai{
+\textbf{Có:} $m_{\ce{CH3OH}} = \SI{50}{\ton}$; \SI{95}{\pc} chuyển hóa; tỉ lệ sản phẩm \SI{49}{\pc} : \SI{21}{\pc} : \SI{30}{\pc}.
+
+\textbf{Cần:} $m_{\ce{CH3NH2}}$. Ba phản ứng song song $\Rightarrow$ chọn tiêu chuẩn: \SI{100}{\gram} sản phẩm; tính methanol cần để tạo \SI{100}{\gram} sản phẩm đó.
+
+\textbf{Tìm:} Với \SI{100}{\gram} sản phẩm có \SI{49}{\gram} \ce{CH3NH2}, \SI{21}{\gram} \ce{(CH3)2NH}, \SI{30}{\gram} \ce{(CH3)3N}. Methanol cần (tam suất theo từng phương trình):
+\begin{center}
+\begin{tabular}{lccc}
+	Sản phẩm & Methanol (khối lượng tiêu chuẩn) & Sản phẩm & Methanol cần \\
+	\midrule
+	\ce{CH3NH2} & \SI{32}{\gram} & \SI{31}{\gram} & $\dfrac{49 \cdot 32}{31} = \SI{50.58}{\gram}$ \\[6pt]
+	\ce{(CH3)2NH} & \SI{64}{\gram} & \SI{45}{\gram} & $\dfrac{21 \cdot 64}{45} = \SI{29.87}{\gram}$ \\[6pt]
+	\ce{(CH3)3N} & \SI{96}{\gram} & \SI{59}{\gram} & $\dfrac{30 \cdot 96}{59} = \SI{48.81}{\gram}$ \\
+\end{tabular}
+\end{center}
+Tổng methanol phản ứng: $50,58 + 29,87 + 48,81 = \SI{129.26}{\gram}$; do chuyển hóa \SI{95}{\pc} nên methanol cần dùng là $\dfrac{129,26}{0,95} = \SI{136.06}{\gram}$ cho mỗi \SI{100}{\gram} sản phẩm.
+
+Tiêu chuẩn: \SI{136.06}{\gram} methanol $\to$ \SI{100}{\gram} sản phẩm. Với \SI{50}{\ton} methanol:
+\[ m_{\text{sản phẩm}} = \dfrac{50 \cdot 100}{136.06} = \SI{36.75}{\ton} \quad\Rightarrow\quad m_{\ce{CH3NH2}} = 0,49 \cdot 36,75 = \SI{18.0}{\ton} \]
+}
+\end{vidu}
+
+\begin{vidu}
+Một mẫu phân NPK có độ dinh dưỡng $16$--$16$--$8$. Để cung cấp cho thửa ruộng \SI{32}{\kilo\gram} N, \SI{16}{\kilo\gram} \ce{P2O5} và \SI{16}{\kilo\gram} \ce{K2O}, người ta trộn phân NPK này với phân urea (độ dinh dưỡng \SI{46}{\pc}) và phân kali chloride (độ dinh dưỡng \SI{60}{\pc}). Tính khối lượng mỗi loại phân cần dùng.
+%\source{Đề thi thử, stt 50.}
+%\dapso{\SI{100}{\kilo\gram} NPK; \SI{34.78}{\kilo\gram} urea; \SI{13.33}{\kilo\gram} KCl.}
+
+\baigiai{
+\textbf{Có:} yêu cầu \SI{32}{\kilo\gram} N, \SI{16}{\kilo\gram} \ce{P2O5}, \SI{16}{\kilo\gram} \ce{K2O}; NPK $16$--$16$--$8$; urea \SI{46}{\pc} N; KCl \SI{60}{\pc} \ce{K2O}.
+
+\textbf{Cần:} $m_{\text{NPK}}$, $m_{\text{urea}}$, $m_{\text{KCl}}$. Mỗi nguyên tố dinh dưỡng là một ``đồng tiền'' riêng. Phân urea chỉ bổ sung N, KCl chỉ bổ sung \ce{K2O}, nên lượng NPK được quyết định bởi nguyên tố mà \emph{chỉ NPK cung cấp}: \ce{P2O5}.
+
+\textbf{Tìm:}
+\begin{align*}
+	m_{\text{NPK}} &= 16 \cdot \dfrac{100}{16} = \SI{100}{\kilo\gram} \quad (\text{chứa } \SI{16}{\kilo\gram}\ \text{N},\ \SI{8}{\kilo\gram}\ \ce{K2O}) \\
+	m_{\text{urea}} &= (32 - 16) \cdot \dfrac{100}{46} = \SI{34.78}{\kilo\gram} \\
+	m_{\text{KCl}} &= (16 - 8) \cdot \dfrac{100}{60} = \SI{13.33}{\kilo\gram}
+\end{align*}
+}
+\end{vidu}
+
+\subsection*{Hỗn hợp có ràng buộc: đặt ẩn theo mol}
+Khi hỗn hợp chỉ cho lượng tổng và vài điều kiện, \emph{không} tính được trực tiếp từng thành phần. Cách chung: (1) đặt ẩn là số mol từng chất; (2) mỗi ràng buộc của đề thành một phương trình; (3) giải; (4) đổi về đại lượng đề hỏi. Công cụ SOLVE ở buổi 1 giải được phương trình một ẩn rất nhanh.
+
+\begin{vidu}
+Một mẫu chất béo $X$ gồm các triglyceride và một lượng nhỏ acid béo tự do, có chỉ số acid bằng $7$ (số mg \ce{KOH} trung hòa acid tự do trong \SI{1}{\gram} chất béo). Xà phòng hóa hoàn toàn \SI{100}{\gram} $X$ bằng dung dịch \ce{NaOH} vừa đủ, thu được \SI{9.2}{\gram} glycerol và $m$ gam hỗn hợp muối sodium của acid béo. Tính $m$. (Làm tròn đến hàng phần nghìn.)
+%\source{Đề thi thử, stt 98.}
+%\dapso{\SI{103.075}{\gram}.}
+
+\baigiai{
+\textbf{Có:} $m_X = \SI{100}{\gram}$; AV $= 7$; $m_{\text{glycerol}} = \SI{9.2}{\gram}$ ($M = 92$).
+
+\textbf{Cần:} $m_{\text{muối}}$. \ce{NaOH} phản ứng với \emph{hai nguồn}: acid tự do (tạo \ce{H2O}) và triglyceride (tạo glycerol). Bảo toàn khối lượng: $m_X + m_{\ce{NaOH}} = m_{\text{muối}} + m_{\text{glycerol}} + m_{\ce{H2O}}$.
+
+\textbf{Tìm:}
+\begin{align*}
+	n_{\text{acid}} &= n_{\ce{KOH}} = \dfrac{7 \cdot 100 \cdot 10^{-3}}{56} = \SI{0.0125}{\mole} \\
+	n_{\text{glycerol}} &= \dfrac{\num{9.2}}{92} = \SI{0.1}{\mole} \;\Rightarrow\; n_{\ce{NaOH}} = 0,0125 + 3 \cdot 0,1 = \SI{0.3125}{\mole} \\
+	m_{\ce{H2O}} &= 0,0125 \cdot 18 = \SI{0.225}{\gram}
+\end{align*}
+\[ m = 100 + 0,3125 \cdot 40 - 9,2 - 0,225 = \SI{103.075}{\gram} \]
+}
+\end{vidu}
+
+\begin{vidu}
+Gang chứa \SI{4.60}{\pc} C (còn lại Fe). Thổi \SI{2.88}{\ton} \ce{O2} vào \SI{45.0}{\ton} gang để oxi hóa C thành CO và \ce{CO2} với số mol bằng nhau. Tính phần trăm khối lượng C còn lại trong thép. (Làm tròn đến hàng phần trăm.)
+%\source{Gold S6.}
+%\dapso{\SI{1.45}{\pc}.}
+
+\baigiai{
+\textbf{Có:} $m_{\text{gang}} = \SI{45.0}{\ton}$; \SI{4.60}{\pc} C; $m_{\ce{O2}} = \SI{2.88}{\ton}$; $n_{\ce{CO}} = n_{\ce{CO2}}$.
+
+\textbf{Cần:} $w = \dfrac{m_{\ce{C}, \text{còn}}}{m_{\text{thép}}} \cdot 100\,\%$. Lưu ý mẫu số là khối lượng \emph{thép} (đã mất C), không phải gang. Cần ẩn: số mol CO.
+
+\textbf{Tìm:} (đơn vị: \si{\mega\mole} khi dùng tấn)
+\begin{align*}
+	m_{\ce{C}} &= 45 \cdot 0,046 = \SI{2.07}{\ton}, \quad m_{\ce{Fe}} = \SI{42.93}{\ton} \\
+	n_{\ce{O}} &= 2 \cdot \dfrac{2,88}{32} = \SI{0.18}{\mega\mole}
+\end{align*}
+Đặt $x = n_{\ce{CO}} = n_{\ce{CO2}}$. Bảo toàn O: $x + 2x = 0,18 \Rightarrow x = \SI{0.06}{\mega\mole}$. C bị đốt: $n_{\ce{C}} = x + x = \SI{0.12}{\mega\mole}$, tức \SI{1.44}{\ton}.
+\[ m_{\ce{C}, \text{còn}} = 2,07 - 1,44 = \SI{0.63}{\ton}, \quad m_{\text{thép}} = 42,93 + 0,63 = \SI{43.56}{\ton} \]
+\[ w = \dfrac{0,63}{43,56} \cdot 100\,\% = \SI{1.45}{\pc} \]
+}
+\end{vidu}
+
+\begin{ghinho}{Tóm tắt buổi 3}
+\textbf{Phần song song, đề cho tỉ lệ} $\Rightarrow$ chọn tiêu chuẩn chung (\SI{100}{\gram} sản phẩm, \SI{100}{\gram} mẫu), tính từng phần, cộng lại, rồi nhân tỉ lệ với đề. \par
+\textbf{Mỗi ``đồng tiền'' một sổ riêng:} bài trộn phân bón theo dõi từng nguyên tố dinh dưỡng riêng. \par
+\textbf{Hỗn hợp có ràng buộc} $\Rightarrow$ đặt ẩn theo mol, mỗi ràng buộc một phương trình (bảo toàn nguyên tố, bảo toàn khối lượng, tỉ lệ cho trước). \par
+\textbf{Mẫu số của phần trăm:} xác định đúng lượng ``toàn bộ'' (thép chứ không phải gang; xà phòng chứ không phải muối).
+\end{ghinho}
+
+\section{Luyện bài nhiều tầng}
+\subsection*{Tiêu chuẩn chung và phần song song}
+\begin{tuluyen}
+\textbf{(N1)} Một loại chất béo chứa \SI{89}{\pc} tristearin về khối lượng, còn lại là tạp chất không phản ứng với dung dịch \ce{NaOH}. Xà phòng hóa hoàn toàn \SI{100}{\kilo\gram} chất béo trên bằng dung dịch \ce{NaOH} vừa đủ thu được $m$ kg xà phòng chứa \SI{72}{\pc} sodium stearate về khối lượng. Tính $m$.
+%\source{Stt 59.}
+\dapso{\SI{127.5}{\kilo\gram}.}
+\end{tuluyen}
+\begin{tuluyen}
+\textbf{(N2)} Một loại dầu olive chứa \SI{11}{\pc} tripalmitin, \SI{84}{\pc} triolein, \SI{5}{\pc} trilinolein (còn lại không đáng kể). Xà phòng hóa \SI{100}{\gram} dầu bằng dung dịch chứa $m_1$ gam \ce{NaOH} vừa đủ; tách toàn bộ muối, trộn phụ gia thu được $m_2$ gam xà phòng (chứa \SI{96}{\pc} muối). Tính $m_1 + m_2$. (Làm tròn đến hàng đơn vị; $M$ của tripalmitin, triolein, trilinolein lần lượt là 806, 884, 878.)
+%\source{Stt 41.}
+\dapso{$121$.}
+\end{tuluyen}
+
+\subsection*{Hỗn hợp có ràng buộc}
+\begin{tuluyen}
+\textbf{(N3)} Chỉ số acid (AV) là số mg \ce{KOH} cần để trung hòa các acid béo tự do trong \SI{1}{\gram} chất béo. Một mẫu chất béo có AV $= 7$, gồm tristearin và stearic acid tự do. Để xà phòng hóa hoàn toàn \SI{1}{\kilo\gram} mẫu này cần vừa đủ dung dịch chứa $m$ gam \ce{NaOH}, thu được dung dịch chỉ chứa muối stearate. Tính $m$. (Làm tròn đến hàng phần mười.)
+%\source{Stt 16, đã sửa lời giải.}
+\dapso{\SI{135.0}{\gram}.}
+\end{tuluyen}
+\begin{tuluyen}
+\textbf{(N4)} Một muối sulfate ngậm nước $X$ của kim loại $M$ có thành phần khối lượng: $M$ \SI{23.26}{\pc}; O \SI{55.81}{\pc}; S \SI{18.60}{\pc}; H \SI{2.33}{\pc}. Nung $X$ đến \SI{160}{\celsius} thu được tinh thể muối ngậm nước $Y$ (nước chiếm \SI{6.21}{\pc} khối lượng $Y$). Tính phần trăm khối lượng oxygen trong $Y$. (Làm tròn đến hàng phần trăm.)
+%\source{Stt 2, đã sửa lời giải.}
+\dapso{\SI{49.66}{\pc}.}
+\end{tuluyen}
+\begin{tuluyen}
+\textbf{(N5)} Nước thải chứa ion \ce{NH4+} nồng độ \SI{192}{\milli\gram\per\liter} được xử lí hai giai đoạn: (1) $\ce{NH4+ + 1,5O2 + 2HCO3- -> NO2- + 2CO2 + 3H2O}$; (2) (yếm khí) $\ce{NH4+ + NO2- -> N2 + 2H2O}$. Cần giảm nồng độ \ce{NH4+} xuống không quá \SI{5}{\milli\gram\per\liter}. Tính khối lượng \ce{NaHCO3} (\si{\kilo\gram}) tối thiểu để xử lí \SI{600}{\cubic\metre} nước thải, giả sử các phản ứng xảy ra hoàn toàn. (Làm tròn đến hàng đơn vị.)
+%\source{Stt 20; ĐÃ CÂN BẰNG LẠI phương trình (1) (2 \ce{HCO3-}), đáp số 524 thay cho 262, cần xác nhận với đề gốc.}
+\dapso{\SI{524}{\kilo\gram}.}
+\end{tuluyen}
+
+\subsection*{Nâng cao}
+\begin{tuluyen}
+\textbf{(N6)} Muối Mohr \ce{FeSO4.(NH4)2SO4.6H2O} ($M = 392$) được tạo từ hỗn hợp cùng số mol \ce{FeSO4.7H2O} và \ce{(NH4)2SO4} khan. Độ tan của muối Mohr (tính theo muối khan $M = 284$) là \SI{26.9}{\gram} trong \SI{100}{\gram} nước ở \SI{20}{\celsius} và \SI{73.0}{\gram} trong \SI{100}{\gram} nước ở \SI{80}{\celsius}. Tính khối lượng \ce{FeSO4.7H2O} cần dùng để tạo dung dịch muối Mohr bão hòa ở \SI{80}{\celsius}, sao cho khi làm nguội xuống \SI{20}{\celsius} thu được \SI{60}{\gram} tinh thể muối Mohr và dung dịch bão hòa (coi nước không bay hơi). (Làm tròn đến hàng phần mười.)
+%\source{Stt 14; ĐÃ LÀM RÕ độ tan tính theo muối khan, đáp số 60,5 g (bản gốc 82,5 g không tái lập được), cần xác nhận với đề gốc.}
+\dapso{\SI{60.5}{\gram}.}
+\end{tuluyen}

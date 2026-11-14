@@ -38,9 +38,8 @@ Bội số này học sinh đã được làm quen, ví dụ, trong đơn vị �
 \begin{vidu}
 Một mẫu không khí \SI{50}{\liter} chứa \SI{0.012}{\milli\gram} \ce{SO2}. Tính nồng độ khối lượng theo \si{\milli\gram\per\cubic\metre}.
 %\dapso{\SI{0.24}{\milli\gram\per\cubic\metre}.}
-\end{vidu}
-\begin{loigiai}
-	\noindent \textsc{Lời giải:}
+
+\baigiai{
 	
 	\begin{center}
 	\begin{tabular}{lcccl}
@@ -51,35 +50,37 @@ Một mẫu không khí \SI{50}{\liter} chứa \SI{0.012}{\milli\gram} \ce{SO2}.
 	\[ x = \dfrac{1000 \cdot \num{0.012}}{50} = \SI{0.24}{\mg} \]
 	Vậy, nồng độ \ce{SO2} là \SI{0.24}{\mg\per\cbm}
 	
-	\noindent \textsc{Lưu ý}: ở đây đã đổi đơn vị thể tích không khí từ \SI{1}{\cbm} để có sự ``tương đương'' về đơn vị với thể tích đề cho ban đầu là \SI{50}{\L} và hai đơn vị sẽ \emph{triệt tiêu} khi tính theo quy tắc tam suất để xác định giá trị của $x$.
-\end{loigiai}
+	\noindent \textsc{Lưu ý:} ở đây đã đổi đơn vị thể tích không khí từ \SI{1}{\cbm} để có sự ``tương đương'' về đơn vị với thể tích đề cho ban đầu là \SI{50}{\L} và hai đơn vị sẽ \emph{triệt tiêu} khi tính theo quy tắc tam suất để xác định giá trị của $x$.
+}
 
+\end{vidu}
 \subsection*{Đổi đơn vị}
 Cách đổi đơn vị chính xác nhất là dùng \textbf{thừa số chuyển đổi}: nhân số liệu với một phân số có giá trị bằng 1 sao cho đơn vị cần khử xuất hiện ở cả tử và mẫu.
 \begin{align*}
 	& \textrm{tấn sang kg:} & \SI{1.8}{\ton} &= \SI{1.8}{\ton}\cdot\dfrac{\SI{1000}{\kilo\gram}}{\SI{1}{\ton}}=\SI{1800}{\kilo\gram} \\
-	& \textrm{\si{\klrl} sang \si{\kg\per\L}:} & \SI{0.79}{\klrl} &= \num{0.79} \cdot \dfrac{\si{\gram}}{\si{\mL}}\cdot \dfrac{\SI{1}{\kg}}{\SI{1000}{\g}} \cdot \dfrac{\SI{1000}{\mL}}{\SI{1}{\L}} = \SI{0.79}{\kg\per\L}
+	& \textrm{\si{\dml} sang \si{\kg\per\L}:} & \SI{0.79}{\dml} &= \num{0.79} \cdot \dfrac{\si{\gram}}{\si{\mL}}\cdot \dfrac{\SI{1}{\kg}}{\SI{1000}{\g}} \cdot \dfrac{\SI{1000}{\mL}}{\SI{1}{\L}} = \SI{0.79}{\kg\per\L}
 \end{align*}
 Trong bài nhiều bước, nên đổi đơn vị trước rồi mới thay số.
 
 \begin{vidu}
-	Xăng E10 chứa \(10\%\) ethanol theo thể tích, phần còn lại là xăng khoán có \(D=\SI{0.70}{\gram\per\milli\liter}\). Ethanol có \(D=\SI{0.789}{\gram\per\milli\liter}\). Trong \SI{3.0}{\liter} E10 chứa khối lượng (theo \si{\kg}) ethanol và xăng khoáng là bao nhiêu?
+	Xăng E10 chứa \SI{10}{\pc} ethanol theo thể tích, phần còn lại là xăng khoán có \(D=\SI{0.70}{\gram\per\milli\liter}\). Ethanol có \(D=\SI{0.789}{\gram\per\milli\liter}\). Trong \SI{3.0}{\liter} E10 chứa khối lượng (theo \si{\kg}) ethanol và xăng khoáng là bao nhiêu?
 %\source{Rút gọn từ bài nhiên liệu E10, đề chuyên Hóa Lâm Đồng 2026.}
 %\dapso{\SI{236.7}{\gram} ethanol; \SI{1.89}{\kilo\gram} xăng.}
-\end{vidu}
-\begin{loigiai}
-	Đổi: $\SI{0.70}{klrl} = \SI{0.70}{\kg\per\L}$ và $\SI{0.79}{klrl} = \SI{0.79}{\kg\per\L}$
+
+\baigiai{
+	Đổi: $\SI{0.70}{\dml} = \SI{0.70}{\kg\per\L}$ và $\SI{0.79}{dml} = \SI{0.79}{\kg\per\L}$
 	Khối lượng ethanol có trong \SI{3.0}{\L} xăng E10 là
 	\[ \SI{3.0}{\L} \cdot \dfrac{10}{100} \cdot \SI{0.79}{\kg\per\L} = \SI{0.267}{\g} \]
 	Khối lượng xăng khoáng có trong \SI{3.0}{\L} xăng E10 là
 	\[ \SI{3.0}{\L} \cdot \dfrac{90}{100} \cdot \SI{0.70}{\kg\per\L} = \SI{1.89}{\kg} \]
-\end{loigiai}
+}
+\end{vidu}
 
-\subsection*{Sử dụng máy tính CASIO$^{\textregistered{}}$}
-Hiện nay trong các bài tập tính toán ở cấp THPT, chỉ được làm tròn ở phép tính cuối cùng ra kết quả chứ không thực hiện ở các phép tính trung gian. Do đó việc sử dụng nhanh kết quả của phép tính trước đưa vào phép tính sau, đặc biệt ở những bài tập tính toán phức tạp, là rất quan trọng.
+\subsection*{Sử dụng máy tính cầm tay}
+Hiện nay trong các bài tập tính toán ở cấp THPT, chỉ được làm tròn ở phép tính cuối cùng ra kết quả chứ không thực hiện ở các phép tính trung gian. Do đó việc sử dụng tốt và khai thác được các tính năng của máy tính cầm tay (MTCT) đóng vai trò then chốt giúp tiết kiệm thời gian làm bài.
 
 \subsubsection*{Bộ nhớ và tham số}
-Với các bài tập phức tạp có nhiều kết quả ở các bước tính trung gian, cần phải biết sử dụng 9 bộ nhớ có sẵn trong máy tính CASIO$^{\textregistered{}}$, chính là các chữ cái \textsc{A, B, C, D, E, F,} $x$, $y$ và \textsc{M}.
+Với các bài tập phức tạp có nhiều kết quả ở các bước tính trung gian, cần phải biết sử dụng 9 bộ nhớ có sẵn trong MTCT, chính là các chữ cái \textsc{A, B, C, D, E, F,} $x$, $y$ và \textsc{M}.
 
 Để lưu giá trị (với máy tính CASIO$^{\textregistered{}}$ 580 và tương tự):
 \begin{itemize}
@@ -95,34 +96,33 @@ Ví dụ: muốn gọi bộ nhớ \textsc{C} thì bấm: \fbox{ALPHA} \fbox{$x^{
 Các bộ nhớ này thực tế có thể sử dụng như một \emph{tham số} trong các công cụ CALC và SOLVE.
 
 \begin{vidu}
-	Một nhà máy dùng \SI{1.5}{\ton} quặng sphalerite chứa \(80\%\) \ce{ZnS}. Toàn bộ \ce{ZnS} được đốt thành \ce{SO2}: \(\ce{2ZnS + 3O2 -> 2ZnO + 2SO2}\). Toàn bộ \ce{SO2} dùng sản xuất \ce{H2SO4}; hiệu suất từ \ce{SO2} đến \ce{H2SO4} là \(80\%\). Sản phẩm cuối là dung dịch \ce{H2SO4} \(98\%\), \(D=\SI{1.84}{\gram\per\milli\liter}\). Tính thể tích dung dịch acid. Cho \(M_{\ce{ZnS}}=97\), \(M_{\ce{H2SO4}}=98\) g/mol.
+	Một nhà máy dùng \SI{1.5}{\ton} quặng sphalerite chứa \SI{80}{\pc} \ce{ZnS}. Toàn bộ \ce{ZnS} được đốt thành \ce{SO2}: 
+	\[\ce{2ZnS + 3O2 -> 2ZnO + 2SO2}\]
+	Toàn bộ \ce{SO2} sau đó tiếp tục được dùng sản xuất \ce{H2SO4} theo sơ đồ
+	\[ \ce{SO2 ->[+ O2] SO3 ->[+H2O] H2SO4} \]
+	hiệu suất toàn quá trình từ \ce{SO2} đến \ce{H2SO4} là \SI{80}{\pc}. Sản phẩm cuối là dung dịch \ce{H2SO4} \SI{98}{\pc}, \(D=\SI{1.84}{\gram\per\milli\liter}\). Tính thể tích dung dịch acid \ce{H2SO4} \SI{98}{\pc} thu được. (\textit{Không làm tròn kết quả các phép tính trung gian, chỉ làm tròn kết quả cuối cùng đến hàng phần trăm})
 %\source{Phỏng theo Câu 4.2b, đề chuyên Hóa Lâm Đồng 2026.}
 %\dapso{\(\approx\SI{0.538}{\cubic\metre}\), tức khoảng \SI{538}{\liter}.}
-\end{vidu}
-\begin{loigiaiBT}
+
+\baigiai{
 Khối lượng \ce{ZnS} tinh khiết:
 \[
-m_{\ce{ZnS}}=1.5\times0.80=\SI{1.20}{\ton}.
+m_{\ce{ZnS}}=1.5\cdot0.80=\SI{1.20}{\ton} (\rightarrow \,\textrm{\textsc{A}, lưu vào chữ \textsc{A}})
 \]
-Theo sơ đồ phản ứng, \(1\) mol \ce{ZnS} tạo \(1\) mol \ce{SO2}, rồi \(1\) mol \ce{SO2} tạo \(1\) mol \ce{H2SO4}. Vì vậy
-\[
-m_{\ce{H2SO4,lt}}=1.20\times\frac{98}{97}\approx\SI{1.212}{\ton}.
-\]
-Tính hiệu suất \(80\%\):
-\[
-m_{\ce{H2SO4}}=1.212\times0.80\approx\SI{0.970}{\ton}.
-\]
-Khối lượng dung dịch acid \(98\%\):
-\[
-m_{\text{dd}}=\frac{0.970}{0.98}\approx\SI{0.990}{\ton}=\SI{990}{\kilo\gram}.
-\]
-Với \(D=\SI{1.84}{\kilo\gram\per\liter}\):
-\[
-V=\frac{990}{1.84}\approx\SI{538}{\liter}=\SI{0.538}{\cubic\metre}.
-\]
-\end{loigiaiBT}
-\end{tuluyen}
+Sơ đồ:
+\bangmol{4}{
+	\ce{ZnS} & \rightarrow & \ce{H2SO4} & \\
+	97 & & 98 & \si{\gram} \\
+	\textsc{A} & & \textsc{B} & \si{\ton}
+}
+(với $\textsc{B} = \textsc{A} \cdot \dfrac{98}{97}$, bấm trong máy tính và lưu kết quả trực tiếp vào \textsc{B})
 
+\begin{align*}
+	m_{\textrm{dd \ce{H2SO4} \SI{98}{\pc}}} &= \textsc{B} \cdot \dfrac{100}{98} = \textsc{D} \,\si{\ton} \\
+	V_{\textrm{dd \ce{H2SO4} \SI{98}{\pc}}} &= \dfrac{\textsc{D}}{\SI{1.84}{\ton\per\cbm}} = \textsc{E} \,\si{\cbm} \\
+	V_{\textrm{dd \ce{H2SO4} \SI{98}{\pc} thực tế}} &= \textsc{E} \cdot \dfrac{80}{100} =  \SI{0.54}{\cbm}
+\end{align*}
+}
 \end{vidu}
 
 \subsubsection*{CALC}
@@ -136,7 +136,7 @@ Công cụ CALC dùng để tính toán các giá trị khác nhau của cùng m
 	\item Bấm dầu \fbox{$=$} sau khi nhập xong giá trị tham số cuối cùng để máy tính ra giá trị đầu tiên
 	\item Tiếp tục bấm dấu \fbox{$=$} (hoặc \fbox{CALC}) để nhập lại tham số tính giá trị tiếp theo
 \end{itemize}
-\emph{Mẹo nhỏ:} Giá trị của tham số không nhất thiết phải nhập một số, mà có thể nhập phép tính, thậm chí phép tính phức tạp tính từ các bộ nhớ khác.
+\emph{Mẹo nhỏ:} Giá trị của tham số không nhất thiết phải nhập một số, mà có thể nhập phép tính, biểu thức tính.
 
 \subsubsection*{SOLVE}
 Công cụ SOLVE dùng để tìm nghiệm của phương trình một ẩn. Ẩn số của phương trình có thể là bất kì chữ nào trong số các bộ nhớ trên, tuy nhiên để cho dễ dàng người ta thường chọn ẩn số là $x$.
@@ -155,22 +155,15 @@ Công cụ SOLVE dùng để tìm nghiệm của phương trình một ẩn. Ẩ
 
 \textbf{Giải thích cơ chế}: Công cụ SOLVE của máy tính sẽ thay thế các giá trị vào phương trình cho đến khi vé trái bằng vế phải (máy hiện \fbox{L -- R $= 0$} sau khi giải ra nghiệm). Việc nhập giá trị vào ẩn, ví dụ như trên là nhập \num{0.01} cho $x$, sẽ báo với máy là ``Hãy tìm nghiệm từ giá trị này tới $+\infty$. Do Hóa học thường lấy giá trị dương, việc nhập như vậy giúp máy tính nhanh hơn.
 
-\begin{casiobox}
+\begin{vidu}
+	
+\end{vidu}
+
+\begin{ghinho}{Các công cụ của MTCT}
 \textbf{Bộ nhớ:} dùng làm tham số hoặc ẩn số. Mỗi máy tính có khoảng 9 bộ nhớ, tương ứng với các chữ cái \textsc{A, B, C, D, E, F}, \textit{x, y} và \textsc{M}.\par
 \textbf{CALC:} dùng khi một biểu thức giữ nguyên nhưng cần tính với nhiều bộ giá trị.\par
 \textbf{SOLVE:} dùng để tìm nghiệm của phương trình một ẩn sau khi đã thiết lập đúng phương trình từ dữ kiện Hóa học.\par
-\end{casiobox}
-
-\begin{vidu}
-Dung dịch \ce{NaCl} có \(C_M=\SI{0.53}{\mole\per\liter}\). Tính nồng độ khối lượng theo \si{\gram\per\liter}. Cho \(M_{\ce{NaCl}}=\SI{58.5}{\gram\per\mole}\).
-\end{vidu}
-\begin{loigiai}
-Trong \SI{1}{\liter} dung dịch có \SI{0.53}{\mole} \ce{NaCl}:
-\[
-m=0.53\cdot58.5\approx\SI{31.0}{\gram}.
-\]
-Vậy nồng độ khối lượng xấp xỉ \SI{31.0}{\gram\per\liter}.
-\end{loigiai}
+\end{ghinho}
 
 \begin{tuluyen}
 Chuyển đổi các đại lượng sau:
@@ -185,8 +178,9 @@ Chuyển đổi các đại lượng sau:
 \dapso{\(4.25\cdot10^6\) g; \(7.80\cdot10^{-4}\) tấn; \SI{2700}{\liter}; \SI{1.250}{\cubic\metre}; \SI{1.35}{\kilo\gram\per\liter}; \SI{800}{\kilo\gram\per\cubic\metre}.}
 \end{tuluyen}
 
+
 \begin{tuluyen}
-Một bồn chứa \SI{6.0}{\cubic\metre} nước. Mỗi ngày sử dụng \SI{750}{\liter}. Nếu không bổ sung, bồn đủ dùng trong bao nhiêu ngày?
+Nhiệt đốt cháy của ethanol, \ce{C2H5OH}, là \SI{1365}{\kjm}. Tính giá trị nhiệt đốt cháy của ethanol theo \si{\kJ\per\gram} và theo \si{\kJ\per\L}. Cho biết khối lượng riêng của ethanol là \SI{0.789}{\dml}.
 \dapso{8 ngày.}
 \end{tuluyen}
 

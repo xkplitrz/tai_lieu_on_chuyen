@@ -1,0 +1,95 @@
+\documentclass[12pt,a4paper]{exam}
+\input{preamble_exam.tex}
+\DeclareSIUnit\ton{tấn} % bỏ dòng này nếu preamble của bạn đã định nghĩa \ton
+% Bật dòng dưới để in đáp án và barem (bản giáo viên); tắt để in đề cho học sinh
+%\printanswers
+
+\begin{document}
+\begin{center}
+{\large\bfseries KIỂM TRA CUỐI CHUYÊN ĐỀ}\\[2pt]
+Thời gian: 30 phút \quad Họ tên: \dotfill \quad Lớp: \dotfill
+\end{center}
+Trình bày theo ba bước \textbf{Có -- Cần -- Tìm}; ghi rõ bạn chọn hướng A (số mol) hay hướng B (tiêu chuẩn và tam suất) và vì sao. Cho: H $=1$, C $=12$, N $=14$, O $=16$, S $=32$.
+
+\begin{questions}
+
+\question[3]
+Oleum $Z$ ($\ce{H2SO4.nSO3}$) được tạo thành khi cho \SI{100}{\gram} dung dịch \ce{H2SO4} \SI{98}{\pc} hấp thụ hoàn toàn \SI{25}{\gram} \ce{SO3}. Phần trăm khối lượng \ce{SO3} tự do trong $Z$ là $b\,\%$. Xác định $b$. (Làm tròn đến hàng phần mười.)
+\begin{solution}
+\textbf{Có:} \SI{100}{\gram} dung dịch \ce{H2SO4} \SI{98}{\pc} (\SI{98}{\gram} \ce{H2SO4}, \SI{2}{\gram} \ce{H2O}); \SI{25}{\gram} \ce{SO3}.
+
+\textbf{Cần:} $b = \dfrac{m_{\ce{SO3}\ \text{tự do}}}{m_Z} \cdot 100$. Dung dịch còn \SI{2}{\gram} nước, nước này tiêu tốn một phần \ce{SO3} theo $\ce{SO3 + H2O -> H2SO4}$ trước khi có \ce{SO3} \emph{tự do}. Hướng A (số mol), vì có hai chất phản ứng với lượng cụ thể.
+
+\textbf{Tìm:}
+\begin{align*}
+	n_{\ce{H2O}} &= \dfrac{2}{18} = \SI{0.1111}{\mole} \;\Rightarrow\; m_{\ce{SO3}\ \text{phản ứng}} = 0,1111 \cdot 80 = \SI{8.889}{\gram} \\
+	m_{\ce{SO3}\ \text{tự do}} &= 25 - 8,889 = \SI{16.111}{\gram}, \qquad m_Z = 100 + 25 = \SI{125}{\gram}
+\end{align*}
+\[ b = \dfrac{16,111}{125} \cdot 100\,\% = \SI{12.9}{\pc} \]
+\textbf{Kiểm:} $b < 20\,\%$ (giá trị nếu bỏ qua nước trong dung dịch).
+\end{solution}
+
+\question[4]
+Lượng nhiệt tỏa ra khi đốt cháy hoàn toàn \SI{1}{\gram} nhiên liệu (kí hiệu $Q$, tính theo \si{\kilo\joule\per\gram}) được dùng để đánh giá năng lượng nhiên liệu. Ở điều kiện chuẩn, giá trị $Q$ của ethanol lỏng và một loại khí đốt $G$ lần lượt là $Q_E$ và $Q_G$; $G$ chứa propane và butane theo tỉ lệ mol $1:2$. Cho nhiệt tạo thành chuẩn $\Delta_f H^\circ_{298}$ (\si{\kilo\joule\per\mole}):
+\begin{center}
+\begin{tabular}{lcccccc}
+\toprule
+Chất & \ce{C2H5OH(l)} & \ce{C3H8(g)} & \ce{C4H10(g)} & \ce{CO2(g)} & \ce{H2O(l)} & \ce{O2(g)} \\
+\midrule
+$\Delta_f H^\circ_{298}$ & $-277{,}6$ & $-105{,}0$ & $-129{,}0$ & $-393{,}5$ & $-285{,}8$ & $0$ \\
+\bottomrule
+\end{tabular}
+\end{center}
+Đặt $k = Q_G/Q_E$. Tính $k$. (Làm tròn đến hàng phần trăm.)
+\begin{solution}
+\textbf{Có:} bảng $\Delta_f H^\circ$; $G$: $n_{\ce{C3H8}} : n_{\ce{C4H10}} = 1:2$; $M$: \ce{C2H5OH} $46$, \ce{C3H8} $44$, \ce{C4H10} $58$.
+
+\textbf{Cần:} $k = Q_G/Q_E$, với $Q$ tính theo \emph{gam} nhiên liệu. Chuỗi: $\Delta_f H^\circ \to \Delta_r H^\circ$ (mỗi chất) $\to$ chia cho khối lượng mol $\to$ \si{\kilo\joule\per\gram}. Với $G$, chọn \emph{tiêu chuẩn} $1$ mol \ce{C3H8} $+$ $2$ mol \ce{C4H10} (hướng B).
+
+\textbf{Tìm:}
+\begin{align*}
+	\Delta_r H^\circ (\ce{C2H5OH}) &= 2(-393,5) + 3(-285,8) - (-277,6) = \SI{-1366.8}{\kilo\joule\per\mole} \\
+	Q_E &= \dfrac{1366,8}{46} = \SI{29.71}{\kilo\joule\per\gram} \\
+	\Delta_r H^\circ (\ce{C3H8}) &= 3(-393,5) + 4(-285,8) - (-105,0) = \SI{-2218.7}{\kilo\joule\per\mole} \\
+	\Delta_r H^\circ (\ce{C4H10}) &= 4(-393,5) + 5(-285,8) - (-129,0) = \SI{-2874.0}{\kilo\joule\per\mole} \\
+	Q_{\text{tiêu chuẩn}} &= 2218,7 + 2 \cdot 2874,0 = \SI{7966.7}{\kilo\joule}, \quad m_G = 44 + 2 \cdot 58 = \SI{160}{\gram} \\
+	Q_G &= \dfrac{7966,7}{160} = \SI{49.79}{\kilo\joule\per\gram}
+\end{align*}
+\[ k = \dfrac{49,79}{29,71} = 1,68 \]
+\end{solution}
+
+\question[3]
+Cellulose nitrate dùng làm thuốc súng không khói có công thức \[ \ce{[C6H7O2(OH)_{3-n}(ONO2)_n]_x} \] và chứa $13{,}97\,\%$ nitrogen về khối lượng. Xác định $n$. (Làm tròn đến hàng phần mười.)
+\begin{solution}
+\textbf{Có:} công thức mắt xích; $\%\,\ce{N} = 13,97$; $0 \le n \le 3$.
+
+\textbf{Cần:} $n$ (ẩn trong công thức). Hướng B (phần trăm theo công thức) cho phương trình một ẩn. Mắt xích cellulose \ce{C6H10O5} có $M = 162$; mỗi nhóm \ce{OH} ($17$) được thay bằng \ce{ONO2} ($62$) làm $M$ tăng $45$.
+
+\textbf{Tìm:}
+\[ M_{\text{mắt xích}} = 162 + 45n \qquad \%\,\ce{N} = \dfrac{14n}{162 + 45n} \cdot 100\,\% = 13,97\,\% \]
+\[ 1400n = 13,97\,(162 + 45n) \;\Rightarrow\; 771,35\,n = 2263,14 \;\Rightarrow\; n = 2,93 \approx 2,9 \]
+\textbf{Kiểm:} $0 \le n \le 3$; với $n = 3$ thì $\%\,\ce{N} = \dfrac{42}{297} = 14,14\,\%$, lớn hơn $13,97\,\%$ một chút nên $n$ hơi nhỏ hơn $3$ là hợp lí.
+\end{solution}
+
+\end{questions}
+
+\ifprintanswers
+\vspace{1em}\hrule\vspace{1em}
+\textbf{BAREM VÀ CHẨN ĐOÁN LỖI (dành cho giáo viên).}
+
+\textbf{Barem.} Mỗi câu chia theo ba bước: Có $20\,\%$, Cần $40\,\%$ (đích, hướng giải và lí do chọn, các hệ số), Tìm $40\,\%$ điểm của câu. Cần là bước cho nhiều điểm nhất vì chuyên đề rèn kĩ năng đọc đề.
+
+\textbf{Đáp số:} câu 1: $b = 12{,}9$; câu 2: $k = 1{,}68$; câu 3: $n = 2{,}9$.
+
+\textbf{Lỗi thường gặp:}
+\begin{itemize}
+	\item \emph{Câu 1:} bỏ qua nước trong dung dịch \SI{98}{\pc}, được $b = \dfrac{25}{125} = \SI{20.0}{\pc}$. Dấu hiệu: học sinh không viết bước ``\ce{SO3} phản ứng với \ce{H2O}''; chuyển đọc lại câu hỏi ``tự do''.
+	\item \emph{Câu 2:} so sánh theo \emph{mol} thay vì theo \emph{gam}: $k = \dfrac{7966,7/3}{1366,8} = 1,94$. Nhắc: đề định nghĩa $Q$ theo \si{\kilo\joule\per\gram} (đồng tiền chung là gam nhiên liệu). Sai dấu $\Delta_f H$ hoặc dùng $\ce{H2O(g)}$ thay $\ce{H2O(l)}$ cũng hay gặp; quên rằng $1:2$ là tỉ lệ \emph{mol} chứ không phải khối lượng.
+	\item \emph{Câu 3:} tính $M$ mắt xích sai: nếu dùng $M = 162 + 62n$ (quên bỏ \ce{OH}) thì được $n = 4{,}2$, vô lí vì $n \le 3$. Dấu hiệu cần dạy ở bước Kiểm: kết quả phải thỏa ràng buộc của đề.
+\end{itemize}
+\textbf{Phối hợp với buổi học:} câu 1 $\to$ buổi 3 (nhiều giai đoạn, ràng buộc) và buổi 4 (oleum); câu 2 $\to$ buổi 5 (năng lượng) với ``tiêu chuẩn'' $1$ gam; câu 3 $\to$ buổi 1 (thành phần) và đặt ẩn của buổi 3. Sau bài này, học sinh lập phiếu: mỗi câu ghi hướng đã chọn (A hay B), bước nào mất nhiều thời gian, lỗi nào mắc phải.
+
+\textbf{Nguồn:} ba câu là gold S4, S5, S8 (bộ giữ kín), giữ nguyên đề, đáp số khớp bản gốc.
+\fi
+
+\end{document}

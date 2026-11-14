@@ -1,0 +1,168 @@
+\section{Mô hình giải bài toán tính toán}
+Học sinh đã biết công thức và các phép tính cơ bản, nhưng bài toán thực tế thường dài và nhiều dữ kiện nên dễ lạc hướng. Vì vậy, trước khi bấm máy tính, hãy tập thói quen đọc đề theo \textbf{năm câu hỏi} dưới đây. Năm câu hỏi này được dùng xuyên suốt cả chuyên đề.
+
+\begin{ghinho}{Năm câu hỏi khi đọc đề}
+\begin{description}
+	\item[Đích:] đề hỏi đại lượng nào, đơn vị gì, làm tròn ra sao? Gạch chân ngay và viết lại bằng kí hiệu.
+	\item[Neo:] dữ kiện nào là số liệu \emph{đo được hoặc cho sẵn} (khối lượng, thể tích, nồng độ, \ldots)? Ghi kèm đơn vị.
+	\item[Cạnh:] từ neo đi tới đích qua những phép chuyển nào? Có năm loại cạnh (xem bảng dưới).
+	\item[Chiều:] đơn vị đã khớp chưa? Đại lượng nào cần đổi bậc (\si{\ton}, \si{\kilo\gram}, \si{\gram}; \si{\cubic\metre}, \si{\liter}, \si{\milli\liter})?
+	\item[Kiểm:] kết quả có hợp lí về bậc độ lớn, về giới hạn (\(\leq 100\,\%\), nhỏ hơn lượng ban đầu, \ldots) không?
+\end{description}
+\end{ghinho}
+
+\begin{ghinho}{Năm loại ``cạnh'' thường gặp}
+\begin{center}
+\begin{tabular}{ll}
+	\textbf{Loại cạnh} & \textbf{Ví dụ phép tính} \\
+	\midrule
+	Khối lượng $\leftrightarrow$ số mol & $n = m/M$ \\
+	Hệ số phương trình, bảo toàn nguyên tố & tỉ lệ mol theo phương trình \\
+	Hiệu suất & nhân (chiều xuôi), chia (chiều ngược) \\
+	Thành phần (phần trăm, độ tinh khiết, ngậm nước) & $m_{\text{chất}} = m_{\text{mẫu}} \cdot \%$ \\
+	Đơn vị, thể tích, nồng độ & $n = C_M \cdot V$; $m = D \cdot V$ \\
+\end{tabular}
+\end{center}
+\end{ghinho}
+
+Cách trình bày gọn nhất là viết \textbf{một dòng chuỗi}: mũi tên nối từ neo đến đích, ghi phép tính trên mỗi mũi tên. Ví dụ sau cho thấy cách dùng.
+
+\begin{vidu}
+Một trận mưa acid xảy ra tại khu công nghiệp có diện tích \SI{10}{\kilo\metre\squared}, lượng mưa trung bình \SI{80}{\milli\metre}. Nồng độ \ce{H2SO4} trong nước mưa là \SI{2e-5}{\mole\per\liter}. Lượng acid này ăn mòn đá vôi (\ce{CaCO3}). Tính khối lượng \ce{CaCO3} (\si{\kilo\gram}) tối đa bị ăn mòn.
+%\source{Nguồn: đề thi thử, đã sửa lỗi đơn vị diện tích.}
+%\dapso{\SI{1600}{\kilo\gram}.}
+
+\baigiai{
+\textbf{Đích:} $m_{\ce{CaCO3}}$ (\si{\kilo\gram}).
+
+\textbf{Neo:} diện tích \SI{10}{\kilo\metre\squared}; bề dày mưa \SI{80}{\milli\metre}; $C = \SI{2e-5}{\mole\per\liter}$.
+
+\textbf{Chuỗi:} diện tích $\times$ bề dày $\to V$ nước mưa $\to$ $n_{\ce{H2SO4}}$ $\to$ $n_{\ce{CaCO3}}$ $\to$ $m$.
+
+\textbf{Chiều:} đổi diện tích ra \si{\metre\squared}, bề dày ra \si{\metre}, thể tích ra \si{\liter} để khớp với đơn vị nồng độ.
+\begin{align*}
+	V &= \SI{10e6}{\metre\squared} \cdot \SI{0.080}{\metre} = \SI{8e5}{\cubic\metre} = \SI{8e8}{\liter} \\
+	n_{\ce{H2SO4}} &= \SI{8e8}{\liter} \cdot \SI{2e-5}{\mole\per\liter} = \SI{16000}{\mole}
+\end{align*}
+\[ \ce{CaCO3 + H2SO4 -> CaSO4 + CO2 + H2O} \]
+Tỉ lệ $1:1$ nên $n_{\ce{CaCO3}} = \SI{16000}{\mole}$, suy ra
+\[ m_{\ce{CaCO3}} = \SI{16000}{\mole} \cdot \SI{100}{\gram\per\mole} = \SI{1.6e6}{\gram} = \SI{1600}{\kilo\gram} \]
+\textbf{Kiểm:} \SI{8e5}{\cubic\metre} nước mưa chỉ chứa \SI{16}{\kilo\mole} acid, tức nồng độ rất loãng, nên khối lượng đá bị ăn mòn khoảng một tấn rưỡi là hợp lí.
+}
+\end{vidu}
+
+\section{Thành phần: phần trăm khối lượng, độ dinh dưỡng, ngậm nước}
+\subsection*{Phần trăm khối lượng}
+Trong hầu hết các bài toán thực tế, số liệu đầu tiên cần xử lí là \emph{thành phần}: chất cần quan tâm chiếm bao nhiêu phần của mẫu. Có hai trường hợp khác nhau, cần phân biệt khi đọc đề:
+\begin{itemize}
+	\item \textbf{Thành phần của một chất tinh khiết}, tính từ công thức hóa học: 
+	\[ \%m_{X} = \dfrac{(\text{số nguyên tử } X) \cdot M_X}{M_{\text{chất}}} \cdot 100\,\% \]
+	\item \textbf{Hàm lượng (độ tinh khiết) trong mẫu thực tế}, cho sẵn trong đề: $m_{\text{chất}} = m_{\text{mẫu}} \cdot \%$.
+\end{itemize}
+Khi bài có cả hai (ví dụ quặng chứa \SI{80}{\pc} \ce{Fe2O3}, cần khối lượng sắt) thì \emph{nhân hai thừa số liên tiếp}: mẫu $\to$ chất $\to$ nguyên tố.
+
+\begin{vidu}
+Phần trăm khối lượng carbon trong acetylene (\ce{C2H2}) là bao nhiêu? (Làm tròn đến hàng phần mười.)
+%\dapso{\SI{92.3}{\pc}.}
+
+\baigiai{
+\textbf{Đích:} $\%m_{\ce{C}}$. \quad \textbf{Neo:} \ce{C2H2}; $M_{\ce{C2H2}} = 26$.
+\[ \%m_{\ce{C}} = \dfrac{2 \cdot 12}{26} \cdot 100\,\% = \SI{92.3}{\pc} \]
+\textbf{Kiểm:} nhỏ hơn $100\,\%$; C chiếm phần lớn vì H rất nhẹ.
+}
+\end{vidu}
+
+\subsection*{Độ dinh dưỡng của phân bón}
+Phân bón hóa học được đánh giá bằng \emph{hàm lượng nguyên tố dinh dưỡng}, quy ước như sau:
+\begin{ghinho}{Độ dinh dưỡng}
+\begin{center}
+\begin{tabular}{lll}
+	\textbf{Phân bón} & \textbf{Độ dinh dưỡng} & \textbf{Tính theo} \\
+	\midrule
+	Phân đạm & $\%\,\ce{N}$ & khối lượng nguyên tố N \\
+	Phân lân & $\%\,\ce{P2O5}$ & khối lượng \ce{P2O5} tương đương \\
+	Phân kali & $\%\,\ce{K2O}$ & khối lượng \ce{K2O} tương đương \\
+	NPK \(a\)--\(b\)--\(c\) & \(a\,\%\,\ce{N}\), \(b\,\%\,\ce{P2O5}\), \(c\,\%\,\ce{K2O}\) & như trên \\
+\end{tabular}
+\end{center}
+Với phân kali: quy đổi lượng $\ce{K}$ có trong phân về \ce{K2O} theo $2\ce{K} \leftrightarrow \ce{K2O}$, tức $\ce{2KCl} \leftrightarrow \ce{K2O}$.
+\end{ghinho}
+
+\begin{vidu}
+Một loại phân đạm urea chứa \SI{92}{\pc} \ce{(NH2)2CO} về khối lượng (còn lại là tạp chất không chứa nitrogen). Tính độ dinh dưỡng của loại phân đạm này.
+%\source{Rút gọn từ đề thi thử, stt 74.}
+%\dapso{\SI{42.9}{\pc}.}
+
+\baigiai{
+\textbf{Đích:} $\%\,\ce{N}$ trong phân. \quad \textbf{Neo:} \SI{92}{\pc} urea; $M_{\ce{(NH2)2CO}} = 60$.
+
+\textbf{Chuỗi:} phân $\xrightarrow{\times \num{0.92}}$ urea $\xrightarrow{\times 28/60}$ N.
+
+Lấy \SI{100}{\gram} phân:
+\[ m_{\ce{N}} = 100 \cdot \num{0.92} \cdot \dfrac{28}{60} = \SI{42.9}{\gram} \quad \Rightarrow \quad \%\,\ce{N} = \SI{42.9}{\pc} \]
+\textbf{Kiểm:} urea tinh khiết có \SI{46.7}{\pc} N, phân có tạp chất nên phải nhỏ hơn.
+}
+\end{vidu}
+
+\subsection*{Tinh thể ngậm nước}
+Công thức dạng \ce{Na2CO3.10H2O} cho biết trong $1$ mol tinh thể có $1$ mol \ce{Na2CO3} và $10$ mol \ce{H2O}. Hai điểm cần nhớ: (1) $M$ của tinh thể phải \emph{cộng cả nước kết tinh}; (2) khi đun nóng, nước bay hơi, phần còn lại là muối khan.
+
+\begin{vidu}
+Nung \SI{28.6}{\gram} tinh thể \ce{Na2CO3.10H2O} đến khối lượng không đổi. Tính khối lượng chất rắn khan thu được.
+%\dapso{\SI{10.6}{\gram}.}
+
+\baigiai{
+\textbf{Đích:} $m_{\ce{Na2CO3}}$. \quad \textbf{Neo:} \SI{28.6}{\gram} tinh thể; $M = 106 + 10 \cdot 18 = 286$.
+
+\textbf{Chuỗi:} $m_{\text{tinh thể}} \xrightarrow{\div 286} n \xrightarrow{\times 1} n_{\ce{Na2CO3}} \xrightarrow{\times 106} m$.
+\[ n = \dfrac{\num{28.6}}{286} = \SI{0.1}{\mole} \quad \Rightarrow \quad m_{\ce{Na2CO3}} = \num{0.1} \cdot 106 = \SI{10.6}{\gram} \]
+\textbf{Kiểm:} nhỏ hơn \SI{28.6}{\gram}, khối lượng mất đi chính là \SI{18}{\gram} nước.
+}
+\end{vidu}
+
+\begin{ghinho}{Tóm tắt buổi 1}
+\textbf{Đích -- Neo -- Cạnh -- Chiều -- Kiểm}: đọc đề theo năm câu hỏi, viết một dòng chuỗi trước khi bấm máy. \par
+\textbf{Thành phần:} phân biệt thành phần theo công thức và hàm lượng trong mẫu; nhiều tầng thì nhân liên tiếp. \par
+\textbf{Phân bón:} đạm tính theo N; lân tính theo \ce{P2O5}; kali tính theo \ce{K2O}. \par
+\textbf{Ngậm nước:} $M$ của tinh thể gồm cả nước; nung thì mất nước.
+\end{ghinho}
+
+\begin{tuluyen}
+Phân NPK $16$--$16$--$8$. Tính khối lượng nitrogen, \ce{P2O5} và \ce{K2O} có trong \SI{50}{\kilo\gram} phân này.
+\dapso{\SI{8.0}{\kilo\gram} N; \SI{8.0}{\kilo\gram} \ce{P2O5}; \SI{4.0}{\kilo\gram} \ce{K2O}.}
+\end{tuluyen}
+
+\begin{tuluyen}
+Tính phần trăm khối lượng nitrogen trong ba loại phân đạm: ammonium sulfate \ce{(NH4)2SO4}, ammonium nitrate \ce{NH4NO3} và urea \ce{(NH2)2CO}.
+\dapso{\SI{21.2}{\pc}; \SI{35.0}{\pc}; \SI{46.7}{\pc}.}
+\end{tuluyen}
+
+\begin{tuluyen}
+Phân kali chứa KCl tinh khiết có độ dinh dưỡng bằng bao nhiêu? Một loại phân kali có độ dinh dưỡng \SI{60}{\pc}: hàm lượng KCl của phân là bao nhiêu phần trăm? (Giả sử tạp chất không chứa potassium.)
+\dapso{\SI{63.1}{\pc} \ce{K2O}; \SI{95.1}{\pc} KCl.}
+\end{tuluyen}
+
+\begin{tuluyen}
+Quặng hematite chứa \SI{80}{\pc} \ce{Fe2O3}. Tính phần trăm khối lượng sắt trong quặng.
+\dapso{\SI{56.0}{\pc}.}
+\end{tuluyen}
+
+\begin{tuluyen}
+Nước thải chứa ion ammonium với nồng độ \SI{192}{\milli\gram\per\liter}. Tính khối lượng \ce{NH4+} (\si{\kilo\gram}) có trong \SI{600}{\cubic\metre} nước thải.
+\dapso{\SI{115.2}{\kilo\gram}.}
+\end{tuluyen}
+
+\begin{tuluyen}
+Tính phần trăm khối lượng nước trong tinh thể \ce{Na2CO3.10H2O}.
+\dapso{\SI{62.9}{\pc}.}
+\end{tuluyen}
+
+\begin{tuluyen}
+Lysine có công thức \ce{C6H14N2O2}. Tính phần trăm khối lượng oxygen trong lysine.
+\dapso{\SI{21.9}{\pc}.}
+\end{tuluyen}
+
+\begin{tuluyen}
+PVC có phân tử khối \SI{125000}{\amu}. Tính số mắt xích \ce{-CH2-CHCl-} trong một phân tử PVC.
+\dapso{$2000$.}
+\end{tuluyen}

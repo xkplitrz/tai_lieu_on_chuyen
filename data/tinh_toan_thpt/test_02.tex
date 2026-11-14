@@ -1,0 +1,82 @@
+\documentclass[12pt,a4paper]{exam}
+\input{preamble_exam.tex}
+\DeclareSIUnit\ton{tấn} % bỏ dòng này nếu preamble của bạn đã định nghĩa \ton
+% Bật dòng dưới để in đáp án và barem (bản giáo viên); tắt để in đề cho học sinh
+%\printanswers
+
+\begin{document}
+\begin{center}
+{\large\bfseries KIỂM TRA SAU BUỔI 4: CHUẨN ĐỘ}\\[2pt]
+Thời gian: 25 phút \quad Họ tên: \dotfill \quad Lớp: \dotfill
+\end{center}
+Trình bày theo ba bước \textbf{Có -- Cần -- Tìm}. Ở bước \textbf{Cần}, ghi rõ bốn thông tin: cần tìm gì ở đâu; chất chuẩn đã dùng bao nhiêu; tỉ lệ phản ứng; hệ số nhân về mẫu gốc. Cho: H $=1$, N $=14$, O $=16$, S $=32$, Fe $=56$.
+
+\begin{questions}
+
+\question[5]
+Một nhóm học sinh tìm hiểu ảnh hưởng của thời gian lưu giữ tới nồng độ \ce{FeSO4} trong dung dịch. Giả thuyết: ``Trong dung dịch, \ce{FeSO4} bị oxi hóa chậm bởi oxygen không khí làm giảm nồng độ \ce{FeSO4}''. Thí nghiệm gồm hai bước:
+\begin{itemize}
+	\item \textbf{Bước 1:} Pha \SI{100.0}{\milli\liter} dung dịch \ce{FeSO4} nồng độ $C_1$ trong bình tam giác. Lấy \SI{10.0}{\milli\liter} dung dịch này cho vào bình tam giác, thêm \SI{10.0}{\milli\liter} dung dịch \ce{H2SO4} \SI{10}{\pc}. Chuẩn độ bằng dung dịch \ce{KMnO4} \SI{0.025}{\mole\per\liter} đến khi xuất hiện màu hồng bền trong 20 giây thì hết \SI{9.44}{\milli\liter}.
+	\item \textbf{Bước 2:} Mở nắp bình tam giác chứa \SI{90.0}{\milli\liter} dung dịch \ce{FeSO4} còn lại và lưu giữ trong không khí 1 tuần. Làm tương tự Bước 1 với \SI{10.0}{\milli\liter} dung dịch trong bình sau 1 tuần thì thể tích \ce{KMnO4} \SI{0.025}{\mole\per\liter} tiêu tốn là \SI{8.70}{\milli\liter}. Coi thể tích dung dịch trong bình không đổi.
+\end{itemize}
+Mỗi phát biểu sau là Đúng hay Sai? (Ghi Đ hoặc S; với phát biểu có số, ghi kèm phép tính.)
+\begin{enumerate}[label=\alph*)]
+	\item Khi chuẩn độ, dung dịch \ce{KMnO4} được nhỏ trực tiếp vào bình tam giác từ buret.
+	\item Giá trị của $C_1$ là \SI{0.118}{\mole\per\liter}.
+	\item Nồng độ \ce{FeSO4} sau 1 tuần là $C_2 = \SI{0.109}{\mole\per\liter}$.
+	\item Phần trăm \ce{FeSO4} bị oxi hóa bởi \ce{O2} sau 1 tuần là $7{,}8\,\%$.
+\end{enumerate}
+\begin{solution}
+Phương trình ion: $\ce{5Fe^2+ + MnO4- + 8H+ -> 5Fe^3+ + Mn^2+ + 4H2O}$, tỉ lệ $\ce{Fe^2+} : \ce{MnO4-} = 5:1$.
+
+\textbf{Tính một lần:}
+\begin{align*}
+	n_{\ce{MnO4-}} (\text{B1}) &= 0,025 \cdot 9,44 = \SI{0.236}{\milli\mole} \\
+	n_{\ce{Fe^2+}} (10,0\ \si{\milli\liter}) &= 5 \cdot 0,236 = \SI{1.18}{\milli\mole} \;\Rightarrow\; C_1 = \dfrac{1,18}{10,0} = \SI{0.118}{\mole\per\liter} \\
+	n_{\ce{MnO4-}} (\text{B2}) &= 0,025 \cdot 8,70 = \SI{0.2175}{\milli\mole} \\
+	n_{\ce{Fe^2+}} (10,0\ \si{\milli\liter}) &= 5 \cdot 0,2175 = \SI{1.0875}{\milli\mole} \;\Rightarrow\; C_2 = \dfrac{1,0875}{10,0} = \SI{0.109}{\mole\per\liter} \\
+	q &= \dfrac{C_1 - C_2}{C_1} = \dfrac{V_1 - V_2}{V_1} = \dfrac{9,44 - 8,70}{9,44} = \SI{7.8}{\pc}
+\end{align*}
+\textbf{Đối chiếu:} a) \emph{Đúng} (cách chuẩn độ đúng: dung dịch chuẩn ở buret, nhỏ vào bình chứa mẫu). b) \emph{Đúng}. c) \emph{Đúng}. d) \emph{Đúng}.
+\end{solution}
+
+\question[5]
+Hòa tan \SI{2.50}{\gram} mẫu muối Mohr \ce{(NH4)2Fe(SO4)2.6H2O} ($M = \SI{392}{\gram\per\mole}$) đã bị oxi hóa một phần thành \SI{100.0}{\milli\liter} dung dịch. Chuẩn độ \SI{10.0}{\milli\liter} dung dịch này (môi trường \ce{H2SO4} loãng) cần \SI{11.5}{\milli\liter} \ce{KMnO4} \SI{0.010}{\mole\per\liter}. Tính phần trăm $a\%$ Fe(II) đã bị oxi hóa thành Fe(III). (Làm tròn đến hàng phần mười.)
+\begin{solution}
+\textbf{Có:} $m = \SI{2.50}{\gram}$ ($M=392$); \SI{10.0}{\milli\liter} trong \SI{100.0}{\milli\liter}; \ce{KMnO4}: \SI{0.010}{\mole\per\liter}, \SI{11.5}{\milli\liter}.
+
+\textbf{Cần:} $a\,\% = \dfrac{n_{\ce{Fe^2+}}\ \text{đã bị oxi hóa}}{n_{\ce{Fe^2+}}\ \text{ban đầu}} \cdot 100$, trong đó $n_{\text{đã bị oxi hóa}} = n_{\text{ban đầu}} - n_{\text{còn lại}}$. (1) Cần: \ce{Fe^2+} còn lại trong cả \SI{100.0}{\milli\liter}. (2) Chuẩn: $n_{\ce{MnO4-}} = 0,010 \cdot 11,5 = \SI{0.115}{\milli\mole}$. (3) Tỉ lệ $5:1$. (4) Về gốc: nhân $10$.
+
+\textbf{Tìm:}
+\begin{align*}
+	n_{\ce{Fe^2+}} \text{ còn lại} &= 10 \cdot 5 \cdot 0,115 = \SI{5.75}{\milli\mole} \\
+	n_{\ce{Fe^2+}} \text{ ban đầu} &= \dfrac{2500}{392} = \SI{6.378}{\milli\mole} \\
+	a &= \dfrac{6,378 - 5,75}{6,378} \cdot 100\,\% = \SI{9.8}{\pc}
+\end{align*}
+\textbf{Kiểm:} $0 < a < 100$; $n_{\text{còn lại}} < n_{\text{ban đầu}}$.
+\end{solution}
+
+\end{questions}
+
+\ifprintanswers
+\vspace{1em}\hrule\vspace{1em}
+\textbf{BAREM VÀ CHẨN ĐOÁN LỖI (dành cho giáo viên).}
+
+\textbf{Barem.} Câu 1: mỗi ý $1,25$ điểm; ý có số tính cả phép tính (đúng kết luận nhưng không có phép tính thì trừ nửa điểm của ý đó). Câu 2: Có $1$ điểm; Cần $2$ điểm (nêu đủ bốn thông tin: ở đâu, chất chuẩn, tỉ lệ, hệ số nhân); Tìm $2$ điểm.
+
+\textbf{Đáp số:} câu 1: a) Đ; b) Đ; c) Đ; d) Đ. Câu 2: $a = \SI{9.8}{\pc}$.
+
+\textbf{Lỗi thường gặp:}
+\begin{itemize}
+	\item \emph{Sai tỉ lệ} \ce{Fe^2+} : \ce{MnO4-}: dùng $5:2$ (đúng cho \ce{H2O2} : \ce{MnO4-}), được $C_1 = \SI{0.059}{\mole\per\liter}$ (câu 1b sai) và câu 2 được $a = \SI{54.9}{\pc}$. Đây cũng là lỗi trong lời giải gốc của câu 1 (đã được sửa). Phần trăm $q$ ở câu 1d \emph{không} phụ thuộc tỉ lệ, nên học sinh sai $5:2$ vẫn đúng ý d.
+	\item \emph{Quên nhân $10$} (bình \SI{100}{\milli\liter}, lấy \SI{10}{\milli\liter}) ở câu 2: được $n_{\text{còn lại}} = \SI{0.575}{\milli\mole}$ và $a = \SI{91.0}{\pc}$. Nhắc: ghi rõ ``lấy \SI{10}{\milli\liter} từ \SI{100}{\milli\liter} ở câu hỏi 4 của bước Cần.
+	\item \emph{Nhầm ``còn lại'' với ``đã bị oxi hóa''} ở câu 2: tính ra $\SI{90.2}{\pc}$ (là phần trăm \emph{còn lại}) thay vì $\SI{9.8}{\pc}$. Đọc đề: ``đã bị oxi hóa''.
+	\item \emph{Quên so với lượng ban đầu} ở câu 2: lấy $n_{\text{còn lại}}$ chia cho khối lượng mẫu, hoặc quên đổi $\dfrac{2,50}{392}$ sang \si{\milli\mole}.
+	\item \emph{Sai bậc thể tích:} \si{\milli\liter} và \si{\liter} khi tính $n = CV$.
+\end{itemize}
+\textbf{Cách đọc kết quả:} sai tỉ lệ: ôn bảng tỉ lệ ở buổi 4 và làm lại D5, D6. Quên nhân hệ số về gốc: ôn câu hỏi 4 của bước ``Cần'' và làm lại D1, D4. Sai ở ``còn lại'' và ``đã bị oxi hóa'': ôn chuẩn độ ngược và đọc dữ kiện (ví dụ Mohr ở buổi 4).
+
+\textbf{Nguồn:} câu 1 là gold T2 (bộ giữ kín), dùng \emph{lời giải đã sửa} tỉ lệ $5:1$; câu 2 là gold S17 (bộ giữ kín). Câu 2 cùng ngữ cảnh với ví dụ muối Mohr ở buổi 4 (gold T4, ý b) nhưng đổi đại lượng hỏi (phần trăm \emph{bị oxi hóa}, không phải \emph{còn lại}) nên đo được sự chuyển giao, không chỉ trí nhớ.
+\fi
+
+\end{document}

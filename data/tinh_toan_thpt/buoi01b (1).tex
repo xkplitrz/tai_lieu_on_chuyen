@@ -1,0 +1,182 @@
+\section{Đọc đề và hai hướng giải}
+\subsection*{Ba bước: Có -- Cần -- Tìm}
+Mọi bài toán tính toán trong chuyên đề được trình bày theo ba bước:
+\begin{ghinho}{Có -- Cần -- Tìm}
+\textbf{Có:} liệt kê dữ kiện đề cho, kèm đơn vị. Gạch chân dữ kiện đo được (\emph{neo}) và phân biệt với các hệ số phụ (khối lượng riêng, phần trăm, hiệu suất, \ldots). \par
+\textbf{Cần:} đại lượng cần tìm và đơn vị; chọn hướng giải và vẽ sơ đồ mũi tên từ neo đến đích, ghi hệ số chuyển trên từng mũi tên. Các đơn vị phải triệt tiêu được dọc theo sơ đồ. \par
+\textbf{Tìm:} thay số, tính, ghi đáp số kèm đơn vị; nếu có thể, thêm một dòng nhận xét kiểm tra (nhỏ hơn $100\,\%$? đúng bậc độ lớn?).
+\end{ghinho}
+
+\subsection*{Hai hướng giải}
+Nhiều bài có thể giải theo \emph{hai hướng}, học sinh chọn hướng nào cũng được miễn là nhất quán:
+\begin{itemize}
+	\item \textbf{Hướng A -- quy về số mol.} Đổi dữ kiện sang mol, dùng hệ số phương trình ở mức mol, rồi đổi ngược sang đại lượng đề hỏi. Phù hợp khi đề liên quan phản ứng, chất dư/thiếu, hỗn hợp, hoặc cho/hỏi trực tiếp số mol.
+	\item \textbf{Hướng B -- quy về một ``tiêu chuẩn'' rồi tam suất.} Tìm lượng cần tính ứng với \emph{một lượng chuẩn} của neo (\SI{100}{\gram}, \SI{1}{\liter}, \SI{1}{\mole}, \SI{1}{\kilo\gram}, \ldots), rồi nhân theo tỉ lệ với lượng đề cho. Phù hợp khi đề cho phần trăm, tỉ lệ, khối lượng riêng, nồng độ, hoặc khi chuỗi chỉ đi thẳng từ neo đến đích.
+\end{itemize}
+
+\begin{ghinho}{Vì sao cần ``tiêu chuẩn''?}
+Nhà có \SI{2}{\ton} cà phê thì không thể mang cả \SI{2}{\ton} ra chợ rồi hỏi đổi được mấy tấn gạo. Người ta \emph{quy ra tiền} trước: \SI{1}{\kilo\gram} cà phê giá bao nhiêu, \SI{1}{\kilo\gram} gạo giá bao nhiêu, rồi mới đổi. Đồng tiền là ``tiêu chuẩn chung''. Trong Hóa học, tiêu chuẩn chung có thể là \SI{1}{\mole} (hướng A), hoặc một lượng chuẩn thuận tiện của bài như \SI{100}{\gram} sản phẩm, \SI{1}{\liter} nhiên liệu (hướng B). Bài nhiều tầng cũng quy về một tầng: ``\SI{1}{\liter} nhiên liệu cho bao nhiêu \si{\kilo\joule}'' và ``bao nhiêu \si{\kilo\joule} đi được bao nhiêu mét'' gộp lại thành ``\SI{1}{\liter} nhiên liệu đi được bao nhiêu mét''.
+\end{ghinho}
+
+Các ví dụ dưới đây là cùng một bài giải \emph{theo cả hai hướng}, để thấy hai hướng cho cùng đáp số.
+
+\begin{vidu}
+Phần trăm khối lượng carbon trong acetylene (\ce{C2H2}) là bao nhiêu? (Làm tròn đến hàng phần mười.)
+%\dapso{\SI{92.3}{\pc}.}
+
+\baigiai{
+\textbf{Có:} \ce{C2H2}; $\ce{C} = 12$, $\ce{H} = 1$.
+
+\textbf{Cần:} $\%m_{\ce{C}}$.
+
+\textbf{Tìm:}
+
+\emph{Hướng A (mol).} \SI{1}{\mole} \ce{C2H2} chứa \SI{2}{\mole} C. $M_{\ce{C2H2}} = \SI{26}{\gram\per\mole}$.
+\[ \%m_{\ce{C}} = \dfrac{2 \cdot 12}{26} \cdot 100\,\% = \SI{92.3}{\pc} \]
+\emph{Hướng B (tiêu chuẩn \SI{100}{\gram} chất).} Trong \SI{26}{\gram} \ce{C2H2} có \SI{24}{\gram} C, nên
+\[ \SI{100}{\gram}\ \ce{C2H2}\ \text{chứa}\ \dfrac{100 \cdot 24}{26} = \SI{92.3}{\gram}\ \ce{C} \quad\Rightarrow\quad \SI{92.3}{\pc}. \]
+}
+\end{vidu}
+
+\begin{vidu}
+Nung \SI{25}{\gram} \ce{CaCO3} đến phân hủy hoàn toàn: $\ce{CaCO3 -> CaO + CO2}$. Tính khối lượng \ce{CaO} thu được.
+%\dapso{\SI{14}{\gram}.}
+
+\baigiai{
+\textbf{Có:} $m_{\ce{CaCO3}} = \SI{25}{\gram}$; $M_{\ce{CaCO3}} = 100$, $M_{\ce{CaO}} = 56$.
+
+\textbf{Cần:} $m_{\ce{CaO}}$.
+
+\textbf{Tìm:}
+
+\emph{Hướng A (mol).} $n_{\ce{CaCO3}} = \dfrac{25}{100} = \SI{0.25}{\mole}$; tỉ lệ $1:1$ nên $n_{\ce{CaO}} = \SI{0.25}{\mole}$; $m = 0,25 \cdot 56 = \SI{14}{\gram}$.
+
+\emph{Hướng B (tiêu chuẩn: \SI{100}{\gram} \ce{CaCO3}).} Theo phương trình, \SI{100}{\gram} \ce{CaCO3} cho \SI{56}{\gram} \ce{CaO}. Tam suất:
+\[ x = \dfrac{25 \cdot 56}{100} = \SI{14}{\gram} \]
+}
+\end{vidu}
+
+\begin{vidu}
+Phân đạm urea chứa \SI{92}{\pc} \ce{(NH2)2CO} (tạp chất không chứa nitrogen). Tính độ dinh dưỡng của phân đạm này (tính theo $\%\,\ce{N}$).
+%\dapso{\SI{42.9}{\pc}.}
+
+\baigiai{
+\textbf{Có:} \SI{92}{\pc} urea; $M_{\ce{(NH2)2CO}} = 60$; $\ce{N} = 14$.
+
+\textbf{Cần:} $\%\,\ce{N}$ trong phân. Chọn tiêu chuẩn \SI{100}{\gram} phân (hướng B).
+
+\textbf{Tìm:} \SI{100}{\gram} phân có \SI{92}{\gram} urea. \SI{60}{\gram} urea chứa \SI{28}{\gram} N, nên
+\[ m_{\ce{N}} = \dfrac{92 \cdot 28}{60} = \SI{42.9}{\gram} \quad\Rightarrow\quad \SI{42.9}{\pc}. \]
+(Hướng A cho cùng kết quả: $n_{\ce{urea}} = 92/60$, $n_{\ce{N}} = 2n_{\ce{urea}}$, $m_{\ce{N}} = 14 \cdot 2 \cdot 92/60$; nhưng với bài chỉ là phần trăm thì hướng B ngắn hơn.)
+}
+\end{vidu}
+
+\begin{ghinho}{Chọn hướng nào?}
+\textbf{Đề cho hoặc hỏi số mol, có chất dư/thiếu, có nhiều chất cùng phản ứng} $\Rightarrow$ hướng A. \par
+\textbf{Đề cho phần trăm, tỉ lệ, khối lượng riêng, nồng độ, hiệu suất, hoặc chỉ nối thẳng một dữ kiện với đích} $\Rightarrow$ hướng B (tiêu chuẩn + tam suất). \par
+\textbf{Mẹo:} nếu đang đổi sang mol chỉ để rồi đổi ngược lại thành cùng một đại lượng, thường hướng B ngắn hơn.
+\end{ghinho}
+
+\section{Luyện hướng A: quy về số mol}
+Mỗi bài dưới đây chỉ cần một bước. Khối lượng nguyên tử lấy theo bảng tuần hoàn (làm tròn: H $=1$, C $=12$, N $=14$, O $=16$, Na $=23$, Cl $=35{,}5$, Ca $=40$, Fe $=56$, Zn $=65$, Ag $=108$); thể tích mol khí ở \SI{25}{\celsius}, \SI{1}{bar} là \SI{24.79}{\liter\per\mole}.
+
+\begin{tuluyen}
+\textbf{(A1)} Tính số mol của \SI{5.6}{\gram} Fe.
+\dapso{\SI{0.10}{\mole}.}
+\end{tuluyen}
+\begin{tuluyen}
+\textbf{(A2)} Tính khối lượng của \SI{0.25}{\mole} NaOH.
+\dapso{\SI{10}{\gram}.}
+\end{tuluyen}
+\begin{tuluyen}
+\textbf{(A3)} Tính thể tích (\si{\liter}) của \SI{0.50}{\mole} khí \ce{CO2} ở \SI{25}{\celsius}, \SI{1}{bar}. (Làm tròn đến hàng phần mười.)
+\dapso{\SI{12.4}{\liter}.}
+\end{tuluyen}
+\begin{tuluyen}
+\textbf{(A4)} Tính số mol NaCl trong \SI{250}{\milli\liter} dung dịch NaCl \SI{0.20}{\mole\per\liter}.
+\dapso{\SI{0.050}{\mole}.}
+\end{tuluyen}
+\begin{tuluyen}
+\textbf{(A5)} Tính số phân tử trong \SI{0.50}{\mole} \ce{H2O}. (Hằng số Avogadro $N_A = \SI{6.022e23}{\per\mole}$.)
+\dapso{\num{3.011e23} phân tử.}
+\end{tuluyen}
+\begin{tuluyen}
+\textbf{(A6)} Một khí có \SI{8.8}{\gram} ứng với \SI{0.20}{\mole}. Tính khối lượng mol của khí đó.
+\dapso{\SI{44}{\gram\per\mole}.}
+\end{tuluyen}
+\begin{tuluyen}
+\textbf{(A7)} Hòa tan \SI{28.6}{\gram} \ce{Na2CO3.10H2O} ($M=286$). Tính số mol nước kết tinh có trong lượng tinh thể này.
+\dapso{\SI{1.0}{\mole}.}
+\end{tuluyen}
+\begin{tuluyen}
+\textbf{(A8)} Cho \SI{6.5}{\gram} Zn tác dụng với dung dịch HCl dư: $\ce{Zn + 2HCl -> ZnCl2 + H2}$. Tính thể tích \ce{H2} (\si{\liter}) ở \SI{25}{\celsius}, \SI{1}{bar}. (Làm tròn đến hàng phần trăm.)
+\dapso{\SI{2.48}{\liter}.}
+\end{tuluyen}
+\begin{tuluyen}
+\textbf{(A9)} Cho dung dịch chứa \SI{0.10}{\mole} \ce{AgNO3} tác dụng với dung dịch NaCl dư: $\ce{AgNO3 + NaCl -> AgCl + NaNO3}$. Tính khối lượng kết tủa AgCl.
+\dapso{\SI{14.35}{\gram}.}
+\end{tuluyen}
+\begin{tuluyen}
+\textbf{(A10)} Đốt cháy hoàn toàn \SI{6.0}{\gram} carbon: $\ce{C + O2 -> CO2}$. Tính số mol \ce{CO2} tạo thành.
+\dapso{\SI{0.50}{\mole}.}
+\end{tuluyen}
+
+\section{Luyện hướng B: tiêu chuẩn và tam suất}
+Hướng B dùng khi đề cho phần trăm, tỉ lệ, khối lượng riêng, nồng độ, hiệu suất, hoặc chỉ nối thẳng neo với đích. Mỗi bài dưới đây chỉ cần một bước: xác định \emph{tiêu chuẩn}, rồi nhân theo tỉ lệ.
+
+\begin{tuluyen}
+\textbf{(B1)} Quặng hematite chứa \SI{80}{\pc} \ce{Fe2O3} về khối lượng. Tính khối lượng \ce{Fe2O3} trong \SI{250}{\kilo\gram} quặng.
+\dapso{\SI{200}{\kilo\gram}.}
+\end{tuluyen}
+\begin{tuluyen}
+\textbf{(B2)} Tính khối lượng (\si{\gram}) của \SI{250}{\milli\liter} xăng khoáng có $D = \SI{0.70}{\gram\per\milli\liter}$.
+\dapso{\SI{175}{\gram}.}
+\end{tuluyen}
+\begin{tuluyen}
+\textbf{(B3)} Rượu vang \SI{10}{\degree}: cho biết \SI{100}{\milli\liter} rượu chứa \SI{10}{\milli\liter} ethanol nguyên chất. Tính thể tích ethanol có trong \SI{400}{\liter} rượu vang này.
+\dapso{\SI{40}{\liter}.}
+\end{tuluyen}
+\begin{tuluyen}
+\textbf{(B4)} Tính khối lượng NaCl có trong \SI{200}{\gram} dung dịch NaCl \SI{15}{\pc}.
+\dapso{\SI{30}{\gram}.}
+\end{tuluyen}
+\begin{tuluyen}
+\textbf{(B5)} Phân NPK $16$--$16$--$8$. Tính khối lượng N, \ce{P2O5}, \ce{K2O} có trong \SI{50}{\kilo\gram} phân này.
+\dapso{\SI{8.0}{\kilo\gram} N; \SI{8.0}{\kilo\gram} \ce{P2O5}; \SI{4.0}{\kilo\gram} \ce{K2O}.}
+\end{tuluyen}
+\begin{tuluyen}
+\textbf{(B6)} Nước thải chứa ion ammonium với nồng độ \SI{192}{\milli\gram\per\liter}. Tính khối lượng \ce{NH4+} (\si{\kilo\gram}) trong \SI{600}{\cubic\metre} nước thải.
+\dapso{\SI{115.2}{\kilo\gram}.}
+\end{tuluyen}
+\begin{tuluyen}
+\textbf{(B7)} Lí thuyết thu được \SI{20}{\gram} sản phẩm. Hiệu suất phản ứng là \SI{80}{\pc}. Tính khối lượng sản phẩm thực tế.
+\dapso{\SI{16}{\gram}.}
+\end{tuluyen}
+\begin{tuluyen}
+\textbf{(B8)} Theo phương trình $\ce{CaCO3 -> CaO + CO2}$, \SI{100}{\gram} \ce{CaCO3} cho \SI{56}{\gram} \ce{CaO}. Tính khối lượng \ce{CaO} thu được từ \SI{2.5}{\ton} \ce{CaCO3} (hiệu suất \SI{100}{\pc}).
+\dapso{\SI{1.4}{\ton}.}
+\end{tuluyen}
+\begin{tuluyen}
+\textbf{(B9)} Một xe tiêu thụ \SI{6.0}{\liter} xăng cho mỗi \SI{100}{\kilo\metre}. Hỏi \SI{45}{\liter} xăng đi được bao nhiêu \si{\kilo\metre}?
+\dapso{\SI{750}{\kilo\metre}.}
+\end{tuluyen}
+\begin{tuluyen}
+\textbf{(B10)} Ethanol cháy tỏa \SI{23413}{\kilo\joule} cho mỗi lít ($D = \SI{0.789}{\gram\per\milli\liter}$). Tính nhiệt tỏa ra (\si{\mega\joule}) khi đốt cháy hoàn toàn \SI{5.0}{\liter} ethanol. (Làm tròn đến hàng đơn vị.)
+\dapso{\SI{117}{\mega\joule}.}
+\end{tuluyen}
+\begin{tuluyen}
+\textbf{(B11)} Phân kali chứa KCl tinh khiết có độ dinh dưỡng bằng bao nhiêu (tính theo \ce{K2O})? (Làm tròn đến hàng phần mười.)
+\dapso{\SI{63.1}{\pc}.}
+\end{tuluyen}
+\begin{tuluyen}
+\textbf{(B12)} Tính phần trăm khối lượng nitrogen trong ba loại phân đạm: \ce{(NH4)2SO4}, \ce{NH4NO3}, \ce{(NH2)2CO}. (Làm tròn đến hàng phần mười.)
+\dapso{\SI{21.2}{\pc}; \SI{35.0}{\pc}; \SI{46.7}{\pc}.}
+\end{tuluyen}
+\begin{tuluyen}
+\textbf{(B13)} Tính phần trăm khối lượng nước trong tinh thể \ce{Na2CO3.10H2O}. (Làm tròn đến hàng phần mười.)
+\dapso{\SI{62.9}{\pc}.}
+\end{tuluyen}
+\begin{tuluyen}
+\textbf{(B14)} PVC có phân tử khối \SI{125000}{\amu}. Tính số mắt xích \ce{-CH2-CHCl-} trong một phân tử.
+\dapso{$2000$.}
+\end{tuluyen}

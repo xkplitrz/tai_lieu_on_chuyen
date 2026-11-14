@@ -1,0 +1,61 @@
+\documentclass[12pt,a4paper]{exam}
+\input{preamble_exam.tex}
+\DeclareSIUnit\ton{tấn} % bỏ dòng này nếu preamble của bạn đã định nghĩa \ton
+
+% Bật dòng dưới để in đáp án và barem (bản giáo viên); tắt để in đề cho học sinh
+%\printanswers
+
+\begin{document}
+\begin{center}
+{\large\bfseries KIỂM TRA SAU BUỔI 2: HIỆU SUẤT}\\[2pt]
+Thời gian: 15 phút \quad Họ tên: \dotfill \quad Lớp: \dotfill
+\end{center}
+Trình bày theo ba bước \textbf{Có -- Cần -- Tìm}. Không có điểm nếu chỉ ghi đáp số. Cho: H $=1$, C $=12$, O $=16$, Na $=23$, Al $=27$, Cl $=35{,}5$.
+
+\begin{questions}
+
+\question[5]
+Khối lượng \ce{Al2O3} (tấn) cần dùng để điện phân nóng chảy sản xuất \SI{5.4}{\ton} nhôm với hiệu suất của quá trình điện phân là $95{,}4\%$ là bao nhiêu? (Làm tròn đến hàng phần mười.)
+\begin{solution}
+\textbf{Có:} $m_{\ce{Al}} = \SI{5.4}{\ton}$; $H = 95{,}4\%$; $M_{\ce{Al2O3}} = 102$.
+
+\textbf{Cần:} $m_{\ce{Al2O3}}$ thực tế cần dùng. Đi \emph{ngược} từ sản phẩm về nguyên liệu nên \emph{chia} $H$.
+
+\textbf{Tìm:} $\ce{2Al2O3 -> 4Al + 3O2}$; $n_{\ce{Al}} = \dfrac{5,4}{27} = \SI{0.20}{\mega\mole}$; $n_{\ce{Al2O3}} = \dfrac{0,20}{2} = \SI{0.10}{\mega\mole}$; $m_{\text{lt}} = 0,10 \cdot 102 = \SI{10.2}{\ton}$.
+\[ m_{\text{thực tế}} = \dfrac{10,2}{0,954} = \SI{10.7}{\ton} \]
+\end{solution}
+
+\question[5]
+Điện phân nóng chảy NaCl (có chất trợ chảy) là phương pháp sản xuất kim loại sodium: $\ce{2NaCl -> 2Na + Cl2}$. Một nhà máy dùng \SI{12.0}{\ton} muối ăn chứa \SI{97.5}{\pc} NaCl, hiệu suất của quá trình điện phân là \SI{90}{\pc}. Tính khối lượng sodium (tấn) thu được. (Làm tròn đến hàng phần trăm.)
+\begin{solution}
+\textbf{Có:} $m_{\text{muối}} = \SI{12.0}{\ton}$; \SI{97.5}{\pc} NaCl; $H = \SI{90}{\pc}$; $M_{\ce{NaCl}} = 58,5$.
+
+\textbf{Cần:} $m_{\ce{Na}}$ thực tế thu được. Đi \emph{xuôi} từ nguyên liệu ra sản phẩm nên \emph{nhân} $H$ (khác câu 1). Có hai hệ số: độ tinh khiết và $H$.
+
+\textbf{Tìm:} $m_{\ce{NaCl}} = 12,0 \cdot 0,975 = \SI{11.7}{\ton}$; $n_{\ce{NaCl}} = \dfrac{11,7}{58,5} = \SI{0.20}{\mega\mole}$; $n_{\ce{Na}} = n_{\ce{NaCl}}$; $m_{\text{lt}} = 0,20 \cdot 23 = \SI{4.6}{\ton}$.
+\[ m_{\text{thực tế}} = 4,6 \cdot 0,90 = \SI{4.14}{\ton} \]
+\end{solution}
+
+\end{questions}
+
+\ifprintanswers
+\vspace{1em}\hrule\vspace{1em}
+\textbf{BAREM VÀ CHẨN ĐOÁN LỖI (dành cho giáo viên).}
+
+\textbf{Barem mỗi câu (5 điểm):} Có: $1$ điểm (đủ dữ kiện, đủ đơn vị). Cần: $2$ điểm (đích rõ ràng, nêu đúng chiều xuôi/ngược và hệ số nào nhân hay chia). Tìm: $2$ điểm (phép tính đúng, đáp số đúng, làm tròn đúng).
+
+\textbf{Đáp số:} câu 1: \SI{10.7}{\ton}; câu 2: \SI{4.14}{\ton}.
+
+\textbf{Lỗi thường gặp cần ghi vào phiếu chẩn đoán:}
+\begin{itemize}
+	\item \emph{Sai chiều hiệu suất:} câu 1 nhân $0,954$ (được $9,7$), câu 2 chia $0,90$ (được $5,11$). Hai câu cố ý ngược chiều nhau để phát hiện học sinh học thuộc ``luôn nhân'' hoặc ``luôn chia''.
+	\item \emph{Sai hệ số phương trình:} câu 1 quên tỉ lệ $\ce{Al2O3} : \ce{Al} = 1:2$ (được $21,4$ tấn).
+	\item \emph{Quên hệ số độ tinh khiết:} câu 2 dùng thẳng \SI{12.0}{\ton} thay cho \SI{11.7}{\ton} (được $4,25$ tấn).
+	\item \emph{Sai đơn vị:} nhầm bậc tấn và kilogram, hoặc dùng $n$ ở \si{\mole} nhưng $M$ ở \si{\gram\per\mole} khi $m$ tính bằng tấn.
+\end{itemize}
+\textbf{Cách đọc kết quả:} đúng cả hai câu: nắm hướng $\to$ làm tiếp buổi 3. Sai chiều ở một câu: ôn bảng ``nhân hay chia'' ở buổi 2 và làm lại H1--H4. Sai hệ số: ôn buổi 1 (tiêu chuẩn theo phương trình).
+
+\textbf{Nguồn:} câu 1 là gold S13 (bộ giữ kín); câu 2 là bài tương đồng do biên soạn, đổi hướng (xuôi) và thêm một hệ số (độ tinh khiết); số liệu chỉ chọn để $n_{\ce{NaCl}} = \SI{0.20}{\mega\mole}$ tròn, không phải số đo thật.
+\fi
+
+\end{document}

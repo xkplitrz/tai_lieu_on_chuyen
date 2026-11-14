@@ -62,9 +62,11 @@
 \DeclareSIUnit\ratem{mol\,L^{-1}\,phút^{-1}}
 \DeclareSIUnit\rateh{mol\,L^{-1}\,giờ^{-1}}
 \DeclareSIUnit\rconstsec{\liter\per\mole\per\second}
-\DeclareSIUnit\klr{\gram\per\cubic\centi\metre}
-\DeclareSIUnit\klrl{\gram\per\milli\liter}
-\DeclareSIUnit\klrk{\kg\per\cubic\deci\metre}
+\DeclareSIUnit\dcm{\gram\per\cubic\centi\metre}
+\DeclareSIUnit\dml{\gram\per\milli\liter}
+\DeclareSIUnit\ddm{\kg\per\cubic\deci\metre}
+\DeclareSIUnit\dl{\kg\per\liter}
+\DeclareSIUnit\dcbm{\ton\per\cbm}
 \DeclareSIUnit\cpm{\joule\per\kelvin\per\mole}
 \DeclareSIUnit\cps{\joule\per\kelvin\per\gram}
 \DeclareSIUnit\dc{\degreeCelsius}
@@ -109,7 +111,7 @@
 % Bảng số mol/khối lượng đặt thẳng cột dưới phương trình hóa học.
 % Tham số 1 là số cột; vì vậy không bị cố định ở phản ứng 2, 3 hay nhiều chất.
 % Ví dụ phản ứng A + B -> C + D dùng 7 cột; phản ứng dài có thể dùng 9, 11, 13,... cột.
-\newcommand{\bangmol}[3]{%
+\newcommand{\bangmol}[2]{%
   \par\smallskip
   \begin{center}
   \begingroup
@@ -122,13 +124,13 @@
     \setlength{\tabcolsep}{3.5pt}%
   \fi\fi
   \begin{tabular}{@{}*{#1}{>{$}c<{$}}@{}}
-  #2\\[-1pt]
-  #3
+  #2
   \end{tabular}
   \endgroup
   \end{center}
   \smallskip
 }
+
 \usepackage[inline]{enumitem}
 \setlist{nosep,leftmargin=*}
 \setlist[enumerate,1]{label=\alph*),ref=\alph*)}
@@ -152,6 +154,11 @@
 \definecolor{ChemViolet}{HTML}{6A1B9A}
 \definecolor{ChemGray}{HTML}{455A64}
 \definecolor{ChemLight}{HTML}{F5F8FA}
+% Thiết lập hệ màu bộ định dạng mới theo chuẩn Chem để tối ưu in ấn (Trắng - Đen - Xám)
+\colorlet{ChemFrame}{ChemCyan}             % Viền màu xanh đậm (in ra sẽ là viền xám đậm/đen rõ nét)
+\colorlet{ChemTitleBg}{ChemCyan!22}        % Nền title chính (Xám nhạt vừa khi in)
+\colorlet{ChemSubtitleBg}{ChemCyan!8}     % Nền subtitle (Xám rất nhạt, phân cấp rõ ràng với title)
+\colorlet{ChemTextBold}{blue}             % Chữ đen tuyệt đối giúp nổi bật 100% khi in ra giấy
 \usepackage{tikz}
 \usetikzlibrary{calc,positioning,arrows.meta,shapes.geometric,shadows.blur}
 \usepackage[most]{tcolorbox}
@@ -175,10 +182,10 @@
 \renewcommand{\footrulewidth}{0pt}
 \fancyhead[LE]{\small\color{ChemViolet}\nouppercase{\leftmark}}
 \fancyhead[RO]{\small\color{ChemViolet}\nouppercase{\rightmark}}
-\fancyhead[LO,RE]{\small\color{ChemGray}Ôn thi vào 10 chuyên Hóa}
+\fancyhead[LO,RE]{\small\color{ChemGray}Tài liệu ôn tập thi TN THPT}
 \fancyfoot[C]{\small\color{ChemCyan}\faFlask\, \small\color{ChemGray}\thepage/\pageref{LastPage}}
-\fancyfoot[LE,RO]{\small\color{ChemCyan}Trung tâm dạy học ngoài giờ Nhân Trí Sơn}
-\fancyfoot[LO,RE]{\small\color{ChemGreen}ThS. Lê Hoàn Ngọc}
+%\fancyfoot[LE,RO]{\small\color{ChemCyan}Trung tâm dạy học ngoài giờ Nhân Trí Sơn}
+%\fancyfoot[LO,RE]{\small\color{ChemGreen}ThS. Lê Hoàn Ngọc}
 \fancyheadoffset{0pt}
 
 % thin decorative rules
@@ -310,13 +317,41 @@
 
 \newcounter{vidu}[section]
 \renewcommand{\thevidu}{\arabic{vidu}}
+
+\newcommand{\huongdan}[1]{\tcbsubtitle{Hướng dẫn} #1}
+
+\newcommand{\baigiai}[1]{\tcbsubtitle{Lời giải}\tcblower \vspace{12pt} #1}
+
 \newtcolorbox[use counter=vidu]{vidu}[1][]{
-  enhanced,breakable,sharp corners,
-  colback=ChemRed!2,colframe=ChemRed!72!black,boxrule=.65pt,
-  left=2mm,right=2mm,top=1.5mm,bottom=1.5mm,
-  before skip=5pt,after skip=3pt,
-  title={VÍ DỤ \thevidu},fonttitle=\bfseries,
-  coltitle=white,colbacktitle=ChemRed!82!black,#1
+  skin=bicolor,           % Kích hoạt chế độ chia 2 vùng màu nền (Upper / Lower)
+  breakable,
+  colframe=ChemFrame,
+  colback=yellow!20,      % Màu nền phần đề bài phía trên
+  colbacklower=green!15,  % Màu nền phần hướng dẫn/lời giải phía dưới 
+  before skip=6pt, after skip=6pt,
+  % --- Cấu hình Tiêu đề chính ---
+  attach boxed title to top center={yshift=-2.5mm},
+  colbacktitle=ChemTitleBg,
+  coltitle=ChemTextBold,                 
+  fonttitle=\bfseries,
+  title={VÍ DỤ \thevidu},
+  %after upper={\hd{Hướng dẫn}},
+  middle=-6pt,
+  boxed title style={
+    arc=1.5mm, 
+    boxrule=0.65pt, 
+    colframe=ChemFrame
+  },
+  % --- Cấu hình Subtitle (Phụ đề) ---
+  subtitle style={
+    %before skip=10mm,
+    colback=ChemTitleBg,    % Màu nền thanh subtitle (khớp màu với tiêu đề chính)
+    coltitle=ChemTextBold,  % Màu chữ trên subtitle
+    boxrule=0.4pt,
+    colframe=ChemFrame,
+    bottom=3pt
+  },
+  #1
 }
 
 \newtcolorbox{loigiaibox}[1][]{
