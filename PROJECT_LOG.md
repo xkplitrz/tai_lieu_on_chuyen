@@ -220,3 +220,19 @@
 - Cập nhật \`main.tex\` để input \`cd08_tonghop\` sau \`cd08_05\` và trước bài tập chuyên đề. Không có câu mục tiêu tuyển sinh mới được gắn nguồn; các bài mới đều là tự biên soạn.
 - Đây là WU hoàn thành nội dung sáu buổi. Công việc tiếp theo là WU8.7 audit toàn chuyên đề: kiểm tra phân bổ/không trùng câu mục tiêu, lỗi hóa học và số học, thứ tự section/input, biên dịch LuaLaTeX bản Chuyên đề 8 riêng và kiểm tra hồi quy Chuyên đề 7.
 - Audit sau khi ghi file: các môi trường \`begin/end\` trong \`cd08_tonghop.tex\` và \`baitap_chuyende8.tex\` cân bằng; phép tính rơm rạ cho 200 kg cellulose → 222,22 kg glucose lí thuyết → 155,56 kg glucose thực tế → 63,60 kg ethanol. LuaLaTeX tối giản cho cú pháp bảng \`tabularx\`/booktabs, cột \`Y\`, \`mhchem\` và \`siunitx\` đã thành công; có một cảnh báo overfull hbox nhẹ trong ví dụ thử, không phải lỗi dừng biên dịch. Chưa compile toàn bộ Chuyên đề 8.
+
+
+## 22. WU8.7 — Audit tổng thể và hoàn thiện — 07/12/2026
+
+- Làm mới audit từ HEAD \`6bdf98b\` trên \`main\`; tạo nhánh làm việc riêng \`wu8-finalize-2026-12-07\`, không ghi trực tiếp lên \`main\`.
+- Đối chiếu ảnh đề gốc:
+  - Cần Thơ 2026, trang 3: Câu 4.2c (nước ép nho và phản ứng tráng bạc), 4.2d (iodine nhận biết tinh bột trong chuối xanh); nội dung trong \`baitap_chuyende8.tex\` khớp bản đề.
+  - Phú Thọ 2026, trang 10–11: Câu 5.2 về chỉ số acid/chỉ số ester hóa và sản xuất xà phòng; bản chép và đáp số tối đa 1436 bánh được đối chiếu với đề/hướng dẫn giải.
+  - Lâm Đồng 2026, trang 2: Câu 16 về cellulose → glucose → ethanol; giữ nhãn “Trích nguyên văn”.
+  - Lâm Đồng 2026, trang 5: Câu 3.2 về sản xuất glycerol từ chất béo chứa 70% triolein; bổ sung vào nhóm bài tập mục tiêu với lời giải độc lập, kết quả \(x \approx 161.49\) tấn.
+  - Lâm Đồng 2026, trang 6: Câu 5.1a (G-5) và 5.1b (tráng gương) đã được đối chiếu. Giữ nhãn “Phỏng theo” vì cách diễn đạt trong tài liệu đã được biên tập, không nhận là nguyên văn.
+- Bổ sung tính chất vật lí còn thiếu trong \`cd08_03.tex\`: glucose và saccharose không mùi; khối lượng riêng tinh thể lần lượt xấp xỉ 1.56 và 1.58 g/cm³. Ghi chú giá trị gần đúng và nguồn dữ liệu PubChem (D-Glucose CID 5793; Sucrose CID 5988).
+- Sửa tiêu đề bìa \`main.tex\` từ tiêu đề riêng của Chuyên đề 2 thành “TÀI LIỆU ÔN TẬP TỔNG HỢP”, phù hợp với tài liệu tổng hợp đang bật tất cả chuyên đề.
+- Kiểm tra tĩnh: các môi trường \`begin/end\` trong toàn bộ file WU8 cân bằng; mọi đường dẫn \`data/\` được gọi từ \`main.tex\` đều tồn tại; thứ tự input phản ánh đủ sáu buổi 32–37.
+- LuaLaTeX smoke test cho đơn vị khối lượng riêng, phương trình xà phòng hóa triolein và phép tính mới đã biên dịch thành công.
+- Chưa chạy compile toàn bộ Chuyên đề 8 và hồi quy Chuyên đề 7 trên checkout đầy đủ. File YCCD gốc \`Chuong trinh Hoa hoc 8 va 9.docx\` cũng chưa có trong repo, nên chưa thể đối chiếu trực tiếp toàn văn YCCD ở bước cuối. Không đánh dấu WU8.7 hoàn tất cho đến khi hai kiểm tra này đạt.
