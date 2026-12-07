@@ -114,3 +114,14 @@
 - WU8.4 đã thêm \`cd08_baitoan.tex\` cho Buổi 35, cập nhật thứ tự input trong main.tex và bổ sung bài Lâm Đồng 5.1a (phỏng theo), bài toán nhiều công đoạn, bài tính ngược và lời giải đồ thị Ninh Bình 2026–2027. Các giá trị đọc đồ thị đã được đối chiếu: glucose giảm 40 g/L trong 60 h; ethanol cực đại 17,8 g/L. Đồng thời sửa lỗi cấu trúc bài tập từ WU8.2 và gỡ bài G-5 bị trùng khỏi Chuyên đề 1; hiện chỉ còn một bản ở Buổi 35.
 - WU8.5 đã hoàn thiện \`cd08_05.tex\` và bổ sung các câu tự biên soạn về cấu tạo/vai trò, thủy phân, đông tụ/biến tính, phân hủy mạnh, phân biệt len/tơ tằm với nylon. Câu hỏi protein cũ chưa có lời giải đã được thay bằng bộ tình huống có đáp án. \`main.tex\` đã input file này; chưa cần sửa thứ tự.
 - WU8.6 đã tạo \`data/cd08_tonghop.tex\`, bổ sung ba bài tập tổng hợp tự biên soạn, cập nhật input trong \`main.tex\`. Nội dung đã đủ sáu buổi 32–37; kiểm tra môi trường LaTeX cân bằng và LuaLaTeX tối giản cho bảng/đơn vị/công thức đã đạt. Chưa compile toàn bộ Chuyên đề 8.
+
+
+## 12. WU8.7 — cập nhật 07/12/2026
+
+- Nhánh hoàn thiện: \`wu8-finalize-2026-12-07\`, tạo từ \`main\` HEAD \`6bdf98b\`; các thay đổi chưa ghi đè \`main\`.
+- Đã bổ sung dữ liệu mùi/khối lượng riêng của glucose và saccharose trong \`data/cd08_03.tex\`; giá trị khối lượng riêng là gần đúng và có ghi nguồn PubChem.
+- Đã bổ sung bài mục tiêu Lâm Đồng 2026 Câu 3.2 (sản xuất glycerol từ chất béo chứa triolein) trong \`data/baitap_chuyende8.tex\`; đáp số độc lập khoảng 161,49 tấn.
+- Đã kiểm tra ảnh đề gốc cho Cần Thơ 4.2c/4.2d, Phú Thọ 5.2, Lâm Đồng 3.2, 5.1a/5.1b và Câu 16. Các câu đã biên tập vẫn giữ nhãn “Phỏng theo”; không nâng thành “Trích nguyên văn”.
+- Đã sửa tiêu đề bìa \`main.tex\` thành “TÀI LIỆU ÔN TẬP TỔNG HỢP”.
+- Kiểm tra tĩnh: đủ input sáu buổi, tất cả input tồn tại, môi trường LaTeX cân bằng. Smoke test LuaLaTeX cho các công thức/đơn vị mới đạt.
+- Còn điều kiện đóng WU8.7: (1) compile LuaLaTeX toàn bộ Chuyên đề 8 từ checkout đầy đủ, xem PDF và log; (2) compile hồi quy Chuyên đề 7; (3) đối chiếu cuối với YCCD gốc khi có file \`Chuong trinh Hoa hoc 8 va 9.docx\`. Chưa phát hành/merge khi các điều kiện này chưa được xác nhận.
